@@ -1,0 +1,92 @@
+# Notices and alerts
+
+CouchElephant records only from what Plex offers it. So it checks that Plex
+does its own job. It checks again at every sync.
+
+A **notice** is a message about a problem. When there is a problem, a badge
+shows on the sync button in the header. A notice clears by itself when the
+problem ends. You cannot dismiss it.
+
+Alerts send the same messages to places you will see them. See
+[Alerts](#alerts) below.
+
+## What each notice means
+
+| Notice | What it means | What to do |
+| --- | --- | --- |
+| **Plex is not refreshing its TV guide** | The Plex task "Refresh EPG Guides" is off. The guide will never grow. | In Plex, open **Settings, Scheduled Tasks** and turn it back on. |
+| **Plex's TV guide has not refreshed** | Plex missed its own refresh time. Nothing new reaches the guide, so it gets shorter each day. | In Plex, open **Live TV & DVR** and refresh the guide. If it goes stale again, the fault is in Plex's scheduler. |
+| **The guide is running out** | Plex's guide reaches only a few days ahead. Anything further cannot be found or recorded. | A healthy guide reaches about two weeks. Refresh it in Plex. |
+| **Plex could not be reached** | The sync could not talk to Plex. | Check that Plex is on. Check the address and token in **Settings, Plex**. |
+| **A team you follow has no games in the guide** | Nothing in the guide matches a team pass. This is normal out of season. | Check the team is spelled as Plex spells it. Check the guide reaches far enough ahead. |
+| **A scheduled recording does not match its pass** | Plex holds a recording that differs from what the pass asks for. It is too close to the game to change safely. | Cancel the recording and book it again from the **Recordings** page, if the difference matters. |
+| **A recording could not be put right** | CouchElephant tried to book a recording again and Plex refused. | Check the recording on the **Recordings** page. The next sync tries again. |
+| **Something you are waiting for did not reach the guide** | The guide passed the announced date for a series or game, and nothing matched. | CouchElephant keeps looking. Check the title against the guide. Remove the pass if the show is not coming. |
+| **A folder cannot be written** | CouchElephant cannot write to a show or season folder in your Plex library. | See [[Connect to Plex|Connect-to-Plex]], "Folder permissions". |
+
+The folder notice is new in the next version.
+
+A suggestion can also show, for example "Two optional keys would fill in more
+of what you follow". You can dismiss a suggestion. You cannot dismiss a
+notice about a fault.
+
+## Alerts
+
+A notice on a page nobody has open is a notice nobody reads. Alerts send
+messages out. They are off for a new install.
+
+Open **Settings, Notifications**. Add as many destinations as you like. Give
+each one a name. Choose which events each one carries. For example, send faults
+to one channel and finished recordings to another.
+
+| Where | What you need |
+| --- | --- |
+| **Discord** | A webhook URL. In your Discord channel: Channel settings, Integrations, Webhooks, New Webhook, Copy URL. You need no bot. |
+| **Telegram** | A bot token from `@BotFather`. Paste it and save. Send your bot one message. Then press **Find chat**. CouchElephant finds the chat for you. |
+| **Notifiarr** | Your **global** Notifiarr API key, and a Discord channel ID. Turn on Developer Mode in Discord. Right-click the channel. Choose Copy Channel ID. |
+| **Webhook (JSON)** | The full address, and a bearer token if you want one. Use it for your own script, Home Assistant or n8n. |
+
+Press **Send a test** on each destination. The answer says what happened.
+
+A webhook gets one POST for each message, like this:
+
+```json
+{"source": "couchelephant", "severity": "bad", "title": "Plex has not refreshed its guide", "body": "Plex last refreshed 5 days ago.", "event": "epg_stale", "sent_at": "2026-11-20T15:04:05Z"}
+```
+
+`severity` is `ok`, `warn` or `bad`. Your script picks the channel from the
+severity. Any 2xx answer means "delivered".
+
+### Which events you can send
+
+- Every fault in the table above.
+- A pass booked a recording.
+- A recording started.
+- A recording finished.
+- A sync failed.
+
+### How often you are told
+
+- A fault is announced when it opens. It is mentioned again at the interval you
+  choose while it stays open. It is announced once more when it clears.
+- A one-time event (for example a pass booked a recording) is sent once.
+- A new destination does not get a list of old problems.
+- A suggestion is never sent.
+
+### Keep it private
+
+CouchElephant keeps the Discord webhook URL and the Telegram, Notifiarr and
+webhook tokens like passwords. It hides them on the page and never writes them
+to a log. Anyone who has a Discord webhook URL can post in your channel, so do
+not share it.
+
+All alerts go out from CouchElephant. Nothing listens, and you do not need to
+forward a port.
+
+## Push notifications
+
+The iPhone, iPad and Apple TV apps do not receive push messages from
+CouchElephant today. To get messages on your phone, add a Discord, Telegram or
+Notifiarr destination, and install that app on your phone. Push messages from
+the apps are planned for the folder-permission warning (see
+[[Connect to Plex|Connect-to-Plex]]).

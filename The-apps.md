@@ -1,0 +1,92 @@
+# The apps
+
+CouchElephant has an app for iPhone, iPad and Apple TV. The apps play what
+CouchElephant records, tune live channels, show the guide, and record from it.
+They are in TestFlight for now. The apps need CouchElephant DVR turned on (see
+[[Install]]).
+
+## Connect an app
+
+1. Open the app. It lists every CouchElephant on your home network by name.
+2. Pick yours.
+
+If the list stays empty after a few seconds, or you did not allow the app to
+find devices on your network, type the address instead, for example
+`192.168.1.20:8710`. You can also scan the QR code in **Settings, Recording,
+Televisions** with an iPhone or iPad camera.
+
+If you turned off **Let the apps find this server on the home network** in the
+same place, the apps cannot list the server.
+
+If the address of the server changes later, a paired app finds it again by
+itself.
+
+### Pairing when sign-in is on
+
+If you turned on accounts, the app shows a six-letter code. Type that code in
+**Settings, Recording, Televisions** in the web app. That lets the device in.
+A phone is listed there too. Each device has its own settings.
+
+## The three tabs
+
+- **Home.** What is recording now (with **Start from beginning** and **Join
+  live**), recent recordings, and what is on now. A recording that Plex is
+  making shows a lock. You cannot play it until Plex finishes it.
+- **Guide.** Every channel for the next day. An orange line marks the time now.
+  Open a programme to see its details and every way to record it. While you
+  watch live TV, press down on the Apple TV remote (or swipe up or down, or
+  press Guide, on a phone) to open the guide over the picture.
+- **Recordings.** Under **Set to record**: Scheduled (an agenda and a
+  calendar), Sports pass, and Season pass. Open a pass to change who records
+  it, its padding and the networks it may use, or to pause or remove it. Below
+  that is everything recorded, with All, Sports, TV and Movies.
+
+Long-press anything to open a menu for it. **Delete** shows in that menu only
+if **Allow delete** is on for that device in **Settings, Recording,
+Televisions**.
+
+## Top Shelf (Apple TV)
+
+When you leave the CouchElephant app on the Apple TV home screen, the Top Shelf
+shows two rows: **Recording now** and **Recent recordings**. Choose a recording
+to open it. Recordings that Plex made are not listed, because the app cannot
+play them.
+
+## Background play and AirPlay (iPhone and iPad)
+
+- If you leave the app while a video plays, it keeps playing. Going Home floats
+  the video in Picture in Picture. Locking the screen keeps the sound on, with
+  controls on the lock screen. Turn this off with **Background play** in the
+  app's Settings.
+- The AirPlay button sends the video to a TV.
+
+## Watching away from home
+
+By default, CouchElephant answers only on your home network. To use the apps
+away from home:
+
+1. Turn on accounts in **Settings, Accounts** (the setting will not turn on
+   without a password).
+2. Turn on **Use away from home** under **Settings, Accounts, Sign-in**.
+3. On your router, forward the CouchElephant port (8710) to the computer. Give
+   the computer a fixed address on your router.
+4. For a trusted certificate, also enter a domain under **A real
+   certificate**. The domain must point at your home's internet address. Forward
+   port 443 to the CouchElephant port.
+
+If you reach your home by VPN, leave **Use away from home** off. A VPN looks
+like your home network.
+
+With the switch on, a visitor from the internet can reach only the sign-in page
+and paired apps. Settings, setup and pairing stay at home only. Pair each
+device at home first.
+
+Safety notes: if something fails, see [[Troubleshooting]]. Use a strong password. Five wrong passwords in ten minutes lock
+that account or address for a minute, and longer after more tries. The check
+next to the switch tells you in plain words if something is not safe. If you
+use a reverse proxy on the same computer, add its address to **Trusted
+proxies**.
+
+## Sending a report from the app
+
+Settings has **Report an issue**. See [[Send a report|Send-a-report]].

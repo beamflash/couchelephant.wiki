@@ -1,0 +1,88 @@
+# Backups and sync
+
+Most of what CouchElephant holds is a copy. The guide, the channels, the teams
+and Plex's own schedule all come from Plex. They rebuild in seconds.
+
+What you decided cannot be rebuilt:
+
+- Passes: teams, programmes, smart filters, source limits and Plex settings.
+- The recordings you booked, and which pass booked each one.
+- Channel artwork that you added.
+- Settings, accounts, and alert destinations.
+
+Open **Settings, Backup and restore**. It has three tools. Each one protects you
+from a different mistake.
+
+| Tool | It protects you when... |
+| --- | --- |
+| **Export and import** | You move to another computer, or want a copy by hand. |
+| **Snapshots** | You change something and regret it. |
+| **Database** (backing store) | You lose the computer. |
+
+A live copy is not a way to undo a mistake. It copies the mistake too. Snapshots
+are for that.
+
+## Export and import
+
+Press **Export**. Your browser downloads one zip file. Inside, the data is plain
+JSON that you can read.
+
+- **Secrets are left out** unless you ask. The Plex token, the Cloudflare AUD,
+  database passwords, and the keys of your alert destinations are credentials.
+  An export may end up in an email. Tick the box to include them when you move to
+  a new computer.
+- A destination without its secret still travels with its name and events. Paste
+  the secret back in after you import.
+
+To import, choose the file. CouchElephant says what is in it before it writes
+anything. You have two choices:
+
+- **Merge** (the default) writes everything in the file. It leaves everything
+  else alone.
+- **Replace** also removes what the file does not contain.
+
+## Snapshots
+
+A snapshot job says what to keep, where to put it, how often, and how many to
+keep. Each run writes one zip file. You can add the database files too.
+
+- A job removes only its own old files. Two jobs can share one folder.
+- **Encryption is off at first.** Type a passphrase and the zip uses AES-256. 7-Zip,
+  Keka and WinRAR open it. Type `off` to remove the passphrase.
+- Before it restores, CouchElephant saves a copy of what it has now, in a
+  `before-restore` folder.
+
+## Database copy (PostgreSQL, MySQL or SQLite)
+
+Point CouchElephant at another database. It keeps that database and its own
+database in step, in both directions.
+
+| Database | What you need |
+| --- | --- |
+| **SQLite file** | A path the container can reach, for example a NAS share. |
+| **PostgreSQL** | Host, database, user and password. |
+| **MySQL or MariaDB** | Host, database, user and password. |
+
+The local database stays the working one. The other database is a copy that is
+updated when you ask, or on a timer.
+
+If one place edits something and the other deletes it, the edit wins. Losing an
+edit loses work. Losing a deletion costs one more click. If both places edit
+the same thing, the later edit wins.
+
+### Restore from the copy
+
+Use **Restore from the store** on a new, empty computer. This copies the data
+back. It never deletes the copy you restore from. After that, normal syncing
+works as usual.
+
+## What is not backed up
+
+- The guide. It rebuilds from Plex.
+- Your recordings. They are files in your Plex library. Plex owns them.
+
+## The sync from Plex
+
+CouchElephant also syncs with Plex itself. The guide refreshes every 60 minutes
+by default. Change the time in **Settings, Plex, Guide**. The sync icon in the
+header runs one now. Its tooltip shows the last result.

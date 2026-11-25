@@ -1,0 +1,89 @@
+# Troubleshooting
+
+Start with the notice. If the sync button in the header has a badge, press it
+and read the notice. See [[Notices and alerts|Notices-and-alerts]].
+
+## Plex recorded the wrong airing
+
+This is the problem CouchElephant exists to fix. Plex picks a repeat when it
+should pick the live game.
+
+1. Make a **sports pass** in CouchElephant for the team. See
+   [[Record your teams|Record-your-teams]].
+2. If Plex has its own rule for the same team, remove it. Then Plex does not
+   book the repeat too.
+3. Check that **Preview mode** is off in **Settings, Recording**. In Preview
+   mode, CouchElephant shows its choice and writes nothing to Plex.
+
+## A recording is missing
+
+- Is **Preview mode** on? Then nothing was booked. Turn it off.
+- Open the pass. It shows what it will record next, and why it skipped a game.
+- Is the game in the guide? Plex's guide reaches about twelve days ahead. A game
+  further out is only a plan until Plex lists it.
+- Did the pass say "waiting for this team to appear in the guide"? The team has
+  not been in the guide yet. It will start when the team appears.
+- Was the channel encrypted (DRM) or an ATSC 3.0 channel? Nobody can record
+  those. Record the same station on its ordinary channel number.
+- Did the sync fail? Check the notice, and press the sync icon.
+- Did you set a limit on networks or channels? The game may not be on one of
+  them.
+
+## A tuner is busy
+
+CouchElephant never takes a tuner that Plex is using. If every tuner is busy
+when a recording is due, CouchElephant DVR keeps trying until the broadcast
+ends. You get a short recording, not none.
+
+If you record one game on two channels (see **Channels per game** in
+[[Record your teams|Record-your-teams]]), each recording needs its own tuner.
+Before you save, CouchElephant warns you if that is more than your tuners can do.
+Set **Channels per game** back to **One airing per game**, or add a tuner.
+
+## Folder permissions
+
+A recording finishes, but it does not appear in Plex. The copy into the library
+failed because CouchElephant cannot write to a folder that Plex made.
+
+- Run CouchElephant as the same user as Plex. Set `PUID` and `PGID` to match
+  the user Plex runs as. See [[Install]].
+- Fix one folder: run `chmod -R a+rwX "/path/to/the/folder"` on the computer
+  that owns the folder.
+- On Unraid, use the **New Permissions** tool.
+
+See [[Connect to Plex|Connect-to-Plex]] for the folder check and warning.
+
+## The apps cannot find the server
+
+- Is the container on Docker's default network? Run it with `--network host`, or
+  type the address in the app. See [[Install]].
+- Did you allow the app to find devices on your local network? Check the iPhone
+  or iPad settings for the app.
+- Is **Let the apps find this server on the home network** on? It is in
+  **Settings, Recording, Televisions**.
+- Is the address in the app still right? A paired app finds a moved server by
+  itself. If it does not, forget the server in the app and pair again.
+
+## Remote access does not work
+
+- Is **Use away from home** on? See [[The apps]].
+- Did you forward the port on your router? Forward the CouchElephant port
+  (8710). If you use a real certificate, forward port 443 to it as well.
+- Is the computer's address fixed in your router?
+- Do you reach your home by VPN? Then leave **Use away from home** off.
+- The app says "This is not the server you paired with"? The server's key
+  changed (for example you restored onto a new computer). Forget the server in the
+  app. Pair again at home.
+
+## CouchElephant cannot reach Plex
+
+- The address must work from inside the container. `127.0.0.1` does not.
+- Press **Test connection** in **Settings, Plex**. See
+  [[Connect to Plex|Connect-to-Plex]].
+- Right after Plex starts, it can answer "Maintenance" for more than a minute.
+  This is normal. CouchElephant waits.
+
+## Still stuck
+
+[[Send a report|Send-a-report]]. It gives the maker what is needed to find the
+problem.
