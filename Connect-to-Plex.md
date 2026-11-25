@@ -30,7 +30,8 @@ If plex.tv cannot be reached, press **Enter it yourself**.
   `Preferences.xml`. CouchElephant keeps it in its own database and never
   writes it to a log.
 
-Press **Test connection**. It tells you which part failed:
+On the setup page the button is **Test and save**. In **Settings, Plex** it is
+**Test connection**. Either one tells you which part failed:
 
 | It says | What to do |
 | --- | --- |
@@ -38,6 +39,7 @@ Press **Test connection**. It tells you which part failed:
 | No token set | Paste the token. |
 | Could not reach the address | The host or port is wrong, or Plex is off. |
 | The server answered but rejected the token | The token is wrong or old. Get a new one. |
+| Reached it, but could not read its DVRs | Plex answered but would not list its DVRs. Check the Plex server, then test again. |
 | Reached it, but it has no DVR | Add a tuner to Plex first. |
 
 ## Pick the server and the DVR
@@ -74,7 +76,7 @@ makes a folder for each show and each season. Plex often makes these folders
 with its own user, and other users cannot write in them. Then the copy fails.
 
 To prevent this, run CouchElephant as the same user as Plex. Set `PUID` and
-`PGID` to match the user Plex runs as. Setup says which user Plex uses.
+`PGID` to match the user Plex runs as. **Settings, Recording** says which user made your library's folders.
 
 CouchElephant also checks the folders. (This check is new in the next version.)
 

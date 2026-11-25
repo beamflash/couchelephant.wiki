@@ -119,5 +119,7 @@ booked.
 
 ## Cancel
 
-Open the recording and cancel it. CouchElephant removes it from Plex. If
-the recording already started, Plex keeps the part it captured.
+Open the recording and cancel it. CouchElephant removes it from Plex. If a
+Plex recording already started, Plex keeps the part it captured. If
+CouchElephant DVR is making the recording, cancelling stops the tuner and
+deletes what was recorded so far.

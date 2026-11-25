@@ -24,7 +24,7 @@ are for that.
 
 ## Export and import
 
-Press **Export**. Your browser downloads one zip file. Inside, the data is plain
+Press **Download export**. Your browser downloads one zip file. Inside, the data is plain
 JSON that you can read.
 
 - **Secrets are left out** unless you ask. The Plex token, the Cloudflare AUD,

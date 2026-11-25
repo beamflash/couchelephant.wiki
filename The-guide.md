@@ -19,26 +19,30 @@ why a recording was chosen.
 *These features are being built. This page describes how they are designed to
 work.*
 
-Use the search box above the guide. It finds a programme by:
+Use the search box above the guide. It finds programmes by:
 
 - title,
 - show,
 - description, and
 - channel name or channel number (for example "Fox").
 
-Press `/` to jump to the search box. Search and filters work together on the
-same list of results.
+Matching recordings also show under the search results. Press `/` to jump to
+the search box. Search and filters work together on the same list of results.
 
 ## Tabs
 
-Tabs above the guide narrow the channel list:
+Tabs above the guide narrow what the guide shows. The tab stays on when you
+search:
 
 | Tab | Shows |
 | --- | --- |
 | **All** | Every channel. |
 | **Favorites** | Only your favorite channels. |
-| **News** | News channels. |
-| **Sports** | Sports channels. |
+| **News** | Programmes with the genre News, on any channel. |
+| **Sports** | Sports programmes, on any channel. |
+
+Only **Favorites** is a list of channels. **News** and **Sports** look at the
+programme, not the channel.
 
 ## Favorite channels
 

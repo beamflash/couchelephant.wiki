@@ -65,9 +65,9 @@ play them.
 By default, CouchElephant answers only on your home network. To use the apps
 away from home:
 
-1. Turn on accounts in **Settings, Accounts** (the setting will not turn on
-   without a password).
-2. Turn on **Use away from home** under **Settings, Accounts, Sign-in**.
+1. Turn on accounts in **Settings, Accounts**.
+2. Turn on **Use away from home** under **Settings, Accounts, Sign-in**. It will
+   not turn on while any way in has no password.
 3. On your router, forward the CouchElephant port (8710) to the computer. Give
    the computer a fixed address on your router.
 4. For a trusted certificate, also enter a domain under **A real

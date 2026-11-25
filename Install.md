@@ -43,9 +43,10 @@ folder to back up.
 ### Match the user Plex runs as (PUID and PGID)
 
 CouchElephant must be able to write to the folders Plex makes. The easy way is
-to run CouchElephant as the same user as Plex. Set `PUID` and `PGID` to match
-the user Plex runs as. See [[Connect to Plex|Connect-to-Plex]] for why this
-matters.
+to run CouchElephant as the same user as Plex. Add the variables `PUID` and
+`PGID`, and set them to match the user Plex runs as. You need them only if you
+use CouchElephant DVR (see below). See [[Connect to Plex|Connect-to-Plex]] for
+why this matters.
 
 ### Let the apps find CouchElephant
 
@@ -68,7 +69,8 @@ The QR code in Settings uses it.
 3. Install it. The template sets port 8710 and the appdata path
    `/mnt/user/appdata/couchelephant`.
 4. To let the apps list it by name, set **Network Type** to **Host**.
-5. Set `PUID` and `PGID` to match the user Plex runs as.
+5. If you use CouchElephant DVR, add the variables `PUID` and `PGID`. Set them
+   to the user and group Plex runs as. On Unraid this is usually `99` and `100`.
 
 You do not need to change anything else. Everything else is set in the app.
 
@@ -78,7 +80,7 @@ Open `http://your-computer:8710` in a browser. A setup page opens.
 
 1. Choose the time zone of your Plex server.
 2. Choose your preferred TV language. This helps when a game is on two
-   channels. You can change it later in **Settings, Guide**.
+   channels. You can change it later in **Settings, Plex, Guide**.
 3. Press **Sign in with Plex** and follow the steps in
    [[Connect to Plex|Connect-to-Plex]].
 4. CouchElephant shows a QR code. Scan it with an iPhone or iPad camera to
@@ -102,6 +104,7 @@ Most settings are in the app. These few are set when you start CouchElephant.
 | `TZ` | The clock of the container. |
 | `COUCHELEPHANT_ADDRESS` | The address of this computer on your home network. |
 | `COUCHELEPHANT_RECORDINGS` | Where CouchElephant DVR keeps its files. It is off unless this folder exists. |
+| `PUID` and `PGID` | The user and group CouchElephant runs as. Match the user Plex runs as. Needed only with CouchElephant DVR. |
 | `COUCHELEPHANT_LIBRARY` | The Plex library folder that finished recordings move into. |
 
 ## CouchElephant DVR (optional)

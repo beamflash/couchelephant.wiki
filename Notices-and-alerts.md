@@ -22,7 +22,8 @@ Alerts send the same messages to places you will see them. See
 | **A scheduled recording does not match its pass** | Plex holds a recording that differs from what the pass asks for. It is too close to the game to change safely. | Cancel the recording and book it again from the **Recordings** page, if the difference matters. |
 | **A recording could not be put right** | CouchElephant tried to book a recording again and Plex refused. | Check the recording on the **Recordings** page. The next sync tries again. |
 | **Something you are waiting for did not reach the guide** | The guide passed the announced date for a series or game, and nothing matched. | CouchElephant keeps looking. Check the title against the guide. Remove the pass if the show is not coming. |
-| **A folder cannot be written** | CouchElephant cannot write to a show or season folder in your Plex library. | See [[Connect to Plex|Connect-to-Plex]], "Folder permissions". |
+| **A Plex library folder will block a recording** (warning) | CouchElephant cannot write to a show or season folder in your Plex library. A recording is booked that will go into it. | Run the command in the notice. See [[Connect to Plex|Connect-to-Plex]], "Folder permissions". |
+| **A recording cannot be saved to Plex** (red) | A recording started or finished, and CouchElephant cannot write to the folder it must go into. | Run the command in the notice. Then the recording is saved. |
 
 The folder notice is new in the next version.
 
@@ -55,11 +56,14 @@ A webhook gets one POST for each message, like this:
 ```
 
 `severity` is `ok`, `warn` or `bad`. Your script picks the channel from the
-severity. Any 2xx answer means "delivered".
+severity. Any 2xx answer means "delivered", unless the reply is JSON with
+`"ok": false`. That counts as failed.
 
 ### Which events you can send
 
-- Every fault in the table above.
+- Every fault in the table above. The folder warning is not sent as an alert
+  while it is only a warning. It is sent when it turns red, because a recording
+  is then stuck behind the folder.
 - A pass booked a recording.
 - A recording started.
 - A recording finished.
@@ -87,6 +91,4 @@ forward a port.
 
 The iPhone, iPad and Apple TV apps do not receive push messages from
 CouchElephant today. To get messages on your phone, add a Discord, Telegram or
-Notifiarr destination, and install that app on your phone. Push messages from
-the apps are planned for the folder-permission warning (see
-[[Connect to Plex|Connect-to-Plex]]).
+Notifiarr destination, and install that app on your phone.
