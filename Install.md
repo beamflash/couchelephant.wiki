@@ -96,6 +96,9 @@ if you use Plex.
 - **Plex:** choose the time zone and your preferred TV language, then press
   **Sign in with Plex** and follow [[Connect to Plex|Connect-to-Plex]].
 
+See [[XMLTV guides|XMLTV-guides]] and [[IPTV playlists|IPTV-playlists]] for
+the guide and the playlists.
+
 After setup, CouchElephant shows a QR code. Scan it with an iPhone or iPad
 camera to connect the optional app.
 

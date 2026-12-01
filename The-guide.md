@@ -14,6 +14,19 @@ loads more as you scroll to the edge.
 Open a programme to see every airing of it. It shows which airing is live and
 why a recording was chosen.
 
+## Channels with no guide
+
+A channel that has no guide shows a **No guide** row. This is normal for some
+playlist channels. You can still watch it, and you can record it by time:
+
+1. Press **Record by time** on the row.
+2. Give a title, a start and an end.
+3. Press **Record**.
+
+One recording by time can run up to 12 hours and start up to 30 days ahead. To
+give a channel a guide, link it in **Settings, Channels**. See
+[[XMLTV guides|XMLTV-guides]].
+
 ## Search
 
 *These features are being built. This page describes how they are designed to

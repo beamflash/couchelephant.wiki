@@ -12,7 +12,8 @@ CouchElephant fixes the airing Plex picks.
 
 - A tuner: an HDHomeRun box, an emulator such as Threadfin or Dispatcharr, or
   an M3U playlist from your own IPTV provider.
-- A guide: an XMLTV file or link.
+- A guide: an XMLTV file or link. ([[Schedules Direct|Schedules-Direct]] is off
+  in this version.)
 - Or, instead of both: a Plex Media Server with a DVR.
 
 CouchElephant ships no channel lists and no stream links. You bring your own.
@@ -28,8 +29,10 @@ CouchElephant ships no channel lists and no stream links. You bring your own.
 - Keeps or deletes recordings by your rules.
 - Sends alerts to Discord, Telegram, Notifiarr or your own script.
 
-The server is free (MIT). Every feature works from its own web pages. The
-iPhone, iPad and Apple TV apps are separate and optional.
+The server is free and complete. Every feature works from its own web pages
+with no app. The apps are optional viewers.
+
+The server is MIT licensed.
 
 ## Where to start
 
@@ -37,6 +40,13 @@ iPhone, iPad and Apple TV apps are separate and optional.
 2. [[Set up without Plex|Set-up-without-Plex]], or
    [[Connect to Plex|Connect-to-Plex]] if you use Plex's DVR.
 3. [[Record your teams|Record-your-teams]].
+
+Guides and tuners, without Plex:
+
+- [[XMLTV guides|XMLTV-guides]]: the guide you bring.
+- [[IPTV playlists|IPTV-playlists]]: M3U playlists as tuners.
+- [[Threadfin and Dispatcharr|Threadfin-and-Dispatcharr]]: emulators as tuners.
+- [[Schedules Direct|Schedules-Direct]]: built, and off in this version.
 
 Then read the other pages when you need them:
 

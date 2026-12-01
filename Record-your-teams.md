@@ -119,6 +119,33 @@ commercial detection. Each setting has Plex's own explanation as a tooltip.
 When you change a pass, CouchElephant also changes the recordings it already
 booked.
 
+## Keep rules
+
+Each pass decides what happens to its finished recordings. Open the pass and
+choose **Keep**:
+
+| Choice | What it does |
+| --- | --- |
+| **Keep everything** | Deletes nothing. This is the default. |
+| **Keep the last** | Keeps the newest N recordings and deletes the older ones. N is from 1 to 3650. |
+| **Delete after watched** | Deletes a recording N days after you watched it to the end. |
+
+The box says what it would delete next. The last N counts airings, so one game
+recorded on two channels uses two places. Nothing is deleted while someone is
+watching it.
+
+## Where recordings are kept
+
+With no Plex, a finished recording is filed in `library/` in your recordings
+folder, with the usual TV and movie folder names. Other media players can read
+it. In a Plex house, a recording can move into the Plex library instead. See
+[[Install]].
+
+## Record a channel by time
+
+For a channel with no guide, press **Record by time** on its row in
+[[the guide|The-guide]]. See that page for the limits.
+
 ## Cancel
 
 Open the recording and cancel it. In a Plex house, CouchElephant removes it from Plex. If a
