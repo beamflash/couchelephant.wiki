@@ -1,32 +1,41 @@
 # CouchElephant Help
 
-CouchElephant helps Plex record the right broadcast.
+CouchElephant is a free, open source DVR server. It records live TV from your
+antenna tuner or your IPTV playlist, and it picks the live broadcast, not the
+repeat.
 
-## The problem
+**Plex is not required.** CouchElephant has its own guide, its own recorder
+and its own library. If you already use Plex's DVR, you can connect it, and
+CouchElephant fixes the airing Plex picks.
 
-You ask Plex to record your team. The game is on live at 7 PM. It is on again
-two days later, on a channel you never watch. Plex often picks the repeat. You
-find out when you sit down to watch.
+## What you need
+
+- A tuner: an HDHomeRun box, an emulator such as Threadfin or Dispatcharr, or
+  an M3U playlist from your own IPTV provider.
+- A guide: an XMLTV file or link.
+- Or, instead of both: a Plex Media Server with a DVR.
+
+CouchElephant ships no channel lists and no stream links. You bring your own.
 
 ## What CouchElephant does
 
-CouchElephant runs next to Plex. It reads the same guide. It picks the live
-airing and tells Plex exactly which channel and start time to record. Plex has
-nothing left to choose. Recordings still go into your Plex library, as they
-always did.
+- Records every game your team plays, on the live broadcast.
+- Records by conditions, such as "comedy, not TV-MA, after 2015".
+- Limits a rule to some networks or channels.
+- Records from antenna and playlist channels at the same time, in one guide.
+- Plays recordings and live TV in your browser, even while a recording is
+  still being made.
+- Keeps or deletes recordings by your rules.
+- Sends alerts to Discord, Telegram, Notifiarr or your own script.
 
-CouchElephant also does things Plex cannot do:
-
-- Limit a rule to some networks or channels.
-- Record by conditions, such as "comedy, not TV-MA, after 2015".
-- Record a game on two channels, for example in English and in Spanish.
-- Tell you when Plex stops updating its own guide.
-- Send alerts to Discord, Telegram, Notifiarr or your own script.
+The server is free (MIT). Every feature works from its own web pages. The
+iPhone, iPad and Apple TV apps are separate and optional.
 
 ## Where to start
 
 1. [[Install]] CouchElephant.
-2. [[Connect to Plex|Connect-to-Plex]].
+2. [[Set up without Plex|Set-up-without-Plex]], or
+   [[Connect to Plex|Connect-to-Plex]] if you use Plex's DVR.
 3. [[Record your teams|Record-your-teams]].
 
 Then read the other pages when you need them:
@@ -38,8 +47,6 @@ Then read the other pages when you need them:
 - [[Send a report|Send-a-report]]: tell the maker about a problem.
 - [[Troubleshooting]]: fixes for common problems.
 - [[Changelog]]: what changed in each version.
-
-You need a Plex Media Server with a DVR and a channel lineup.
 
 If you find a mistake on a page, press **Edit this page** at the top of the
 page. Only the project owners can edit the wiki.

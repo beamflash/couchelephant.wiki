@@ -1,5 +1,8 @@
 # Connect to Plex
 
+This page is only for people who use Plex's DVR. CouchElephant does not need
+Plex. See [[Set up without Plex|Set-up-without-Plex]].
+
 ## Sign in with Plex
 
 1. Open CouchElephant. On the setup page (or in **Settings, Plex**), press

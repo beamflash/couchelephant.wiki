@@ -30,7 +30,7 @@ A phone is listed there too. Each device has its own settings.
 ## The three tabs
 
 - **Home.** What is recording now (with **Start from beginning** and **Join
-  live**), recent recordings, and what is on now. A recording that Plex is
+  live**), recent recordings, and what is on now. In a Plex house, a recording that Plex is
   making shows a lock. You cannot play it until Plex finishes it.
 - **Guide.** Every channel for the next day. An orange line marks the time now.
   Open a programme to see its details and every way to record it. While you
@@ -49,7 +49,7 @@ Televisions**.
 
 When you leave the CouchElephant app on the Apple TV home screen, the Top Shelf
 shows two rows: **Recording now** and **Recent recordings**. Choose a recording
-to open it. Recordings that Plex made are not listed, because the app cannot
+to open it. In a Plex house, recordings that Plex made are not listed, because the app cannot
 play them.
 
 ## Background play and AirPlay (iPhone and iPad)

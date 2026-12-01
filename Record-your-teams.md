@@ -3,7 +3,8 @@
 ## Why a team pass
 
 A game is often in the guide more than once: live on one channel, then as a
-repeat on another channel days later. A normal Plex rule can pick the repeat.
+repeat on another channel days later. A simple rule, such as a Plex rule, can
+pick the repeat.
 A CouchElephant **sports pass** always takes the live broadcast.
 
 ## Make a sports pass
@@ -29,15 +30,15 @@ NHL, WNBA, MLS, NWSL, 929 US college teams, and the main leagues and second
 divisions of England, Spain, Italy, Germany, France and Mexico. You can follow
 a team in the off-season.
 
-If Plex has not shown a team in its guide yet, the pass says **waiting for this
+If the guide has not shown a team yet, the pass says **waiting for this
 team to appear in the guide**. It starts booking games when the team first
 appears.
 
 ### Games the guide has not listed yet
 
-Plex's guide reaches about twelve days ahead. When you follow a team,
+A guide reaches about two weeks ahead. When you follow a team,
 CouchElephant also shows the team's published season as plans. A plan is not a
-recording. It turns into a real recording when the Plex guide lists the game.
+recording. It turns into a real recording when the guide lists the game.
 If a game never shows up in the guide, CouchElephant tells you.
 
 Sometimes a station lists a regional game only as "NFL Football". If the
@@ -68,22 +69,23 @@ the next 30 days. It also says how many would run at the same time. It warns
 you if that is more than your tuners can do.
 
 A pass that books more than one channel is always kept by CouchElephant,
-because Plex cannot hold such a rule.
+because a Plex rule cannot hold it.
 
 ## Channel languages
 
-Plex does not say what language a channel uses. CouchElephant reads it from
+A guide does not say what language a channel uses. CouchElephant reads it from
 the show titles and descriptions after each sync.
 
-- Set your language in **Settings, Plex, Guide**. Setup also asks for it.
+- Set your language in **Settings, Guide, Guide** (in a Plex house, **Settings,
+  Plex, Guide**). Setup also asks for it.
 - Open **Settings, Channels, Languages** to see what CouchElephant found for
   each channel. If it is wrong, choose the language yourself. Your choice
   always wins, and it is kept in an export.
 
 ## Network and channel limits
 
-Plex can limit a rule to one channel, or to none. It cannot say "only ABC, CBS
-and FOX". CouchElephant can.
+CouchElephant can limit a rule to "only ABC, CBS and FOX". (A Plex rule takes
+one channel, or none.)
 
 In the record panel, open **Filter networks** and **Filter channels**.
 
@@ -92,12 +94,12 @@ In the record panel, open **Filter networks** and **Filter channels**.
 - CouchElephant applies the limit before it picks the airing. It picks the best
   broadcast from the ones you allow. If nothing qualifies, it says so, for
   example "no airing is on ABC or CBS".
-- Network names come from Plex's guide. Plex writes a channel as `41.1 KQGGDT
-  (NBC)`. The name in brackets is the network.
+- Network names come from the guide. In a Plex house, Plex writes a channel as
+  `41.1 KQGGDT (NBC)`. The name in brackets is the network.
 
-A rule with a limit like this stays with CouchElephant. The bar at the top of
-the record panel tells you who will own the rule: amber means CouchElephant,
-blue-grey means Plex.
+In a Plex house, a rule with a limit like this stays with CouchElephant. The
+bar at the top of the record panel tells you who will own the rule: amber
+means CouchElephant, blue-grey means Plex.
 
 ## Other kinds of pass
 
@@ -110,16 +112,16 @@ A blank value does not count as a match. A guide does not rate every show. Each
 condition has an **or blank** switch, off at first, for programs without that
 value.
 
-## Plex settings on a pass
+## Plex settings on a pass (Plex houses)
 
-Every pass offers Plex's own settings, such as padding, resolution and
+In a Plex house, every pass offers Plex's own settings, such as padding, resolution and
 commercial detection. Each setting has Plex's own explanation as a tooltip.
 When you change a pass, CouchElephant also changes the recordings it already
 booked.
 
 ## Cancel
 
-Open the recording and cancel it. CouchElephant removes it from Plex. If a
+Open the recording and cancel it. In a Plex house, CouchElephant removes it from Plex. If a
 Plex recording already started, Plex keeps the part it captured. If
 CouchElephant DVR is making the recording, cancelling stops the tuner and
 deletes what was recorded so far.

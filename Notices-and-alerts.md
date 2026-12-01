@@ -1,6 +1,6 @@
 # Notices and alerts
 
-CouchElephant records only from what Plex offers it. So it checks that Plex
+CouchElephant records only from what the guide offers it. In a Plex house it checks that Plex
 does its own job. It checks again at every sync.
 
 A **notice** is a message about a problem. When there is a problem, a badge
@@ -11,6 +11,8 @@ Alerts send the same messages to places you will see them. See
 [Alerts](#alerts) below.
 
 ## What each notice means
+
+Notices that name Plex show only in a Plex house.
 
 | Notice | What it means | What to do |
 | --- | --- | --- |

@@ -1,6 +1,7 @@
 - [[Home]]
 - [[Install]]
-- [[Connect to Plex|Connect-to-Plex]]
+- [[Set up without Plex|Set-up-without-Plex]]
+- [[Connect to Plex (optional)|Connect-to-Plex]]
 - [[Record your teams|Record-your-teams]]
 - [[The guide|The-guide]]
 - [[The apps|The-apps]]

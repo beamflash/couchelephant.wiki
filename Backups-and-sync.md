@@ -1,11 +1,13 @@
 # Backups and sync
 
-Most of what CouchElephant holds is a copy. The guide, the channels, the teams
-and Plex's own schedule all come from Plex. They rebuild in seconds.
+Most of what CouchElephant holds is a copy. The guide and the channels come
+from your guide sources and tuners (and, in a Plex house, from Plex). They
+rebuild by themselves.
 
 What you decided cannot be rebuilt:
 
-- Passes: teams, programmes, smart filters, source limits and Plex settings.
+- Passes: teams, programmes, smart filters, source limits, keep rules, and
+  Plex settings in a Plex house.
 - The recordings you booked, and which pass booked each one.
 - Channel artwork that you added.
 - Settings, accounts, and alert destinations.
@@ -78,11 +80,13 @@ works as usual.
 
 ## What is not backed up
 
-- The guide. It rebuilds from Plex.
-- Your recordings. They are files in your Plex library. Plex owns them.
+- The guide. It rebuilds from its sources.
+- Your recordings. They are files in the CouchElephant library folder, or in
+  your Plex library in a Plex house. Back up that folder yourself.
 
-## The sync from Plex
+## The guide sync
 
-CouchElephant also syncs with Plex itself. The guide refreshes every 60 minutes
-by default. Change the time in **Settings, Plex, Guide**. The sync icon in the
+Each guide source refreshes on its own schedule. An XMLTV guide refreshes
+every 12 hours by default. In a Plex house, the Plex guide refreshes every 60
+minutes by default; change the time in **Settings, Plex, Guide**. The sync icon in the
 header runs one now. Its tooltip shows the last result.

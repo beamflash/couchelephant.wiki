@@ -3,7 +3,7 @@
 Start with the notice. If the sync button in the header has a badge, press it
 and read the notice. See [[Notices and alerts|Notices-and-alerts]].
 
-## Plex recorded the wrong airing
+## Plex recorded the wrong airing (Plex houses)
 
 This is the problem CouchElephant exists to fix. Plex picks a repeat when it
 should pick the live game.
@@ -17,10 +17,10 @@ should pick the live game.
 
 ## A recording is missing
 
-- Is **Preview mode** on? Then nothing was booked. Turn it off.
+- In a Plex house, is **Preview mode** on? Then nothing was booked. Turn it off.
 - Open the pass. It shows what it will record next, and why it skipped a game.
-- Is the game in the guide? Plex's guide reaches about twelve days ahead. A game
-  further out is only a plan until Plex lists it.
+- Is the game in the guide? A guide reaches about two weeks ahead. A game
+  further out is only a plan until the guide lists it.
 - Did the pass say "waiting for this team to appear in the guide"? The team has
   not been in the guide yet. It will start when the team appears.
 - Was the channel encrypted (DRM) or an ATSC 3.0 channel? Nobody can record
@@ -31,7 +31,8 @@ should pick the live game.
 
 ## A tuner is busy
 
-CouchElephant never takes a tuner that Plex is using. If every tuner is busy
+In a Plex house, CouchElephant never takes a tuner that Plex is using. A
+playlist has its own stream limit, set in **Settings, Playlists**. If every tuner is busy
 when a recording is due, CouchElephant DVR keeps trying until the broadcast
 ends. You get a short recording, not none.
 
@@ -40,7 +41,7 @@ If you record one game on two channels (see **Channels per game** in
 Before you save, CouchElephant warns you if that is more than your tuners can do.
 Set **Channels per game** back to **One airing per game**, or add a tuner.
 
-## Folder permissions
+## Folder permissions (Plex houses)
 
 A recording finishes, but it does not appear in Plex. The copy into the library
 failed because CouchElephant cannot write to a folder that Plex made.
@@ -75,7 +76,7 @@ See [[Connect to Plex|Connect-to-Plex]] for the folder check and warning.
   changed (for example you restored onto a new computer). Forget the server in the
   app. Pair again at home.
 
-## CouchElephant cannot reach Plex
+## CouchElephant cannot reach Plex (Plex houses)
 
 - The address must work from inside the container. `127.0.0.1` does not.
 - Press **Test connection** in **Settings, Plex**. See

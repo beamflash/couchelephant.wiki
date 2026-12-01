@@ -8,7 +8,7 @@ loads more as you scroll to the edge.
 | Color | Meaning |
 | --- | --- |
 | Amber | CouchElephant booked this recording. |
-| Blue-grey | Plex booked this recording. |
+| Blue-grey | Plex booked this recording (Plex houses only). |
 | Faded amber | A live broadcast. |
 
 Open a programme to see every airing of it. It shows which airing is live and
