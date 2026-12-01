@@ -5,7 +5,7 @@ Plex. See [[Set up without Plex|Set-up-without-Plex]].
 
 ## Sign in with Plex
 
-1. Open CouchElephant. On the setup page (or in **Settings, Plex**), press
+1. Open CouchElephant. On the setup page (or in **Settings, Plex, Server**), press
    **Sign in with Plex**.
 2. A four-character code shows on the page.
 3. Open [plex.tv/link](https://plex.tv/link). Sign in to Plex if it asks. Type
@@ -33,7 +33,7 @@ If plex.tv cannot be reached, press **Enter it yourself**.
   `Preferences.xml`. CouchElephant keeps it in its own database and never
   writes it to a log.
 
-On the setup page the button is **Test and save**. In **Settings, Plex** it is
+On the setup page the button is **Test and save**. In **Settings, Plex, Server** it is
 **Test connection**. Either one tells you which part failed:
 
 | It says | What to do |
@@ -79,9 +79,10 @@ makes a folder for each show and each season. Plex often makes these folders
 with its own user, and other users cannot write in them. Then the copy fails.
 
 To prevent this, run CouchElephant as the same user as Plex. Set `PUID` and
-`PGID` to match the user Plex runs as. **Settings, Recording** says which user made your library's folders.
+`PGID` to match the user Plex runs as. **Settings, Recording, CouchElephant DVR** says which user made your
+library's folders.
 
-CouchElephant also checks the folders. (This check is new in the next version.)
+CouchElephant also checks the folders.
 
 - It checks the show and season folders in each library, and again each day.
 - When a recording is booked, it checks the folder that recording will use. If

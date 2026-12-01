@@ -2,8 +2,10 @@
 
 CouchElephant has an app for iPhone, iPad and Apple TV. The apps play what
 CouchElephant records, tune live channels, show the guide, and record from it.
-They are in TestFlight for now. The apps need CouchElephant DVR turned on (see
-[[Install]]).
+They are in TestFlight for now (version 1.5.37: iPhone and iPad build 25, Apple
+TV build 32). The apps are optional, and the server works fully without them.
+They need CouchElephant DVR turned on (see [[Install]]). With no Plex, it
+already is.
 
 ## Connect an app
 
@@ -27,29 +29,32 @@ If you turned on accounts, the app shows a six-letter code. Type that code in
 **Settings, Recording, Televisions** in the web app. That lets the device in.
 A phone is listed there too. Each device has its own settings.
 
-## The three tabs
+## The four tabs
 
 - **Home.** What is recording now (with **Start from beginning** and **Join
   live**), recent recordings, and what is on now. In a Plex house, a recording that Plex is
   making shows a lock. You cannot play it until Plex finishes it.
 - **Guide.** Every channel for the next day. An orange line marks the time now.
-  Open a programme to see its details and every way to record it. While you
+  The tabs at the top are All, Favorites, News and Sports. Open a programme to
+  see its details and every way to record it. While you
   watch live TV, press down on the Apple TV remote (or swipe up or down, or
   press Guide, on a phone) to open the guide over the picture.
 - **Recordings.** Under **Set to record**: Scheduled (an agenda and a
   calendar), Sports pass, and Season pass. Open a pass to change who records
   it, its padding and the networks it may use, or to pause or remove it. Below
   that is everything recorded, with All, Sports, TV and Movies.
+- **Settings.** This device's settings, and **Report an issue**.
 
 Long-press anything to open a menu for it. **Delete** shows in that menu only
 if **Allow delete** is on for that device in **Settings, Recording,
-Televisions**.
+Televisions**. **Allow settings** in the same place lets a television change
+Settings.
 
 ## Top Shelf (Apple TV)
 
 When you leave the CouchElephant app on the Apple TV home screen, the Top Shelf
-shows two rows: **Recording now** and **Recent recordings**. Choose a recording
-to open it. In a Plex house, recordings that Plex made are not listed, because the app cannot
+shows two rows: **Recording now** and **Recent recordings**. Each recording has
+its picture. Choose one to open it. In a Plex house, recordings that Plex made are not listed, because the app cannot
 play them.
 
 ## Background play and AirPlay (iPhone and iPad)

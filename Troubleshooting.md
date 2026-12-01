@@ -12,7 +12,7 @@ should pick the live game.
    [[Record your teams|Record-your-teams]].
 2. If Plex has its own rule for the same team, remove it. Then Plex does not
    book the repeat too.
-3. Check that **Preview mode** is off in **Settings, Recording**. In Preview
+3. Check that **Preview mode** is off in **Settings, Recording, Behaviour**. In Preview
    mode, CouchElephant shows its choice and writes nothing to Plex.
 
 ## A recording is missing
@@ -32,7 +32,8 @@ should pick the live game.
 ## A tuner is busy
 
 In a Plex house, CouchElephant never takes a tuner that Plex is using. A
-playlist has its own stream limit, set in **Settings, Playlists**. If every tuner is busy
+playlist has its own stream limit, set when you add or edit the playlist, in **Settings, Guide,
+Sources**. If every tuner is busy
 when a recording is due, CouchElephant DVR keeps trying until the broadcast
 ends. You get a short recording, not none.
 
@@ -79,7 +80,7 @@ See [[Connect to Plex|Connect-to-Plex]] for the folder check and warning.
 ## CouchElephant cannot reach Plex (Plex houses)
 
 - The address must work from inside the container. `127.0.0.1` does not.
-- Press **Test connection** in **Settings, Plex**. See
+- Press **Test connection** in **Settings, Plex, Server**. See
   [[Connect to Plex|Connect-to-Plex]].
 - Right after Plex starts, it can answer "Maintenance" for more than a minute.
   This is normal. CouchElephant waits.

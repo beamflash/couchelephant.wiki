@@ -12,7 +12,12 @@ What you decided cannot be rebuilt:
 - Channel artwork that you added.
 - Settings, accounts, and alert destinations.
 
-Open **Settings, Backup and restore**. It has three tools. Each one protects you
+The export and the database copy do not hold your guide sources, playlists or
+channel links. A snapshot does, when **Include the database files as well as
+the export** is on (it is on at first). After a move with only an export, add
+your guides and playlists again.
+
+Open **Settings, Backup & restore**. It has three tools. Each one protects you
 from a different mistake.
 
 | Tool | It protects you when... |
@@ -45,8 +50,9 @@ anything. You have two choices:
 
 ## Snapshots
 
-A snapshot job says what to keep, where to put it, how often, and how many to
-keep. Each run writes one zip file. You can add the database files too.
+Press **Add a backup job**. A job says what to keep, where to put it, how often,
+and how many to keep. Each run writes one zip file. It can hold the database
+files too.
 
 - A job removes only its own old files. Two jobs can share one folder.
 - **Encryption is off at first.** Type a passphrase and the zip uses AES-256. 7-Zip,
@@ -87,6 +93,6 @@ works as usual.
 ## The guide sync
 
 Each guide source refreshes on its own schedule. An XMLTV guide refreshes
-every 12 hours by default. In a Plex house, the Plex guide refreshes every 60
-minutes by default; change the time in **Settings, Plex, Guide**. The sync icon in the
+every 12 hours by default, and a playlist every 24. In a Plex house, the Plex guide refreshes every 60
+minutes by default; change the time in **Settings, Plex, Guide** (**Sync interval**, from 5 to 1440 minutes). The sync icon in the
 header runs one now. Its tooltip shows the last result.

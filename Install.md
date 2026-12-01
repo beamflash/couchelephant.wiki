@@ -11,7 +11,8 @@ Pick one way to install it.
 
 1. Open [couchelephant.app](https://couchelephant.app).
 2. Download the installer for your system.
-3. Run it.
+3. Run it. On a Mac, open the disk image and drag CouchElephant to
+   Applications.
 
 On Linux, this one line picks the right package for you:
 
@@ -43,7 +44,7 @@ docker run -d --name couchelephant --restart unless-stopped \
 - The image works on `amd64` and `arm64` (a Raspberry Pi is fine).
 - The same image is on Docker Hub as `datbird/couchelephant`. Use the
   `ghcr.io` address if you can. Docker Hub limits how many times you can pull.
-- To stay on one version, use a number as the tag, for example `:1.5.37`.
+- To stay on one version, use a number as the tag, for example `:1.5.53`.
   The tag `:1` follows fixes inside version 1.
 - The repository also has a `docker-compose.yml` file.
 
@@ -92,15 +93,17 @@ You do not need to change anything else. Everything else is set in the app.
 Open `http://your-computer:8710` in a browser. A setup page opens and asks
 if you use Plex.
 
-- **No Plex:** follow [[Set up without Plex|Set-up-without-Plex]].
-- **Plex:** choose the time zone and your preferred TV language, then press
-  **Sign in with Plex** and follow [[Connect to Plex|Connect-to-Plex]].
+- **No Plex:** press **No Plex** and follow
+  [[Set up without Plex|Set-up-without-Plex]].
+- **I use Plex:** choose the time zone and your preferred TV language, then
+  press **Sign in with Plex** and follow [[Connect to Plex|Connect-to-Plex]].
 
 See [[XMLTV guides|XMLTV-guides]] and [[IPTV playlists|IPTV-playlists]] for
 the guide and the playlists.
 
-After setup, CouchElephant shows a QR code. Scan it with an iPhone or iPad
-camera to connect the optional app.
+In a Plex house, setup ends with a QR code. With no Plex, you find the QR code
+in **Settings, Recording, Televisions**. Scan it with an iPhone or iPad camera
+to connect the optional app.
 
 Two things can wait:
 
@@ -109,7 +112,7 @@ Two things can wait:
   accounts in **Settings, Accounts**.
 - **Preview mode (Plex houses).** Preview mode is on at first. Rules show which airing they
   would pick, but nothing goes to your DVR. Watch the choices for a while. Then
-  turn Preview mode off in **Settings, Recording**.
+  turn Preview mode off in **Settings, Recording, Behaviour**.
 
 ## Environment settings
 

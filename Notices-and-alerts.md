@@ -19,7 +19,7 @@ Notices that name Plex show only in a Plex house.
 | **Plex is not refreshing its TV guide** | The Plex task "Refresh EPG Guides" is off. The guide will never grow. | In Plex, open **Settings, Scheduled Tasks** and turn it back on. |
 | **Plex's TV guide has not refreshed** | Plex missed its own refresh time. Nothing new reaches the guide, so it gets shorter each day. | In Plex, open **Live TV & DVR** and refresh the guide. If it goes stale again, the fault is in Plex's scheduler. |
 | **The guide is running out** | Plex's guide reaches only a few days ahead. Anything further cannot be found or recorded. | A healthy guide reaches about two weeks. Refresh it in Plex. |
-| **Plex could not be reached** | The sync could not talk to Plex. | Check that Plex is on. Check the address and token in **Settings, Plex**. |
+| **Plex could not be reached** | The sync could not talk to Plex. | Check that Plex is on. Check the address and token in **Settings, Plex, Server**. |
 | **A team you follow has no games in the guide** | Nothing in the guide matches a team pass. This is normal out of season. | Check the team is spelled as Plex spells it. Check the guide reaches far enough ahead. |
 | **A scheduled recording does not match its pass** | Plex holds a recording that differs from what the pass asks for. It is too close to the game to change safely. | Cancel the recording and book it again from the **Recordings** page, if the difference matters. |
 | **A recording could not be put right** | CouchElephant tried to book a recording again and Plex refused. | Check the recording on the **Recordings** page. The next sync tries again. |
@@ -27,7 +27,13 @@ Notices that name Plex show only in a Plex house.
 | **A Plex library folder will block a recording** (warning) | CouchElephant cannot write to a show or season folder in your Plex library. A recording is booked that will go into it. | Run the command in the notice. See [[Connect to Plex|Connect-to-Plex]], "Folder permissions". |
 | **A recording cannot be saved to Plex** (red) | A recording started or finished, and CouchElephant cannot write to the folder it must go into. | Run the command in the notice. Then the recording is saved. |
 
-The folder notice is new in the next version.
+More notices:
+
+| Notice | What it means | What to do |
+| --- | --- | --- |
+| **A pass has found nothing for two weeks** | A series pass booked before, and now nothing in the guide matches. This shows only after your guide source changed. | Check that the channel is linked to a guide that lists the show. See [[XMLTV guides|XMLTV-guides]]. |
+| **A recording could not be given its details** | A recording has no title, and CouchElephant could not find one. | Nothing. It looks again each day. |
+| **Channels moved off the Plex guide** (a tip, Plex houses only) | You linked a Plex channel to another guide. Its upcoming recordings moved from Plex to CouchElephant. The notice counts them. | Nothing. CouchElephant records that channel from now on. |
 
 A suggestion can also show, for example "Two optional keys would fill in more
 of what you follow". You can dismiss a suggestion. You cannot dismiss a

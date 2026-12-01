@@ -19,23 +19,24 @@ your guide, records, and keeps its own library of recordings.
 
 ## First run
 
-Open `http://your-computer:8710`. On the setup page, press **No Plex**. Each
-step can wait. All of it is also in **Settings**.
+Open `http://your-computer:8710`. On the setup page, press **No Plex**. Pick your
+time zone and TV language, then press **Start**. Each step after that can
+wait. All of it is also in **Settings**.
 
 The setup page opens once. When setup is done it stays closed, even if you
 later remove every tuner or guide. After that, change things in **Settings**.
 
 1. **Tuners.** CouchElephant lists the HDHomeRun boxes it finds on your
-   network. If yours is not listed, type its address. In Docker, use
-   `--network host` so it can find them.
-2. **Playlists.** Optional. Press **Add a playlist (M3U)** and give its link
-   or file path. A playlist of more than 500 channels starts with every channel
-   off. Pick the groups later in **Settings, Playlists**. Its channels are
-   numbered from 1000.
-3. **Guide.** Add an XMLTV file or link.
-4. **Recordings.** Choose where finished recordings are kept, then press
-   **Check and finish**. CouchElephant checks it can write there. The guide
-   opens.
+   network. If yours is not listed, type its address and press **Add by
+   address**. In Docker, use `--network host` so it can find them. You can
+   also press **Add a playlist (M3U)** here and give its link or file path. A
+   playlist of more than 500 channels starts with every channel off. Pick the
+   groups later in **Settings, Guide, Sources**. Its channels are numbered from
+   1000.
+2. **Guide.** Add an XMLTV file or link.
+3. **Library folder.** Choose where finished recordings are kept, or leave it
+   blank for the default. Press **Check and finish**. CouchElephant checks it
+   can write there. The guide opens.
 
 ## How channels get their guide
 
@@ -45,7 +46,7 @@ CouchElephant links each tuner channel to a guide channel by itself:
 2. Else a matching channel number.
 3. Else a matching name or call sign.
 
-Change any link in **Settings, Channels**. A channel with no guide shows a
+Change any link in **Settings, Channels, Numbers and guide**. A channel with no guide shows a
 **No guide** row in the guide. You can still watch it live and record it by
 time: press **Record by time**, give a title, a start and an end, and press
 **Record**. One recording by time can run up to 12 hours, and can start up to
@@ -83,5 +84,6 @@ it, in the same guide.
   booked by CouchElephant.
 - If you link a Plex channel to another guide, CouchElephant takes it over and
   books its future recordings itself.
-- When an antenna and a playlist carry the same channel, choose which goes
-  first in **Settings, Channels**.
+- With no Plex, you can choose which of an antenna and a playlist goes first
+  when both carry a channel, in **Settings, Channels, Numbers and guide**. That
+  choice is hidden once Plex is added.

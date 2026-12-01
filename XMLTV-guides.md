@@ -8,7 +8,8 @@ CouchElephant ships no guide. You bring your own.
 
 ## Add a guide
 
-1. Open **Settings, Guide, Sources**.
+1. Open **Settings, Guide, Sources**. (In a Plex house, it is **Settings,
+   Plex, Sources**.)
 2. Add an XMLTV guide. Give it a name, and its link or its file path.
 3. Press **Add**. CouchElephant reads it right then. If it cannot, it says why
    and saves nothing.
@@ -33,9 +34,10 @@ shows it in a log or a report.
 | --- | --- |
 | **Refresh hours** | How often it reads the guide. 12 at first. From 1 to 168. |
 | **Time fix** | Hours to add or take off every time in the file, from -24 to 24. Use it when a guide writes its times in the wrong zone. 0 at first. |
-| **On or off** | Turn a guide off without losing it. |
+| **Turn off** | Turn a guide off without losing it. **Turn on** brings it back. |
 
-You can add more than one guide. Press **Refresh** to read one now.
+The add form has the first two. Press **Edit** on a guide to change them later.
+You can add more than one guide. Press **Refresh now** to read one now.
 
 ## How channels get their guide
 
@@ -46,7 +48,7 @@ CouchElephant links each tuner channel to a guide channel by itself:
 3. Else a matching name or call sign.
 
 It leaves a doubtful match unlinked rather than guess. Change any link in
-**Settings, Channels**, or pick **No guide**. A link you choose is kept.
+**Settings, Channels, Numbers and guide**, or pick **No guide**. A link you choose is kept.
 
 ## Removing a guide
 

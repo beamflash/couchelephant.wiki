@@ -1,12 +1,13 @@
 # Schedules Direct
 
-**Schedules Direct is switched off in this version.** CouchElephant has the
-support built, but it stays off until Schedules Direct approves CouchElephant.
-There is no date for that. While it is off, the choice does not show in setup
-or in Settings, and the server refuses it.
+**Schedules Direct is not turned on yet.** CouchElephant has the support
+built, but it ships switched off until Schedules Direct approves CouchElephant.
+There is no date for that. While it is off, you will not see it in setup or in
+**Settings**, and the server refuses it. There is nothing for you to set up
+today.
 
-**Use an XMLTV guide meanwhile.** See [[XMLTV guides|XMLTV-guides]]. An XMLTV
-guide works the same way as everything below, and you can switch later.
+**Use an XMLTV guide.** See [[XMLTV guides|XMLTV-guides]]. It works with every
+feature on this wiki, and it is the only guide choice in this version.
 
 ## What it will do
 
@@ -17,24 +18,19 @@ other countries. When it is on:
   account and never sees anyone else's.
 - It costs about US$35 a year as of 2026-11-29, with a free 7-day trial. Check
   [schedulesdirect.org](https://www.schedulesdirect.org) for the price now.
-- You enter your username and password in **Settings, Guide, Sources**. CouchElephant
-  keeps only a scrambled form of the password.
+- CouchElephant keeps only a scrambled form of your password.
 - A lineup is a list of channels from one provider in your area. You find it
   by country and postal code, then add it.
 - An account can hold up to **4 lineups**, and can add up to **6 lineups a
   day**. Both are Schedules Direct's own limits.
 - It reads 14 days of guide and keeps the pictures on your server.
-- It reads the guide at most once an hour, so a button press that comes too
-  soon says so and waits.
+- It reads the guide at most once an hour.
 - If Schedules Direct refuses your login, CouchElephant stops asking and shows
-  a notice. Sign in again with the right login to start it again.
+  a notice.
 - There is one Schedules Direct source for the whole house.
 
 Channels from a lineup link to your tuner channels the same way as any other
 guide. See [[Set up without Plex|Set-up-without-Plex]].
 
-## Removing it
-
-Remove it from **Settings, Guide, Sources**. A window lists what will go and asks you
-to confirm with the red **Remove** button. See
-[[XMLTV guides|XMLTV-guides]] for what removal does.
+This page will get the setup steps when the switch is turned on. Watch the
+[[Changelog]] for it.

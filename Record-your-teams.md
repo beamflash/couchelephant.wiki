@@ -26,8 +26,8 @@ Your passes are listed on the **Recordings** page, under **Sports pass**.
 ### Which teams you can follow
 
 CouchElephant has its own list of 1,310 teams. It covers the NFL, NBA, MLB,
-NHL, WNBA, MLS, NWSL, 929 US college teams, and the main leagues and second
-divisions of England, Spain, Italy, Germany, France and Mexico. You can follow
+NHL, WNBA, MLS, NWSL, 929 US college teams, the main leagues of England, Spain, Italy, Germany, France
+and Mexico, and the second divisions of England, Spain, Italy and Germany. You can follow
 a team in the off-season.
 
 If the guide has not shown a team yet, the pass says **waiting for this
