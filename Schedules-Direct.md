@@ -17,7 +17,7 @@ other countries. When it is on:
   account and never sees anyone else's.
 - It costs about US$35 a year as of 2026-11-29, with a free 7-day trial. Check
   [schedulesdirect.org](https://www.schedulesdirect.org) for the price now.
-- You enter your username and password in **Settings, Guide**. CouchElephant
+- You enter your username and password in **Settings, Guide, Sources**. CouchElephant
   keeps only a scrambled form of the password.
 - A lineup is a list of channels from one provider in your area. You find it
   by country and postal code, then add it.
@@ -35,6 +35,6 @@ guide. See [[Set up without Plex|Set-up-without-Plex]].
 
 ## Removing it
 
-Remove it from **Settings, Guide**. A window lists what will go and asks you
+Remove it from **Settings, Guide, Sources**. A window lists what will go and asks you
 to confirm with the red **Remove** button. See
 [[XMLTV guides|XMLTV-guides]] for what removal does.

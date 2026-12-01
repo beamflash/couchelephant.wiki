@@ -9,7 +9,7 @@ CouchElephant.
 
 1. Set up the emulator first, so it shows channels. Its own help pages tell
    you how.
-2. In CouchElephant, open the setup page or **Settings, Guide**, and the
+2. In CouchElephant, open the setup page or **Settings, Guide, Sources**, and the
    tuner list.
 3. If the emulator is not listed, type its address, for example
    `http://your-computer:34400`. Use the port its own page shows.

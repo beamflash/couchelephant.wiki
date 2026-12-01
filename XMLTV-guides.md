@@ -8,7 +8,7 @@ CouchElephant ships no guide. You bring your own.
 
 ## Add a guide
 
-1. Open **Settings, Guide**.
+1. Open **Settings, Guide, Sources**.
 2. Add an XMLTV guide. Give it a name, and its link or its file path.
 3. Press **Add**. CouchElephant reads it right then. If it cannot, it says why
    and saves nothing.

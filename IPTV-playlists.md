@@ -9,7 +9,7 @@ time.
 
 ## Add a playlist
 
-1. Open **Settings, Guide**, and find **Playlists**.
+1. Open **Settings, Guide, Sources**, and find **Playlists**.
 2. Under **Add a playlist (M3U)**, give a name, and its link or its file path.
 3. Set **Streams at once** and **Refresh hours**. Press **Add**.
 
