@@ -6,7 +6,7 @@ rebuild by themselves.
 
 What you decided cannot be rebuilt:
 
-- Passes: teams, programmes, smart filters, source limits, keep rules, and
+- Passes: teams, programs, smart filters, source limits, keep rules, and
   Plex settings in a Plex house.
 - The recordings you booked, and which pass booked each one.
 - Channel artwork that you added.

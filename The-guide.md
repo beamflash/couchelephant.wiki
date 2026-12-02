@@ -8,10 +8,10 @@ loads more as you scroll to the edge.
 | Color | Meaning |
 | --- | --- |
 | Amber | CouchElephant booked this recording. |
-| Blue-grey | Plex booked this recording (Plex houses only). |
+| Blue-gray | Plex booked this recording (Plex houses only). |
 | Faded amber | A live broadcast. |
 
-Open a programme to see every airing of it. It shows which airing is live and
+Open a program to see every airing of it. It shows which airing is live and
 why a recording was chosen.
 
 ## Channels with no guide
@@ -29,7 +29,7 @@ give a channel a guide, link it in **Settings, Channels, Numbers and guide**. Se
 
 ## Search
 
-Use the search box above the guide. It finds programmes by:
+Use the search box above the guide. It finds programs by:
 
 - title,
 - show,
@@ -48,11 +48,11 @@ search:
 | --- | --- |
 | **All** | Every channel. |
 | **Favorites** | Only your favorite channels. |
-| **News** | Programmes with the genre News, on any channel. |
-| **Sports** | Sports programmes, on any channel. |
+| **News** | Programs with the genre News, on any channel. |
+| **Sports** | Sports programs, on any channel. |
 
 Only **Favorites** is a list of channels. **News** and **Sports** look at the
-programme, not the channel.
+program, not the channel.
 
 ## Favorite channels
 
@@ -78,5 +78,5 @@ The number next to **Filters** shows how many are on.
 - The **sync button** in the header shows a badge when something needs you. The
   color shows how serious it is. See [[Notices and alerts|Notices-and-alerts]].
 - Small icons on a recording show what booked it: a trophy for a sports pass, a
-  list for a smart filter, a screen for a programme, and a circle for a single
+  list for a smart filter, a screen for a program, and a circle for a single
   broadcast.

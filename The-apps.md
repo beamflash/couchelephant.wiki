@@ -35,7 +35,7 @@ A phone is listed there too. Each device has its own settings.
   live**), recent recordings, and what is on now. In a Plex house, a recording that Plex is
   making shows a lock. You cannot play it until Plex finishes it.
 - **Guide.** Every channel for the next day. An orange line marks the time now.
-  The tabs at the top are All, Favorites, News and Sports. Open a programme to
+  The tabs at the top are All, Favorites, News and Sports. Open a program to
   see its details and every way to record it. While you
   watch live TV, press down on the Apple TV remote (or swipe up or down, or
   press Guide, on a phone) to open the guide over the picture.

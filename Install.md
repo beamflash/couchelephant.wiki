@@ -112,7 +112,7 @@ Two things can wait:
   accounts in **Settings, Accounts**.
 - **Preview mode (Plex houses).** Preview mode is on at first. Rules show which airing they
   would pick, but nothing goes to your DVR. Watch the choices for a while. Then
-  turn Preview mode off in **Settings, Recording, Behaviour**.
+  turn Preview mode off in **Settings, Recording, Behavior**.
 
 ## Environment settings
 

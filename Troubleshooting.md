@@ -12,7 +12,7 @@ should pick the live game.
    [[Record your teams|Record-your-teams]].
 2. If Plex has its own rule for the same team, remove it. Then Plex does not
    book the repeat too.
-3. Check that **Preview mode** is off in **Settings, Recording, Behaviour**. In Preview
+3. Check that **Preview mode** is off in **Settings, Recording, Behavior**. In Preview
    mode, CouchElephant shows its choice and writes nothing to Plex.
 
 ## A recording is missing

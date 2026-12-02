@@ -53,7 +53,7 @@ It leaves a doubtful match unlinked rather than guess. Change any link in
 ## Removing a guide
 
 Press **Remove** next to the guide. A window tells you what goes with it: the
-channels it listed, the programmes, and the recordings that were booked from
+channels it listed, the programs, and the recordings that were booked from
 it and have not started. Nothing happens until you press the red **Remove**
 button. **Keep it** closes the window and changes nothing.
 

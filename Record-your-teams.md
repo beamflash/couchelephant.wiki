@@ -99,14 +99,14 @@ In the record panel, open **Filter networks** and **Filter channels**.
 
 In a Plex house, a rule with a limit like this stays with CouchElephant. The
 bar at the top of the record panel tells you who will own the rule: amber
-means CouchElephant, blue-grey means Plex.
+means CouchElephant, blue-gray means Plex.
 
 ## Other kinds of pass
 
 - **Smart filter.** Records anything that matches your conditions. The panel
   tells you how many programs it would record before you save. A filter that
   would book more than 40 programs asks you to confirm.
-- **Programme or Series.** Records every episode the guide lists.
+- **Program or Series.** Records every episode the guide lists.
 
 A blank value does not count as a match. A guide does not rate every show. Each
 condition has an **or blank** switch, off at first, for programs without that
@@ -150,5 +150,5 @@ For a channel with no guide, press **Record by time** on its row in
 
 Open the recording and cancel it. In a Plex house, CouchElephant removes it from Plex. If a
 Plex recording already started, Plex keeps the part it captured. If
-CouchElephant DVR is making the recording, cancelling stops the tuner and
+CouchElephant DVR is making the recording, canceling stops the tuner and
 deletes what was recorded so far.
