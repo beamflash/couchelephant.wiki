@@ -2,8 +2,8 @@
 
 CouchElephant has an app for iPhone, iPad and Apple TV. The apps play what
 CouchElephant records, tune live channels, show the guide, and record from it.
-They are in TestFlight for now (version 1.5.37: iPhone and iPad build 30, Apple
-TV build 40). The apps are optional, and the server works fully without them.
+They are in TestFlight for now (version 1.5.37: iPhone and iPad build 31, Apple
+TV build 41). The apps are optional, and the server works fully without them.
 They need CouchElephant DVR turned on (see [[Install]]). With no Plex, it
 already is.
 
@@ -38,11 +38,13 @@ A phone is listed there too. Each device has its own settings.
   and briefly shows a banner at the edge of the screen: "Plex finished
   recording. You are now watching Plex's saved copy." (and "Plex removed the ad
   break you were in." if Plex cut a commercial you were inside).
-- **Guide.** Every channel for the next day. An orange line marks the time now.
-  The tabs at the top are All, Favorites, News and Sports. Open a program to
-  see its details and every way to record it. While you
-  watch live TV, press down on the Apple TV remote (or swipe up or down, or
-  press Guide, on a phone) to open the guide over the picture.
+- **Guide.** Channels down the side and time across, paged in windows so large
+  IPTV lineups stay fast. An orange line marks the time now. The filter bar at
+  the top has **Source**, **Category** (genres and IPTV groups), **Favorites**
+  and **Jump**, plus split **Channels** and **Programs** search. Open a program
+  to see its details and every way to record it. While you watch live TV, press
+  down on the Apple TV remote (or swipe up or down, or press Guide, on a phone)
+  to open a compact guide over the picture with its own filter bar and Jump.
 - **Recordings.** Under **Set to record**: Scheduled (an agenda and a
   calendar), Sports pass, and Season pass. Open a pass to change who records
   it, its padding and the networks it may use, or to pause or remove it. Below

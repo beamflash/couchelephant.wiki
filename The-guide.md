@@ -29,41 +29,45 @@ give a channel a guide, link it in **Settings, Channels, Numbers and guide**. Se
 
 ## Search
 
-Use the search box above the guide. It finds programs by:
+Use the search box above the guide (press `/` on the web, or press **Search**
+on Apple TV). Results are split into two tabs:
 
-- title,
-- show,
-- description, and
-- channel name or channel number (for example "Fox").
+- **Channels** finds matching channels by number, call sign, name, network or
+  IPTV group, with **Watch live** and **Show in guide** actions.
+- **Programs** finds upcoming airings by title, show or description, with
+  matching recordings listed below them.
 
-Matching recordings also show under the search results. Press `/` to jump to
-the search box. Search and filters work together on the same list of results.
+Search follows your active guide filter. When a filter is on, press **Search all
+channels** to widen the search without changing your guide filter.
 
-## Tabs
+## Filter bar and Jump
 
-Tabs above the guide narrow what the guide shows. The tab stays on when you
-search:
+The bar above the guide narrows what the grid shows and remembers your choice on
+each device:
 
-| Tab | Shows |
-| --- | --- |
-| **All** | Every channel. |
-| **Favorites** | Only your favorite channels. |
-| **News** | Programs with the genre News, on any channel. |
-| **Sports** | Sports programs, on any channel. |
-
-Only **Favorites** is a list of channels. **News** and **Sports** look at the
-program, not the channel.
+- **Source** picks **All**, **Antenna**, or a specific IPTV playlist (shown only
+  when you have more than one source).
+- **Category** picks a genre (**Sports**, **News**, **Movies**, **Kids**,
+  **Comedy**, **Drama**, **Documentary**, **Reality**, **Sci-Fi**, **Music**,
+  **Talk**) or an IPTV playlist group, with a search box for large lists.
+- **Favorites** keeps only your starred channels, combined with the active
+  source and category.
+- **Jump** (press `# Jump` or `g` on the web, or **Jump** in the apps) goes
+  straight to a channel number. If that channel is hidden by your current
+  filter, CouchElephant temporarily shows all channels without losing your saved
+  filter and offers a one-click **Restore** pill.
 
 ## Favorite channels
 
 - **On the web:** press the star next to a channel.
 - **On iPhone, iPad and Apple TV:** long-press the channel.
 
-Your favorites show on the **Favorites** tab.
+Your favorites show whenever **Favorites** is turned on in the filter bar.
 
 ## Filters
 
-Press **Filters** to open the filter panel.
+Press **Filters** (web) to open the advanced filter panel for extra rules on top
+of the filter bar.
 
 - **Incl** keeps only the airings that match. Each extra include narrows the
   list more.
