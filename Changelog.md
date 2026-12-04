@@ -10,6 +10,10 @@ version is at the top. The full history is also in the
 
 ## Recent highlights
 
+- **1.5.56**: Multiview on Apple TV and iPad: watch up to 9 live channels at
+  once on Apple TV 4K (3rd gen) and newer (up to 4 on older Apple TVs and
+  iPads), with automatic stream downscaling, recording priority, and an
+  optional server live-channel limit. See [[Multiview]].
 - **1.5.55**: Optional playback of Plex DVR recordings in Mode 1 Plex houses
   (finished and in progress), switching smoothly to Plex's saved file and
   mapping timestamps if Plex removes commercials. See

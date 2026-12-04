@@ -2,8 +2,8 @@
 
 CouchElephant has an app for iPhone, iPad and Apple TV. The apps play what
 CouchElephant records, tune live channels, show the guide, and record from it.
-They are in TestFlight for now (version 1.5.37: iPhone and iPad build 25, Apple
-TV build 32). The apps are optional, and the server works fully without them.
+They are in TestFlight for now (version 1.5.37: iPhone and iPad build 30, Apple
+TV build 40). The apps are optional, and the server works fully without them.
 They need CouchElephant DVR turned on (see [[Install]]). With no Plex, it
 already is.
 
@@ -48,6 +48,10 @@ A phone is listed there too. Each device has its own settings.
   it, its padding and the networks it may use, or to pause or remove it. Below
   that is everything recorded, with All, Sports, TV and Movies.
 - **Settings.** This device's settings, and **Report an issue**.
+
+On Apple TV and iPad, **multiview** plays up to 9 live channels at once
+(up to 4 on older Apple TVs and iPads), each on its own tuner. See
+[[Multiview]].
 
 Long-press anything to open a menu for it. **Delete** shows in that menu only
 if **Allow delete** is on for that device in **Settings, Recording,

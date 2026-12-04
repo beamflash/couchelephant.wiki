@@ -95,6 +95,14 @@ your Plex library folders read-only where CouchElephant can read them and
 check the **Can't read a Plex folder** notice. See
 [[Plex recordings in CouchElephant|Plex-recordings-in-CouchElephant]].
 
+## Multiview says no free tuner
+
+Each channel in multiview uses a tuner, and a recording always comes
+first. The message says what holds each tuner ("3 by multiview, 1 by a
+recording of ..."). Remove a tile, or wait for the recording to end. A
+second tile of a channel already on screen, or of a channel being
+recorded, needs no extra tuner. See [[Multiview]].
+
 ## Still stuck
 
 [[Send a report|Send-a-report]]. It gives the maker what is needed to find the

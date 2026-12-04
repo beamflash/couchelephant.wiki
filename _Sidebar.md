@@ -10,6 +10,7 @@
 - [[Record your teams|Record-your-teams]]
 - [[The guide|The-guide]]
 - [[The apps|The-apps]]
+- [[Multiview]]
 - [[Notices and alerts|Notices-and-alerts]]
 - [[Backups and sync|Backups-and-sync]]
 - [[Send a report|Send-a-report]]
