@@ -99,3 +99,12 @@ On Unraid, the notice points you to the **New Permissions** tool instead.
 
 CouchElephant cannot change the permissions itself. Only the owner of the
 folder, or the root user on the NAS, can do that.
+
+## Read-only access for Plex recordings
+
+If Plex makes your recordings (Mode 1, **Who makes a new recording** set to
+**Plex**), CouchElephant can still list and play them in its web pages and apps,
+even while Plex is still recording. Mount your Plex TV and Movies library
+folders where CouchElephant can read them (read-only is enough). CouchElephant
+never writes, renames, moves, deletes or locks files inside a Plex folder. See
+[[Plex recordings in CouchElephant|Plex-recordings-in-CouchElephant]].

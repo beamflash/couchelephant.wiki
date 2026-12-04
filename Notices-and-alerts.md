@@ -34,6 +34,16 @@ More notices:
 | **A pass has found nothing for two weeks** | A series pass booked before, and now nothing in the guide matches. This shows only after your guide source changed. | Check that the channel is linked to a guide that lists the show. See [[XMLTV guides|XMLTV-guides]]. |
 | **A recording could not be given its details** | A recording has no title, and CouchElephant could not find one. | Nothing. It looks again each day. |
 | **Channels moved off the Plex guide** (a tip, Plex houses only) | You linked a Plex channel to another guide. Its upcoming recordings moved from Plex to CouchElephant. The notice counts them. | Nothing. CouchElephant records that channel from now on. |
+| **Can't read a Plex folder** | CouchElephant cannot read a Plex TV or Movies folder on disk. | Mount the folder read-only where CouchElephant can read it or run the permission hint shown in the notice. |
+| **Can't see a Plex recording file yet** | Plex started a recording, but CouchElephant has not found the growing `.grab` file within 2 minutes. | Nothing. Clears automatically when the file appears. |
+| **Not enough room to copy a Plex recording** | Free space on the recordings volume is too low for a temporary copy; Plex's own recording is unaffected. | Free space on the recordings volume or lower **Most copies at once** under **Settings, Recording, Plex recordings**. |
+| **Part of a Plex recording could not be copied** | The `.grab` file shrank or stopped early; the partial copy plays up to the copied time. | Wait for Plex's final file or check disk/mount stability. |
+| **Can't find Plex's final recording file** | 2 hours after the recording ended, CouchElephant still could not locate Plex's saved file. | CouchElephant keeps playing its copy. Check the Plex library mount and logs if it persists. |
+| **Playing a Plex recording from its copy** | Plex altered or cut commercials from the final file and the sound match was not confident. | CouchElephant keeps playing its copy and offers **Plex's cut version** in the menu. |
+| **Plex DVR still has recording rules. CouchElephant records for you, so you can remove them in Plex.** | Mode 2 only: CouchElephant is set to record, and Plex still has its own recording rules. | Open Plex, then Live TV and DVR, then Manage Recordings, and remove rules CouchElephant did not make. |
+
+See [[Plex recordings in CouchElephant|Plex-recordings-in-CouchElephant]] for
+details on the Plex recording notices.
 
 A suggestion can also show, for example "Two optional keys would fill in more
 of what you follow". You can dismiss a suggestion. You cannot dismiss a

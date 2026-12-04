@@ -141,6 +141,11 @@ folder, with the usual TV and movie folder names. Other media players can read
 it. In a Plex house, a recording can move into the Plex library instead. See
 [[Install]].
 
+When **Who makes a new recording** is set to **Plex** (Mode 1), CouchElephant
+still lists and plays finished and in-progress Plex recordings through a
+temporary read-only copy, then switches viewers to Plex's saved file. See
+[[Plex recordings in CouchElephant|Plex-recordings-in-CouchElephant]].
+
 ## Record a channel by time
 
 For a channel with no guide, press **Record by time** on its row in

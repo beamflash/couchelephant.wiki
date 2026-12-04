@@ -85,6 +85,16 @@ See [[Connect to Plex|Connect-to-Plex]] for the folder check and warning.
 - Right after Plex starts, it can answer "Maintenance" for more than a minute.
   This is normal. CouchElephant waits.
 
+## Why CouchElephant never streams video from Plex
+
+CouchElephant never proxies or streams video from Plex's server, by design. It
+reads Plex's library and `.grab` files locally and read-only so playback,
+seeking, live start-from-beginning, and ad skipping work reliably without Plex
+transcoding or dropping the stream. If a Plex recording cannot play here, mount
+your Plex library folders read-only where CouchElephant can read them and
+check the **Can't read a Plex folder** notice. See
+[[Plex recordings in CouchElephant|Plex-recordings-in-CouchElephant]].
+
 ## Still stuck
 
 [[Send a report|Send-a-report]]. It gives the maker what is needed to find the

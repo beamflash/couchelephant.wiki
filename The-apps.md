@@ -32,8 +32,12 @@ A phone is listed there too. Each device has its own settings.
 ## The four tabs
 
 - **Home.** What is recording now (with **Start from beginning** and **Join
-  live**), recent recordings, and what is on now. In a Plex house, a recording that Plex is
-  making shows a lock. You cannot play it until Plex finishes it.
+  live**), recent recordings, and what is on now. In a Plex house where Plex makes recordings (Mode 1), Plex recordings appear
+  here too and play from the start while recording when copying is on. When Plex
+  finishes a recording you are watching, the player moves to Plex's saved copy
+  and briefly shows a banner at the edge of the screen: "Plex finished
+  recording. You are now watching Plex's saved copy." (and "Plex removed the ad
+  break you were in." if Plex cut a commercial you were inside).
 - **Guide.** Every channel for the next day. An orange line marks the time now.
   The tabs at the top are All, Favorites, News and Sports. Open a program to
   see its details and every way to record it. While you
@@ -54,8 +58,8 @@ Settings.
 
 When you leave the CouchElephant app on the Apple TV home screen, the Top Shelf
 shows two rows: **Recording now** and **Recent recordings**. Each recording has
-its picture. Choose one to open it. In a Plex house, recordings that Plex made are not listed, because the app cannot
-play them.
+its picture. Choose one to open it. In a Mode 1 Plex house, finished and in-progress Plex recordings appear here
+too when **Show Plex recordings in the list** is on.
 
 ## Background play and AirPlay (iPhone and iPad)
 

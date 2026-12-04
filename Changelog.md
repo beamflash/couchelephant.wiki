@@ -7,3 +7,10 @@ Every version has release notes on GitHub:
 The notes tell you what was added, changed and fixed in each version. The newest
 version is at the top. The full history is also in the
 [CHANGELOG file](https://github.com/beamflash/couchelephant/blob/main/CHANGELOG.md).
+
+## Recent highlights
+
+- **1.5.55**: Optional playback of Plex DVR recordings in Mode 1 Plex houses
+  (finished and in progress), switching smoothly to Plex's saved file and
+  mapping timestamps if Plex removes commercials. See
+  [[Plex recordings in CouchElephant|Plex-recordings-in-CouchElephant]].

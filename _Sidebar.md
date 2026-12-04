@@ -6,6 +6,7 @@
 - [[Threadfin and Dispatcharr|Threadfin-and-Dispatcharr]]
 - [[Schedules Direct|Schedules-Direct]]
 - [[Connect to Plex (optional)|Connect-to-Plex]]
+- [[Plex recordings in CouchElephant|Plex-recordings-in-CouchElephant]]
 - [[Record your teams|Record-your-teams]]
 - [[The guide|The-guide]]
 - [[The apps|The-apps]]
