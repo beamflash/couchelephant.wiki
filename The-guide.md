@@ -40,22 +40,35 @@ on Apple TV). Results are split into two tabs:
 Search follows your active guide filter. When a filter is on, press **Search all
 channels** to widen the search without changing your guide filter.
 
-## Filter bar and Jump
+## Filter bar, Day bar, and Jump
 
-The bar above the guide narrows what the grid shows and remembers your choice on
-each device:
+The bar above the guide is consistent across the web, iPhone, iPad, Apple TV,
+and live TV overlays, and remembers your choice on each device:
 
-- **Source** picks **All**, **Antenna**, or a specific IPTV playlist (shown only
-  when you have more than one source).
-- **Category** picks a genre (**Sports**, **News**, **Movies**, **Kids**,
-  **Comedy**, **Drama**, **Documentary**, **Reality**, **Sci-Fi**, **Music**,
-  **Talk**) or an IPTV playlist group, with a search box for large lists.
-- **Favorites** keeps only your starred channels, combined with the active
-  source and category.
-- **Jump** (press `# Jump` or `g` on the web, or **Jump** in the apps) goes
-  straight to a channel number. If that channel is hidden by your current
-  filter, CouchElephant temporarily shows all channels without losing your saved
-  filter and offers a one-click **Restore** pill.
+- **Filters** opens one panel with every filter option (and shows a count badge
+  when any are on):
+  - **Source** picks **All**, **Antenna**, or a specific IPTV playlist.
+  - **Category / Group** picks a curated genre (**Sports**, **News**,
+    **Movies**, **Kids**, **Comedy**, **Drama**, **Documentary**, **Reality**,
+    **Sci-Fi**, **Music**, **Talk**) or an IPTV playlist group, with a search
+    box for large lists.
+  - **Airing filters (Include / Exclude)** narrow by kind, genre, or team.
+    Include keeps matching airings; Exclude hides them and wins over Include.
+  - **Clear** resets Source, Category, and airing filters while keeping your
+    Favorites toggle as you set it.
+- **Favorites** is a dedicated standalone toggle right next to **Filters** so
+  you can turn favorite channels on and off in one press.
+- **Jump** (press `# Jump` or `g` on the web, **Jump** in the apps, click the
+  left edge of a channel or the **Channel** header on web and iOS, or press Left
+  from a channel on Apple TV) opens Quick Jump and direct channel entry:
+  - Jump straight to **Top**, **1/4 down**, **Halfway**, **3/4 down**, or
+    **Bottom** of your current filtered channel list.
+  - Enter a channel number directly. If that channel is hidden by your current
+    filter, CouchElephant temporarily shows all channels without losing your
+    saved filter and offers a one-click **Restore** pill.
+- **Day bar** (`Today` plus upcoming days) sits right below the filter bar on
+  the web, iPhone, iPad, and Apple TV guides so you can jump straight to any day
+  in your guide horizon.
 
 ## Favorite channels
 
@@ -63,19 +76,6 @@ each device:
 - **On iPhone, iPad and Apple TV:** long-press the channel.
 
 Your favorites show whenever **Favorites** is turned on in the filter bar.
-
-## Filters
-
-Press **Filters** (web) to open the advanced filter panel for extra rules on top
-of the filter bar.
-
-- **Incl** keeps only the airings that match. Each extra include narrows the
-  list more.
-- **Excl** hides the airings that match. Exclude wins over include.
-- Type in the panel to search the list of filters.
-- **Clear** removes all filters.
-
-The number next to **Filters** shows how many are on.
 
 ## Badges
 
