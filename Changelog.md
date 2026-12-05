@@ -10,6 +10,11 @@ version is at the top. The full history is also in the
 
 ## Recent highlights
 
+- **1.5.58**: IPTV and live stream stabilization: per-source Live buffer
+  setting (`0s` default for HDHomeRun, `10s` default for M3U playlists) using
+  HLS `#EXT-X-START`, direct `-c copy` HLS remuxing for progressive H.264 +
+  AAC streams, raw MPEG-TS HTTP capture without an extra `ffmpeg` hop, and a
+  fix for 1080p60 progressive streams misclassified as interlaced.
 - **1.5.57**: Large Guide redesign for 50 OTA to 100,000 IPTV channels: 2D
   keyset paging, an adaptive Source, Category, and Favorites filter bar, direct
   channel Jump with temporary filter restore, split Channels and Programs search
