@@ -2,8 +2,8 @@
 
 CouchElephant has an app for iPhone, iPad and Apple TV. The apps play what
 CouchElephant records, tune live channels, show the guide, and record from it.
-They are in TestFlight for now (version 1.5.37: iPhone and iPad build 31, Apple
-TV build 41). The apps are optional, and the server works fully without them.
+They are in TestFlight for now (iPhone and iPad build 32, Apple TV build 42).
+The apps are optional, and the server works fully without them.
 They need CouchElephant DVR turned on (see [[Install]]). With no Plex, it
 already is.
 
@@ -40,11 +40,15 @@ A phone is listed there too. Each device has its own settings.
   break you were in." if Plex cut a commercial you were inside).
 - **Guide.** Channels down the side and time across, paged in windows so large
   IPTV lineups stay fast. An orange line marks the time now. The filter bar at
-  the top has **Source**, **Category** (genres and IPTV groups), **Favorites**
-  and **Jump**, plus split **Channels** and **Programs** search. Open a program
-  to see its details and every way to record it. While you watch live TV, press
-  down on the Apple TV remote (or swipe up or down, or press Guide, on a phone)
-  to open a compact guide over the picture with its own filter bar and Jump.
+  the top has one **Filters** button (Source, Category or Group, and airing
+  Include/Exclude filters), a standalone **Favorites** toggle, and **Jump**
+  (Top, 1/4 down, Halfway, 3/4 down, Bottom, plus direct channel numbers, also
+  opened by pressing Left from a channel on Apple TV or tapping the left edge of
+  a channel on iPhone and iPad), plus split **Channels** and **Programs** search
+  and a **Day bar** (`Today` plus upcoming days). Open a program to see its
+  details and every way to record it. While you watch live TV, press down on the
+  Apple TV remote (or swipe up or down, or press Guide, on a phone) to open a
+  compact guide over the picture with its own Filters, Favorites, and Jump bar.
 - **Recordings.** Under **Set to record**: Scheduled (an agenda and a
   calendar), Sports pass, and Season pass. Open a pass to change who records
   it, its padding and the networks it may use, or to pause or remove it. Below
