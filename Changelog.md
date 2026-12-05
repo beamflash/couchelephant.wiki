@@ -10,6 +10,15 @@ version is at the top. The full history is also in the
 
 ## Recent highlights
 
+- **1.5.59**: Unified the `Filters` button (Source, Category/Group, and airing
+  filters) with a standalone `Favorites` toggle across Web, iPhone, iPad, Apple
+  TV, and overlays; added the Day bar to Apple TV and iOS guides; added
+  Top, 1/4, Halfway, 3/4, and Bottom Quick-Jump (triggered from Jump or left of
+  a channel); fixed Apple TV Search Back/Menu returning to Home when search
+  text is present; fixed HTTPS reverse-proxy URLs that caused blank recording
+  thumbnails and Web `manifestLoadError`; and fixed M3U playlist refreshes
+  adopting shifted `tvg-id` entries in place without disabling enabled IPTV
+  channels.
 - **1.5.58**: IPTV and live stream stabilization: per-source Live buffer
   setting (`0s` default for HDHomeRun, `10s` default for M3U playlists) using
   HLS `#EXT-X-START`, direct `-c copy` HLS remuxing for progressive H.264 +
