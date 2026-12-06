@@ -95,6 +95,18 @@ your Plex library folders read-only where CouchElephant can read them and
 check the **Can't read a Plex folder** notice. See
 [[Plex recordings in CouchElephant|Plex-recordings-in-CouchElephant]].
 
+## Live TV stutters or stops on a playlist channel
+
+Some playlist sources send video in bursts, with gaps of several seconds. Give
+the player more video before it starts:
+
+1. In **Settings**, raise the playlist's **Live buffer** (for example 20 s).
+2. In **Settings**, turn off **Start playback before the buffer is full**, or
+   raise **Longest wait before starting anyway** (default 10 s).
+
+With the first setting off, live TV waits for the whole buffer and the spinner
+stays up until then. A channel that sends nothing for a minute shows an error.
+
 ## Multiview says no free tuner
 
 Each channel in multiview uses a tuner, and a recording always comes
