@@ -13,7 +13,10 @@ version is at the top. The full history is also in the
 - **1.5.60**: Live TV can wait for the whole buffer: new **Start playback
   before the buffer is full** setting (on by default) and **Longest wait before
   starting anyway** (10 s by default). A channel that sends nothing for a minute
-  now shows an error instead of spinning.
+  now shows an error instead of spinning. Apple apps (TestFlight TV 43, iPhone
+  and iPad 33): holding a direction in the Apple TV guide now moves one way
+  only, everywhere; Multiview is on the first player bar; the focus ring
+  follows the remote onto Add a channel.
 - **1.5.59**: Unified the `Filters` button (Source, Category/Group, and airing
   filters) with a standalone `Favorites` toggle across Web, iPhone, iPad, Apple
   TV, and overlays; added the Day bar to Apple TV and iOS guides; added
