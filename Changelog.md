@@ -13,7 +13,7 @@ version is at the top. The full history is also in the
 - **1.5.61**: [[Schedules Direct|Schedules-Direct]] guide support is now turned
   on, with 14 days of listings and local artwork caching. Added household-wide
   saved multiview layouts and live-tile recording (`POST /api/tv/live/{id}/record`).
-  Apple apps (TestFlight TV 44, iPhone and iPad 34): one **Multiview** button
+  Apple apps (TestFlight TV 45, iPhone and iPad 35): one **Multiview** button
   offering **Resume previous multiview session** or **Start new multiview
   session**; **Add to a new multiview session** on live guide programs; a
   **Multiview sessions** button to save, load, rename, and delete layouts;
