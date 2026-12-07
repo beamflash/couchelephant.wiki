@@ -12,8 +12,8 @@ CouchElephant fixes the airing Plex picks.
 
 - A tuner: an HDHomeRun box, an emulator such as Threadfin or Dispatcharr, or
   an M3U playlist from your own IPTV provider.
-- A guide: an XMLTV file or link. ([[Schedules Direct|Schedules-Direct]] is off
-  in this version.)
+- A guide: an XMLTV file or link, or a [[Schedules Direct|Schedules-Direct]]
+  account.
 - Or, instead of both: a Plex Media Server with a DVR.
 
 CouchElephant ships no channel lists and no stream links. You bring your own.
@@ -46,7 +46,8 @@ Guides and tuners, without Plex:
 - [[XMLTV guides|XMLTV-guides]]: the guide you bring.
 - [[IPTV playlists|IPTV-playlists]]: M3U playlists as tuners.
 - [[Threadfin and Dispatcharr|Threadfin-and-Dispatcharr]]: emulators as tuners.
-- [[Schedules Direct|Schedules-Direct]]: built, and off in this version.
+- [[Schedules Direct|Schedules-Direct]]: paid guide service with 14 days of
+  listings and artwork.
 
 Then read the other pages when you need them:
 

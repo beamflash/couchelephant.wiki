@@ -46,12 +46,13 @@ The bar above the guide is consistent across the web, iPhone, iPad, Apple TV,
 and live TV overlays, and remembers your choice on each device:
 
 - **Filters** opens one panel with every filter option (and shows a count badge
-  when any are on):
+  when any are on). On Apple TV, iPhone, and iPad, one pinned **Search
+  Filters** box at the top narrows genres, IPTV groups (including server-side
+  lookup for large lineups), and airing filters live as you type:
   - **Source** picks **All**, **Antenna**, or a specific IPTV playlist.
   - **Category / Group** picks a curated genre (**Sports**, **News**,
     **Movies**, **Kids**, **Comedy**, **Drama**, **Documentary**, **Reality**,
-    **Sci-Fi**, **Music**, **Talk**) or an IPTV playlist group, with a search
-    box for large lists.
+    **Sci-Fi**, **Music**, **Talk**) or an IPTV playlist group.
   - **Airing filters (Include / Exclude)** narrow by kind, genre, or team.
     Include keeps matching airings; Exclude hides them and wins over Include.
   - **Clear** resets Source, Category, and airing filters while keeping your
@@ -73,7 +74,9 @@ and live TV overlays, and remembers your choice on each device:
 ## Favorite channels
 
 - **On the web:** press the star next to a channel.
-- **On iPhone, iPad and Apple TV:** long-press the channel.
+- **On iPhone, iPad and Apple TV:** long-press the channel. Long-pressing a live
+  program on Apple TV or iPad also offers **Add to a new multiview session**.
+  Holding a direction on Apple TV moves steadily across the guide from any box.
 
 Your favorites show whenever **Favorites** is turned on in the filter bar.
 

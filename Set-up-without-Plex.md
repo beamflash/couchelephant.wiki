@@ -11,9 +11,8 @@ your guide, records, and keeps its own library of recordings.
     [[Threadfin and Dispatcharr|Threadfin-and-Dispatcharr]].
   - An M3U playlist from your own IPTV provider, as a link or a file. See
     [[IPTV playlists|IPTV-playlists]].
-- **A guide.** An XMLTV file or link. See [[XMLTV guides|XMLTV-guides]].
-  [[Schedules Direct|Schedules-Direct]] is built, and it stays off until
-  Schedules Direct approves CouchElephant.
+- **A guide.** An XMLTV file or link (see [[XMLTV guides|XMLTV-guides]]), or
+  your own [[Schedules Direct|Schedules-Direct]] account.
 - **A recordings folder.** In Docker, mount `/recordings`. The recorder is off
   unless this folder exists. See [[Install]].
 
@@ -33,7 +32,8 @@ later remove every tuner or guide. After that, change things in **Settings**.
    playlist of more than 500 channels starts with every channel off. Pick the
    groups later in **Settings, Guide, Sources**. Its channels are numbered from
    1000.
-2. **Guide.** Add an XMLTV file or link.
+2. **Guide.** Add an XMLTV file or link, or sign in to Schedules Direct and pick
+   your lineups.
 3. **Library folder.** Choose where finished recordings are kept, or leave it
    blank for the default. Press **Check and finish**. CouchElephant checks it
    can write there. The guide opens.

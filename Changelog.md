@@ -10,6 +10,17 @@ version is at the top. The full history is also in the
 
 ## Recent highlights
 
+- **1.5.61**: [[Schedules Direct|Schedules-Direct]] guide support is now turned
+  on, with 14 days of listings and local artwork caching. Added household-wide
+  saved multiview layouts and live-tile recording (`POST /api/tv/live/{id}/record`).
+  Apple apps (TestFlight TV 44, iPhone and iPad 34): one **Multiview** button
+  offering **Resume previous multiview session** or **Start new multiview
+  session**; **Add to a new multiview session** on live guide programs; a
+  **Multiview sessions** button to save, load, rename, and delete layouts;
+  auto-hiding multiview controls after 5 seconds of idle time; **Record** from
+  a tile menu; **Focus view** (1 large tile top-left, remaining tiles along the
+  side and bottom); **Subtitles on other tiles** setting; and one pinned
+  **Search Filters** box over every filter list.
 - **1.5.60**: Live TV can wait for the whole buffer: new **Start playback
   before the buffer is full** setting (on by default) and **Longest wait before
   starting anyway** (10 s by default). A channel that sends nothing for a minute

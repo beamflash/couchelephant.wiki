@@ -8,21 +8,21 @@ turned on for it.
 ## Start it
 
 **From the guide.** Press and hold a channel (on an iPad, touch and hold it)
-and choose **Add to multiview**. With nothing playing, that channel starts as
-live TV and the guide opens to pick a second channel. With multiview open,
-the channel becomes a new tile.
+and choose **Add to multiview**. You can also press and hold a program airing
+now and choose **Add to a new multiview session**. With live TV playing, the
+channel playing becomes tile 1 and the chosen channel becomes tile 2. With
+nothing playing, that channel starts as live TV and the guide opens to pick a
+second channel. With multiview open, the channel becomes a new tile.
 
-**From live TV on Apple TV.** Hold Select or Play/Pause for a moment, or
-press Up while the player's bar is down, then choose **Add a channel** or
-**Multiview**. The channel playing becomes the first tile, on the same tuner.
+**From live TV on Apple TV.** Press **Multiview** on the player bar.
 
 **From live TV on iPad.** Tap the screen and tap **Multiview** at the top.
 
-If you used multiview before, **Multiview** first offers
-**Resume your last multiview (3 channels)** or **Start new**. A resume starts
-the same channels in the same order. If a tuner runs out on the way, it stops
-there and says how many started, for example "Started 2 of 3 channels."
-Nothing starts by itself when the app opens.
+**Multiview** offers **Resume previous multiview session** (when you used
+multiview before) and **Start new multiview session** (opens the guide to pick
+the first channel). Resuming starts the same channels in the same order. If a
+tuner runs out on the way, it stops there and says how many started, for example
+"Started 2 of 3 channels." Nothing starts by itself when the app opens.
 
 While the guide is open to pick, a line at its top says how many tuners are
 busy, for example **Adding to multiview: 2 of 4 tuners in use**, and each
@@ -45,6 +45,31 @@ channel says what it costs:
 At the most this device plays, the line under the grid says
 **Most this device plays: 4** (or **9** on Apple TV 4K 3rd gen and newer).
 
+## Auto-hiding controls and saved layouts
+
+Next to **Add a channel** (or at the trailing edge of the cap line) sits the
+circular **Multiview sessions** button. Both controls fade out after 5 seconds
+of idle time and wake on any remote press, tap, pointer move, or key press.
+
+Press **Multiview sessions** to manage household-wide saved layouts stored on
+the CouchElephant server (up to 30 layouts):
+
+- **Save this multiview...** saves the current channels (2 to 9 tiles), focus
+  ring, and Focus view featured tile under a name you choose.
+- Choose any saved layout in the list to load it, keeping channels that are
+  already playing and starting the rest.
+- Hold Select on Apple TV (or touch and hold on iPad) on a saved layout to
+  **Rename** or **Delete** it.
+
+## Focus view
+
+For 2 to 9 tiles, choose **Focus view** from any tile's menu to make that tile
+large at the top left while the remaining tiles line down the right side and
+then right to left along the bottom. Choose **Focus view** on a small tile to
+swap it into the large spot, or choose **Return to regular view** on the
+featured tile to return to equal tiles in the same order. Focus view is saved
+with both named layouts and your last multiview session.
+
 ## Controls
 
 | | Apple TV (Siri Remote) | iPad |
@@ -57,17 +82,21 @@ At the most this device plays, the line under the grid says
 | Leave | Menu, then **Stop** | the close button top left, or swipe down with two fingers |
 
 The tile menu has **Full screen**, **Swap with...**, **Change channel**,
-**Closed captions** (on the focused tile) and **Remove**. Swap moves two
+**Record** (or disabled **Recording** once active, with a red dot beside the
+tile name), **Focus view** (or **Return to regular view** on the featured tile),
+**Closed captions** (on the focused tile), and **Remove**. Swap moves two
 tiles without reloading them. On an iPad you can also drag a tile onto
 another. Change channel starts the new channel before it stops the old one,
-so a change that fails leaves the tile as it was.
+so a change that fails leaves the tile as it was. **Record** records the live
+program on that tile using the same tuner without interrupting any tile.
 
 Leaving asks **Stop all 3 channels?** with **Stop** and **Keep watching**.
 Stop gives every tuner back within a few seconds. Leaving the app (the Home
 button, or another app) for more than 5 seconds stops multiview too.
 
-Captions follow the focus: with captions on in the app, only the focused tile
-shows them.
+The tile with the focus ring follows your normal captions choice. In
+**Settings**, **Subtitles on other tiles** chooses what the other tiles show:
+**Always** (the default), **Never**, or **Only when I have subtitles on**.
 
 ## Tuners, and what each tile costs
 
