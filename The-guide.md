@@ -19,7 +19,7 @@ why a recording was chosen.
 A channel that has no guide shows a **No guide** row. This is normal for some
 playlist channels. You can still watch it, and you can record it by time:
 
-1. Press **Record by time** on the row.
+1. Press **Record by time** on the row (web, Apple TV, iPad and iPhone).
 2. Give a title, a start and an end.
 3. Press **Record**.
 
@@ -27,10 +27,19 @@ One recording by time can run up to 12 hours and start up to 30 days ahead. To
 give a channel a guide, link it in **Settings, Channels, Numbers and guide**. See
 [[XMLTV guides|XMLTV-guides]].
 
+## The program bar on live TV
+
+On live TV the bar at the bottom of the player spans the program that is on
+now, from its start to its end. The playhead shows where you are inside it, and
+only the part your server has kept is blue, so you can scrub back as far as the
+blue goes. When the program ends the bar moves on to the next one. It works the
+same on the web, Apple TV, iPad and iPhone.
+
 ## Search
 
 Use the search box above the guide (press `/` on the web, or press **Search**
-on Apple TV). Results are split into two tabs:
+on Apple TV, which opens the standard search with the keyboard and Siri dictation
+ready; Menu goes back to the guide). Results are split into two tabs:
 
 - **Channels** finds matching channels by number, call sign, name, network or
   IPTV group, with **Watch live** and **Show in guide** actions.

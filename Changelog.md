@@ -10,6 +10,18 @@ version is at the top. The full history is also in the
 
 ## Recent highlights
 
+- **1.5.62**: Live TV now has a **program bar**: the bottom bar spans the
+  program on now, with the playhead inside it and only the part your server has
+  kept in blue (web, Apple TV, iPad, iPhone). Commercial detection finds more
+  breaks on syndicated and IPTV recordings. A **The guide is running out**
+  notice (also sent to your alert destinations) warns when a guide source
+  reaches less than 12 hours ahead. M3U playlists get **Ignore playlist
+  numbers, start at**. Channels linked to a guide channel that was later
+  dropped are relinked on refresh. Starting live TV is more reliable and
+  leaving multiview gives its tuners back at once. Apple apps (TestFlight TV 47,
+  iPhone and iPad 37): the native Apple TV search with keyboard and Siri ready,
+  **Record by time** on No guide channels, a long press anywhere on a channel
+  box on iPad, and a calendar that uses your local day.
 - **1.5.61**: [[Schedules Direct|Schedules-Direct]] guide support is now turned
   on, with 14 days of listings and local artwork caching. Added household-wide
   saved multiview layouts and live-tile recording (`POST /api/tv/live/{id}/record`).
