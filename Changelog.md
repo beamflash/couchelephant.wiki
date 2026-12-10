@@ -10,6 +10,18 @@ version is at the top. The full history is also in the
 
 ## Recent highlights
 
+- **1.5.64**: Live TV shows **one bar that spans the program on now**, from its
+  start to its end, with the playhead where you are and the part your server has
+  recorded filled in (web, Apple TV, iPad, iPhone). When the program ends the
+  bar moves on to the next one and keeps playing. On iPad and iPhone one set of
+  controls replaces the player's own (program bar, play and pause, back and
+  forward 10 seconds, Picture in Picture, AirPlay, subtitles and audio). On the
+  web one control row replaces the browser's own, with keys: Left and Right step
+  10 seconds, Home first recorded second, End live, Space or K play and pause,
+  M mute, F full screen, C captions. Recordings are unchanged. Apple apps
+  (TestFlight TV 49, iPhone and iPad 39).
+- **1.5.63**: Live TV shows one scrub bar again; the separate program bar from
+  1.5.62 was taken out while the player's own bar was reworked.
 - **1.5.62**: Live TV now has a **program bar**: the bottom bar spans the
   program on now, with the playhead inside it and only the part your server has
   kept in blue (web, Apple TV, iPad, iPhone). Commercial detection finds more

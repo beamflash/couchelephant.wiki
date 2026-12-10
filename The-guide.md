@@ -29,11 +29,14 @@ give a channel a guide, link it in **Settings, Channels, Numbers and guide**. Se
 
 ## The program bar on live TV
 
-On live TV the bar at the bottom of the player spans the program that is on
+On live TV the one bar at the bottom of the player spans the program that is on
 now, from its start to its end. The playhead shows where you are inside it, and
-only the part your server has kept is blue, so you can scrub back as far as the
-blue goes. When the program ends the bar moves on to the next one. It works the
-same on the web, Apple TV, iPad and iPhone.
+only the part your server has recorded is filled, so you can scrub back as far
+as the fill goes. When the program ends the bar moves on to the next one and
+keeps playing. It works the same on the web, Apple TV, iPad and iPhone. On the
+web, Left and Right step 10 seconds, Home goes to the first recorded second, End
+to live, Space or K plays and pauses, M mutes, F is full screen and C turns
+captions on. Recordings keep the usual player controls.
 
 ## Search
 
