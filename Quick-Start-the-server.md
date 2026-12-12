@@ -2,11 +2,16 @@
      See docs/DEVELOPING.md, "Remaking the Quick Start pictures in the wiki". -->
 # Quick Start: the server
 
-This guide takes a new install from nothing to a working guide. It takes about
-five minutes. Plex is not required.
+This guide takes a new install from nothing to a working guide, in about five
+minutes. Plex is not required.
 
-You need a tuner (an HDHomeRun box, an emulator, or an M3U playlist) and an
-XMLTV guide.
+## Which setup is yours?
+
+| You have | Who records | Follow |
+| --- | --- | --- |
+| Plex with its DVR, and you want to keep it | Plex. CouchElephant picks the live airing for each recording. | [Setup 1: Plex records](#setup-1-plex-records) |
+| Plex, and you want to watch recordings while they record | CouchElephant. Finished recordings move into your Plex library. | [Setup 2: CouchElephant records into Plex](#setup-2-couchelephant-records-into-plex) |
+| No Plex | CouchElephant, with its own guide and library. | [Setup 3: No Plex](#setup-3-no-plex) |
 
 ## Install
 
@@ -28,54 +33,99 @@ Pick one way. See [[Install]] for more.
 - **Unraid:** search for **CouchElephant** in **Apps**. Set **Network Type**
   to **Host**.
 
-## Set it up with no Plex
+Then open `http://your-computer:8710` in a browser. The setup page opens.
 
-1. Open `http://your-computer:8710` in a browser. The setup page asks if you
-    use Plex. Press **No Plex**.
+## Setup 1: Plex records
 
-    ![The setup page with No Plex picked](images/qs-server-02-no-plex.png)
-
-2. Pick your time zone and TV language. Press **Start**.
-
-3. **Tuners.** CouchElephant lists the HDHomeRun boxes it finds. If yours is
-    not listed, type its address and press **Add by address**.
-
-    ![A tuner address typed in](images/qs-server-03-tuners.png)
-
-4. If you have an M3U playlist, press **Add a playlist (M3U)**. Type a name and
-    the playlist's link or file, then press **Add this playlist**. Each tuner
-    and playlist shows in the list. Press **Next**.
-
-    ![A tuner box and a playlist added](images/qs-server-04-tuner-added.png)
-
-5. **Guide.** Type your XMLTV file or link. Press **Add this guide**. See
-    [[XMLTV guides|XMLTV-guides]] if you need one.
-
-    ![An XMLTV link typed in](images/qs-server-05-guide.png)
-
-6. **Library folder.** Leave it blank to keep recordings in the recordings
-    folder. Press **Check and finish**.
-
-    ![The library folder step](images/qs-server-06-folder.png)
-
-7. The guide opens. Your channels and their programs are there.
-
-    ![The guide after setup](images/qs-server-07-guide.png)
-
-## Or set it up with Plex
+Plex keeps making every recording. CouchElephant tells Plex which airing to
+record, so a game is recorded live and not from a repeat.
 
 1. On the setup page, press **I use Plex**. Pick the time zone of your Plex
-    server and your TV language.
+   server and your TV language.
 2. Press **Sign in with Plex**. Or press **Enter it yourself**, type your Plex
-    server's address and token, and press **Test and save**.
+   server's address and token, and press **Test and save**.
 
-    ![The Plex address and token typed in](images/qs-server-08-plex.png)
+    ![The Plex address and token typed in](images/qs-plex-01-address.png)
 
 3. Setup ends with a QR code to connect the apps. Press **Open the guide**.
 
-    ![Plex is connected and the QR code shows](images/qs-server-09-plex-done.png)
+    ![Plex is connected and the QR code shows](images/qs-plex-02-done.png)
 
-See [[Connect to Plex|Connect-to-Plex]] for the rest.
+4. Open a program. The live airing is highlighted. Press **Record** next to
+   it, or **Follow** a team to record every game.
+
+    ![A game with its live airing and its repeat](images/qs-plex-03-program.png)
+
+5. Preview mode is on at first. CouchElephant shows which airing it would pick,
+   but changes nothing in Plex. When the choices look right, turn it off in
+   **Settings, Recording, Behavior**.
+
+See [[Connect to Plex|Connect-to-Plex]] for more.
+
+## Setup 2: CouchElephant records into Plex
+
+CouchElephant records from your tuners itself, so you can watch a recording
+from its start while it is still recording. When it ends, CouchElephant moves
+it into your Plex library and asks Plex to scan it.
+
+For Docker, also mount your Plex media folder as `/library`, and set `PUID`
+and `PGID` to the user Plex runs as. See [[Install]].
+
+1. Do steps 1 to 3 of [Setup 1](#setup-1-plex-records).
+2. Open **Settings, Recording, CouchElephant DVR**. Set **New recordings are
+   made by** to **CouchElephant DVR**.
+3. Under **Moving a finished recording into Plex**, press **Use these
+   folders**. Or pick the folder and the Plex library for TV and for movies
+   yourself. Press **Save**.
+
+    ![The Plex folders and libraries for recordings](images/qs-plexdvr-01-folders.png)
+
+4. Record something from the guide. **Recorded by** says **CouchElephant**.
+   You can change it for one recording or one pass.
+
+    ![A recording made by CouchElephant](images/qs-plexdvr-02-record.png)
+
+## Setup 3: No Plex
+
+CouchElephant finds your tuners, gets the guide, records, and keeps its own
+library.
+
+1. On the setup page, press **No Plex**. Pick your time zone and TV language.
+   Press **Start**.
+
+    ![The setup page with No Plex picked](images/qs-noplex-01-start.png)
+
+2. **Tuners.** CouchElephant lists the HDHomeRun boxes it finds on your
+   network. If yours is missing, type its address and press **Add by
+   address**. Press **Add a playlist (M3U)** for an IPTV playlist. Press
+   **Next**.
+
+    ![A tuner box found on the network](images/qs-noplex-02-tuners.png)
+
+3. **Guide.** Press **Use Schedules Direct**. Type your Schedules Direct
+   username and password and press **Sign in**. You need your own account from
+   [schedulesdirect.org](https://www.schedulesdirect.org). Or type an XMLTV
+   file or link instead (see [[XMLTV guides|XMLTV-guides]]).
+
+    ![The Schedules Direct sign-in](images/qs-noplex-03-sd-signin.png)
+
+4. Type your postal code and press **Find lineups**. Press **Add** on your
+   lineup. Press **Done**.
+
+    ![A lineup added](images/qs-noplex-04-sd-lineup.png)
+
+5. **Library folder.** Leave it blank to keep recordings in the recordings
+   folder. Press **Check and finish**.
+
+    ![The library folder step](images/qs-noplex-05-folder.png)
+
+6. The guide opens with your channels and their programs.
+
+    ![The guide after setup](images/qs-noplex-06-guide.png)
+
+### Also send recordings to a Plex server
+
+Coming in the next release.
 
 ## Connect the apps
 
