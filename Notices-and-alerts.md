@@ -55,7 +55,7 @@ notice about a fault.
 A notice on a page nobody has open is a notice nobody reads. Alerts send
 messages out. They are off for a new install.
 
-Open **Settings, Notifications**. Add as many destinations as you like. Give
+Open **Settings, Alerts**. Add as many destinations as you like. Give
 each one a name. Choose which events each one carries. For example, send faults
 to one channel and finished recordings to another.
 

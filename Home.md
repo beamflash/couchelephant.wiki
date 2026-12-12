@@ -36,6 +36,17 @@ The server is MIT licensed.
 
 ## Where to start
 
+The Quick Start guides take you from nothing to a working setup, one step and
+one picture at a time:
+
+- [[Quick Start: the server|Quick-Start-the-server]]
+- [[Quick Start: Apple TV|Quick-Start-Apple-TV]]
+- [[Quick Start: iPhone and iPad|Quick-Start-iPhone-and-iPad]]
+- [[Quick Start: alerts (Discord and Telegram)|Quick-Start-alerts]]
+- [[Can't find the server?|Cant-find-the-server]]
+
+Or read the full pages:
+
 1. [[Install]] CouchElephant.
 2. [[Set up without Plex|Set-up-without-Plex]], or
    [[Connect to Plex|Connect-to-Plex]] if you use Plex's DVR.

@@ -5,7 +5,8 @@ XMLTV guide. Plex is not required. If you use Plex's DVR, CouchElephant can
 use it instead, and it does not have to run on the same computer as Plex.
 See [[Set up without Plex|Set-up-without-Plex]].
 
-Pick one way to install it.
+Pick one way to install it. For a short walk through with pictures, see
+[[Quick Start: the server|Quick-Start-the-server]].
 
 ## Windows, Mac and Linux
 
@@ -62,17 +63,13 @@ why this matters.
 
 ### Let the apps find CouchElephant
 
-On Docker's default network, the container cannot announce itself on your home
-network. The iPhone and Apple TV apps then cannot list it. You have two
-choices:
+Use `--network host`, as above. The repository's `docker-compose.yml` does too.
 
-- Type its address in the app.
-- Run the container with `--network host` instead of `-p 8710:8710`. The apps
-  then list it by name.
-
-If the container is on the default network, also set `COUCHELEPHANT_ADDRESS` to
-the address of the computer on your home network, for example `192.168.1.20`.
-The QR code in Settings uses it.
+On Docker's default bridge network (`-p 8710:8710`), the container cannot
+announce itself on your home network, and the apps cannot list it. Then set
+`COUCHELEPHANT_ADDRESS` to the address of the computer on your home network,
+for example `192.168.1.20`, and type that address in the app. The setup page
+and the QR code show it. See [[Can't find the server?|Cant-find-the-server]].
 
 ## Unraid
 
@@ -101,15 +98,16 @@ if you use Plex.
 See [[XMLTV guides|XMLTV-guides]] and [[IPTV playlists|IPTV-playlists]] for
 the guide and the playlists.
 
-In a Plex house, setup ends with a QR code. With no Plex, you find the QR code
-in **Settings, Recording, Televisions**. Scan it with an iPhone or iPad camera
-to connect the optional app.
+The bottom of the setup page shows the address to type in the optional apps.
+In a Plex house, setup also ends with a QR code. You find both again in
+**Settings, Televisions and sign-in**. Scan the QR code with an iPhone or iPad
+camera to connect the app.
 
 Two things can wait:
 
 - **Sign-in.** A new install does not ask anyone to sign in. That is fine on
   your home network. Before you open CouchElephant to the internet, turn on
-  accounts in **Settings, Accounts**.
+  accounts in **Settings, Televisions and sign-in**.
 - **Preview mode (Plex houses).** Preview mode is on at first. Rules show which airing they
   would pick, but nothing goes to your DVR. Watch the choices for a while. Then
   turn Preview mode off in **Settings, Recording, Behavior**.
