@@ -121,3 +121,7 @@ recorded, needs no extra tuner. See [[Multiview]].
 
 [[Send a report|Send-a-report]]. It gives the maker what is needed to find the
 problem.
+
+## Still stuck?
+
+Email [support@beamflash.com](mailto:support@beamflash.com). Say what you tried and, if you can, send a report first so we have the logs.

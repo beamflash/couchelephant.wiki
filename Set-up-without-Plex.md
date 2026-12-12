@@ -74,9 +74,16 @@ its channels, and the recordings booked from it that have not started. It does
 nothing until you press the red **Remove** button. A recording on the air is
 not stopped, and finished recordings stay.
 
+## Sending recordings to Plex
+
+To keep CouchElephant as your guide and recorder and only put finished
+recordings in a Plex library, tick **Also send recordings to Plex** in
+**Settings, Recording, CouchElephant DVR**. See
+[[Quick Start: the server|Quick-Start-the-server#also-send-recordings-to-a-plex-server]].
+
 ## Adding Plex later (mixed houses)
 
-You can add Plex at any time in **Settings, Guide, Other server**. Plex
+You can add Plex at any time in **Settings, Channel sources, Other server**. Plex
 channels stay with Plex. Your playlists and XMLTV guides keep working next to
 it, in the same guide.
 

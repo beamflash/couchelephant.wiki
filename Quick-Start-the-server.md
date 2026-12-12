@@ -124,7 +124,27 @@ library.
 
 ### Also send recordings to a Plex server
 
-Coming in the next release.
+You can keep this setup and still have finished recordings land in a Plex
+library. CouchElephant stays your guide and your recorder. Plex only gets the
+recordings.
+
+1. Open **Settings, Recording, CouchElephant DVR**. Tick **Also send
+   recordings to Plex**. It is off until you do.
+2. Press **Sign in with Plex** and pick your server. Or type your Plex
+   server's address and token and press **Connect**. The server needs a TV or
+   movie library. It does not need a DVR.
+3. Pick the folder and the Plex library for **TV and sports** and for
+   **Movies**. Press **Save**.
+
+    ![Also send recordings to Plex, with the folders picked](images/qs-noplex-07-plex.png)
+
+When a recording ends and nobody is watching it, CouchElephant moves it into
+that folder and asks Plex to scan it. Recordings already in the CouchElephant
+library move too. For Docker, mount your Plex media folder as `/library` (see
+[[Install]]).
+
+To stop, untick **Also send recordings to Plex**. New recordings stay in the
+CouchElephant library again. Recordings already in Plex stay there.
 
 ## Connect the apps
 

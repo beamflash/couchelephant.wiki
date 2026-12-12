@@ -21,3 +21,4 @@
 - [[Send a report|Send-a-report]]
 - [[Troubleshooting]]
 - [[Changelog]]
+- [Email support](mailto:support@beamflash.com)

@@ -51,3 +51,7 @@ After a crash, the app offers to send a report the next time you open it. It
 asks you once. To stop the offer, turn off the **Crash report** switch under
 "This device" (on Apple TV, next to **Report an issue**). A crash while a video
 plays in the background is not offered.
+
+## Still stuck?
+
+Email [support@beamflash.com](mailto:support@beamflash.com). Say what you tried and, if you can, send a report first so we have the logs.

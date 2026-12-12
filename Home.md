@@ -8,6 +8,11 @@ repeat.
 and its own library. If you already use Plex's DVR, you can connect it, and
 CouchElephant fixes the airing Plex picks.
 
+## Get help
+
+- **Email:** [support@beamflash.com](mailto:support@beamflash.com). A person reads every message.
+- **Send a report:** use **Report a problem** in the apps or the server's web pages. See [[Send a report|Send-a-report]].
+
 ## What you need
 
 - A tuner: an HDHomeRun box, an emulator such as Threadfin or Dispatcharr, or
