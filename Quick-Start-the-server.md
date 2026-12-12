@@ -19,19 +19,18 @@ Pick one way. See [[Install]] for more.
 
 - **Windows, Mac or Linux:** get the installer from
   [couchelephant.app](https://couchelephant.app).
-- **Docker:** use host networking, so the apps can find the server:
-
-    ```bash
-    docker run -d --name couchelephant --restart unless-stopped \
-      --network host \
-      -v /opt/couchelephant/data:/data \
-      -v /opt/couchelephant/recordings:/recordings \
-      -e TZ=UTC \
-      ghcr.io/beamflash/couchelephant:latest
-    ```
-
 - **Unraid:** search for **CouchElephant** in **Apps**. Set **Network Type**
   to **Host**.
+- **Docker:** use host networking, so the apps can find the server:
+
+```bash
+docker run -d --name couchelephant --restart unless-stopped \
+  --network host \
+  -v /opt/couchelephant/data:/data \
+  -v /opt/couchelephant/recordings:/recordings \
+  -e TZ=UTC \
+  ghcr.io/beamflash/couchelephant:latest
+```
 
 Then open `http://your-computer:8710` in a browser. The setup page opens.
 
