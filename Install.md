@@ -147,7 +147,7 @@ command:
 | `/library` | Plex houses only. The folder your Plex library reads. A finished recording moves into it. |
 | `--device /dev/dri` | Lets an Intel or AMD graphics chip make the copy you watch. Without it, the processor does the work. |
 
-Then open **Settings, Recording, CouchElephant DVR**. It says if the recorder
+Then open **Settings, Recording, Who records**. It says if the recorder
 can run, and it shows the tuners it found.
 
 ## Update

@@ -78,7 +78,7 @@ not stopped, and finished recordings stay.
 
 To keep CouchElephant as your guide and recorder and only put finished
 recordings in a Plex library, tick **Also send recordings to Plex** in
-**Settings, Recording, CouchElephant DVR**. See
+**Settings, Recording, Who records**. See
 [[Quick Start: the server|Quick-Start-the-server#also-send-recordings-to-a-plex-server]].
 
 ## Adding Plex later (mixed houses)

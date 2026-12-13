@@ -65,7 +65,7 @@ CouchElephant refreshes from Plex every 60 minutes. You can change this in
 
 This part matters only if CouchElephant DVR is on (see [[Install]]).
 
-Under **Settings, Recording, CouchElephant DVR**, CouchElephant suggests your
+Under **Settings, Recording, Who records**, CouchElephant suggests your
 TV and Movies folders from your Plex libraries. It checks that it can write to
 each one. Nothing is saved until you press **Use these folders**.
 
@@ -79,7 +79,7 @@ makes a folder for each show and each season. Plex often makes these folders
 with its own user, and other users cannot write in them. Then the copy fails.
 
 To prevent this, run CouchElephant as the same user as Plex. Set `PUID` and
-`PGID` to match the user Plex runs as. **Settings, Recording, CouchElephant DVR** says which user made your
+`PGID` to match the user Plex runs as. **Settings, Recording, Who records** says which user made your
 library's folders.
 
 CouchElephant also checks the folders.

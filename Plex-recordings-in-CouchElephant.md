@@ -5,7 +5,7 @@ CouchElephant is a free, open source DVR server that works without Plex. See
 [[Install]] and [[Connect to Plex|Connect-to-Plex]].
 
 When **Who makes a new recording** is set to **Plex** under **Settings,
-Recording, CouchElephant DVR** (and CouchElephant has a recordings folder),
+Recording, Who records** (and CouchElephant has a recordings folder),
 CouchElephant lists and plays Plex DVR recordings in the same **Home** and
 **Recordings** lists as everything else, on the web and in the iPhone, iPad and
 Apple TV apps.

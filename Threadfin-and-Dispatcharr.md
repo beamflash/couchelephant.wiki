@@ -10,7 +10,7 @@ CouchElephant.
 1. Set up the emulator first, so it shows channels. Its own help pages tell
    you how.
 2. In CouchElephant, open the setup page (the **Tuners** step) or **Settings,
-   Recording, CouchElephant DVR**, and look at the tuner list.
+   Recording, Who records**, and look at the tuner list.
 3. If the emulator is not listed, type its address, for example
    `http://your-computer:34400`. Use the port its own page shows.
 4. CouchElephant reads the channel list and adds the channels.

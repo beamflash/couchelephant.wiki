@@ -71,8 +71,8 @@ For Docker, also mount your Plex media folder as `/library`, and set `PUID`
 and `PGID` to the user Plex runs as. See [[Install]].
 
 1. Do steps 1 to 3 of [Setup 1](#setup-1-plex-records).
-2. Open **Settings, Recording, CouchElephant DVR**. Set **New recordings are
-   made by** to **CouchElephant DVR**.
+2. Open **Settings, Recording, Who records**. Set **Record new shows with**
+   to **CouchElephant**.
 3. Under **Moving a finished recording into Plex**, press **Use these
    folders**. Or pick the folder and the Plex library for TV and for movies
    yourself. Press **Save**.
@@ -128,7 +128,7 @@ You can keep this setup and still have finished recordings land in a Plex
 library. CouchElephant stays your guide and your recorder. Plex only gets the
 recordings.
 
-1. Open **Settings, Recording, CouchElephant DVR**. Tick **Also send
+1. Open **Settings, Recording, Who records**. Tick **Also send
    recordings to Plex**. It is off until you do.
 2. Press **Sign in with Plex** and pick your server. Or type your Plex
    server's address and token and press **Connect**. The server needs a TV or

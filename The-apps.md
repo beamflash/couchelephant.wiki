@@ -2,7 +2,7 @@
 
 CouchElephant has an app for iPhone, iPad and Apple TV. The apps play what
 CouchElephant records, tune live channels, show the guide, and record from it.
-They are in TestFlight for now (iPhone and iPad build 39, Apple TV build 49).
+They are in TestFlight for now (iPhone and iPad build 53, Apple TV build 64).
 The apps are optional, and the server works fully without them.
 They need CouchElephant DVR turned on (see [[Install]]). With no Plex, it
 already is.
