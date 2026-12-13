@@ -8,6 +8,38 @@ See [[Set up without Plex|Set-up-without-Plex]].
 Pick one way to install it. For a short walk through with pictures, see
 [[Quick Start: the server|Quick-Start-the-server]].
 
+## Hardware requirements
+
+CouchElephant itself is light (under 200 MB of memory and almost no processor
+use while idle). What you need depends on how many antenna channels you record
+or watch at once, because antenna broadcasts (ATSC 1.0 MPEG-2) are converted
+to H.264 for the viewing copy while most IPTV H.264 streams pass through with
+very little CPU.
+
+| Setup | Processor | Hardware video (GPU) | Memory | Storage | Network |
+| --- | --- | --- | --- | --- | --- |
+| **Minimum** (1 to 2 streams, IPTV-only, or Plex does the recording) | 2-core 64-bit x86 or ARM64 (Raspberry Pi 4/5, NAS, older mini PC) | Optional (IPTV H.264 uses almost no CPU; 1 antenna stream works in software) | 2 GB (1 GB free) | 20 GB+ SSD for `/data` and live buffers, plus library space | Wired 100 Mbps+ (1 Gbps recommended) |
+| **Recommended** (Typical home DVR: 2 to 4 streams) | 4-core modern processor (Intel N100, Core i3/i5, Apple Silicon Mac, Ryzen) | Intel Quick Sync or AMD VAAPI (`/dev/dri` on Linux/Docker) recommended for antenna channels | 4 GB+ | 50 GB+ SSD for `/data` and `/recordings` scratch, plus 1 TB+ for saved recordings | Wired 1 Gbps Ethernet |
+| **Heavy / Multiview** (5 to 9 live tiles or 10,000+ IPTV channels) | 4 to 8 modern cores (Intel Core i5+, Apple Silicon M-series) | Hardware VAAPI / Quick Sync required for multi-stream antenna viewing | 8 GB+ | 100 GB+ SSD for `/data` (large guide search index) and live buffers | Wired 1 Gbps Ethernet |
+
+### Storage and workload guide
+
+- **App data (`/data`):** About 650 MB for 300 channels with 17 days of guide
+  data and cached logos. Plan 2 to 5 GB for very large IPTV lineups (10,000+
+  channels). Keep `/data` on a local SSD for fast guide search.
+- **Antenna recordings (ATSC 1.0):** Plan 2 to 6 GB per hour for the broadcast
+  file (for example, 550 to 900 MB for a 30-minute show, or 15 to 16 GB for a
+  3-hour NFL game), plus 1.5 to 2.5 GB per hour for the temporary viewing copy
+  until it is tidied.
+- **IPTV H.264 recordings:** Plan 1.5 to 3 GB per hour. Progressive H.264 + AAC
+  streams copy directly without re-encoding video.
+- **Scrub preview thumbnails:** About 4 MB per hour of video, built at lowest
+  priority beside the recording and deleted with it.
+- **Ad detection (`comskip`) and audio mapping:** Uses 1 to 2 processor cores
+  briefly after a recording finishes.
+- **Apple apps (optional):** iOS 17+, iPadOS 17+, tvOS 17+, or an Apple Silicon
+  Mac (running the iPad app).
+
 ## Windows, Mac and Linux
 
 1. Open [couchelephant.app](https://couchelephant.app).
