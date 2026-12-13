@@ -56,7 +56,9 @@ creates `nobody`-owned folders that Plex cannot delete).
   `chmod -R a+rwX "/path/to/the/folder"`) on the computer that owns the share.
 - On Unraid, use the **New Permissions** tool.
 
-See [[Connect to Plex|Connect-to-Plex]] for the folder check and warning.
+See [[Connect to Plex|Connect-to-Plex]] for the folder check and warning, and
+[[Network storage and cross-OS setups|Network-storage-and-cross-OS]] for NFS,
+SMB/CIFS, and cross-OS path setup.
 
 ## The apps cannot find the server
 

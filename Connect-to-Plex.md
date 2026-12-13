@@ -105,7 +105,9 @@ chmod -R a+rwX "/path/to/the/folder"
 On Unraid, the notice points you to the **New Permissions** tool instead.
 
 CouchElephant cannot change the permissions itself. Only the owner of the
-folder, or the root user on the NAS, can do that.
+folder, or the root user on the NAS, can do that. For NFS, SMB/CIFS, and
+mixed-OS share setup, see
+[[Network storage and cross-OS setups|Network-storage-and-cross-OS]].
 
 ## Read-only access for Plex recordings
 

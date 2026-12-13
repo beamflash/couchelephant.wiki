@@ -60,7 +60,8 @@ Key Windows details:
   `COUCHELEPHANT_RECORDINGS`.
 - **Plex or NAS library folders:** Use full local paths (such as `D:\TV`) or
   UNC network paths (such as `\\NAS\media\tv`). Avoid relying on mapped drive
-  letters if you run unattended.
+  letters if you run unattended. See
+  [[Network storage and cross-OS setups|Network-storage-and-cross-OS]].
 - **Keep the PC awake:** Disable automatic sleep in Windows Power Settings if
   you schedule recordings while away or overnight.
 - **Update and uninstall:** Run a newer installer over the existing install;
@@ -88,7 +89,8 @@ Key macOS details:
   unless you set `COUCHELEPHANT_RECORDINGS`.
 - **Plex or NAS library folders:** Use full paths (such as `/Volumes/Media/TV`).
   Add mounted SMB/NFS shares to **System Settings, General, Login Items** so
-  they reconnect after a restart.
+  they reconnect after a restart. See
+  [[Network storage and cross-OS setups|Network-storage-and-cross-OS]].
 - **Keep the Mac awake:** Turn off automatic sleep when plugged in under
   **System Settings, Energy** (or **Battery**) so scheduled recordings run on
   time.
@@ -186,7 +188,9 @@ CouchElephant must be able to write to the folders Plex makes. The easy way is
 to run CouchElephant as the same user as Plex. Add the variables `PUID` and
 `PGID`, and set them to match the user Plex runs as. You need them only if you
 use CouchElephant DVR (see below). See [[Connect to Plex|Connect-to-Plex]] for
-why this matters.
+why this matters, and
+[[Network storage and cross-OS setups|Network-storage-and-cross-OS]] for keeping
+`/data` local while mounting NAS shares.
 
 ### Let the apps find CouchElephant
 

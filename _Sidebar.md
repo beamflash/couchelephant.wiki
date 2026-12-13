@@ -5,6 +5,7 @@
 - [[Quick Start: alerts (Discord and Telegram)|Quick-Start-alerts]]
 - [[Can't find the server?|Cant-find-the-server]]
 - [[Install]]
+- [[Network storage and cross-OS|Network-storage-and-cross-OS]]
 - [[Set up without Plex|Set-up-without-Plex]]
 - [[XMLTV guides|XMLTV-guides]]
 - [[IPTV playlists|IPTV-playlists]]
