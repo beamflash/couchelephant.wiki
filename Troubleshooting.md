@@ -42,15 +42,18 @@ If you record one game on two channels (see **Channels per game** in
 Before you save, CouchElephant warns you if that is more than your tuners can do.
 Set **Channels per game** back to **One airing per game**, or add a tuner.
 
-## Folder permissions (Plex houses)
+## Folder permissions and deleting (Plex houses)
 
-A recording finishes, but it does not appear in Plex. The copy into the library
-failed because CouchElephant cannot write to a folder that Plex made.
+A recording fails to copy into Plex, or deleting a recording from CouchElephant
+fails with `HTTP 400`, when CouchElephant and Plex do not run as the same user
+(for example, CouchElephant running as `root` on an NFS share with root squash
+creates `nobody`-owned folders that Plex cannot delete).
 
 - Run CouchElephant as the same user as Plex. Set `PUID` and `PGID` to match
   the user Plex runs as. See [[Install]].
-- Fix one folder: run `chmod -R a+rwX "/path/to/the/folder"` on the computer
-  that owns the folder.
+- In Plex, confirm **Allow media deletion** is on under **Settings, Library**.
+- Fix existing folders: `chown` them to Plex's user (or run
+  `chmod -R a+rwX "/path/to/the/folder"`) on the computer that owns the share.
 - On Unraid, use the **New Permissions** tool.
 
 See [[Connect to Plex|Connect-to-Plex]] for the folder check and warning.

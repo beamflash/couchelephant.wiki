@@ -74,13 +74,20 @@ tells you why it cannot use it here. Type a folder this computer can reach.
 
 ### Folder permissions
 
-When a recording finishes, CouchElephant copies it into your Plex library. Plex
-makes a folder for each show and each season. Plex often makes these folders
-with its own user, and other users cannot write in them. Then the copy fails.
+When a recording finishes, CouchElephant copies it into your Plex library. Both
+apps need write access to the show and season folders:
 
-To prevent this, run CouchElephant as the same user as Plex. Set `PUID` and
-`PGID` to match the user Plex runs as. **Settings, Recording, Who records** says which user made your
-library's folders.
+- If Plex creates a folder as its own user, CouchElephant may not be able to
+  write into it, and the copy fails.
+- If CouchElephant runs as `root` (or another user) without `PUID` and `PGID`,
+  especially on an NFS share with root squash, the copy succeeds but Plex
+  cannot delete the recording later (returning `HTTP 400`).
+
+To prevent both problems, run CouchElephant as the same user as Plex. Set
+`PUID` and `PGID` to match the user Plex runs as. **Settings, Recording, Who
+records** says which user made your library's folders. In Plex, also keep
+**Allow media deletion** on under **Settings, Library** if you want to delete
+recordings from CouchElephant.
 
 CouchElephant also checks the folders.
 
