@@ -40,16 +40,61 @@ very little CPU.
 - **Apple apps (optional):** iOS 17+, iPadOS 17+, tvOS 17+, or an Apple Silicon
   Mac (running the iPad app).
 
-## Windows and Mac
+## Windows
 
-1. Open [couchelephant.app](https://couchelephant.app).
-2. Download the installer for your system (signed Windows installer or signed,
-   notarized macOS disk image for Apple Silicon and Intel).
-3. Run it. On a Mac, open the disk image and drag CouchElephant to
-   Applications.
+1. Open [couchelephant.app](https://couchelephant.app) and download the signed
+   Windows installer (64-bit, publisher Robert Brown).
+2. Run the installer. It bundles `ffmpeg`, `ffprobe`, `comskip`, and `fpcalc`,
+   so you do not need to install extra tools.
+3. CouchElephant starts by itself and sits in the system tray. Choose **Open**
+   from the tray icon to open `http://localhost:8710`.
 
-CouchElephant starts by itself. Its icon is in the tray (Windows) or the menu
-bar (Mac). Choose **Open** from that icon to open the web page.
+Key Windows details:
+
+- **Firewall:** When Windows Defender Firewall prompts on first run, allow
+  CouchElephant on **Private networks** so your Apple TV, iPhone, iPad, and
+  HDHomeRun tuners can find it (TCP port `8710` plus local discovery).
+- **Where files live:** Settings and the database live in
+  `C:\ProgramData\CouchElephant` (back up this folder). Recordings live in
+  `C:\ProgramData\CouchElephant\recordings` unless you set
+  `COUCHELEPHANT_RECORDINGS`.
+- **Plex or NAS library folders:** Use full local paths (such as `D:\TV`) or
+  UNC network paths (such as `\\NAS\media\tv`). Avoid relying on mapped drive
+  letters if you run unattended.
+- **Keep the PC awake:** Disable automatic sleep in Windows Power Settings if
+  you schedule recordings while away or overnight.
+- **Update and uninstall:** Run a newer installer over the existing install;
+  `C:\ProgramData\CouchElephant` stays untouched. Remove the app from Windows
+  **Settings, Apps**.
+
+## macOS
+
+1. Open [couchelephant.app](https://couchelephant.app) and download the signed,
+   notarized disk image (`.dmg`) for **Apple Silicon** or **Intel**.
+2. Open the `.dmg` and drag **CouchElephant** into **Applications**.
+3. Open **CouchElephant** from Applications. It bundles `ffmpeg`, `ffprobe`,
+   `comskip`, and `fpcalc`, and adds an elephant icon to the menu bar. Choose
+   **Open** to open `http://localhost:8710`.
+
+Key macOS details:
+
+- **Local Network permission:** When macOS asks to allow local network access,
+  choose **Allow** (or enable it under **System Settings, Privacy & Security,
+  Local Network**) so CouchElephant can reach HDHomeRun tuners and be found by
+  the Apple apps.
+- **Where files live:** Settings and the database live in
+  `~/Library/Application Support/CouchElephant` (back up this folder).
+  Recordings live in `~/Library/Application Support/CouchElephant/recordings`
+  unless you set `COUCHELEPHANT_RECORDINGS`.
+- **Plex or NAS library folders:** Use full paths (such as `/Volumes/Media/TV`).
+  Add mounted SMB/NFS shares to **System Settings, General, Login Items** so
+  they reconnect after a restart.
+- **Keep the Mac awake:** Turn off automatic sleep when plugged in under
+  **System Settings, Energy** (or **Battery**) so scheduled recordings run on
+  time.
+- **Update and uninstall:** Drag the new app from the `.dmg` into
+  **Applications** to replace it; your data in `~/Library/Application Support/CouchElephant`
+  stays intact. Drag the app to Trash to uninstall.
 
 ## Linux
 
