@@ -17,10 +17,14 @@ minutes. Plex is not required.
 
 Pick one way. See [[Install]] for more.
 
-- **Windows, Mac or Linux:** get the installer from
+- **Windows or Mac:** get the signed installer from
   [couchelephant.app](https://couchelephant.app).
-- **Unraid:** search for **CouchElephant** in **Apps**. Set **Network Type**
-  to **Host**.
+- **Linux (Debian, Ubuntu, Raspberry Pi OS, Fedora, RHEL/Rocky/Alma, openSUSE,
+  Arch):** run `curl -fsSL https://couchelephant.app/install.sh | sudo sh` (both
+  `x86_64` and `arm64`).
+- **Unraid (Docker):** search for **CouchElephant** in **Apps**, set **Network
+  Type** to **Host**, and add a `/recordings` path (plus `/dev/dri` for
+  hardware video and `PUID`/`PGID` in a Plex house).
 - **Docker:** use host networking, so the apps can find the server:
 
 ```bash

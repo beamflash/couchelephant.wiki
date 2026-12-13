@@ -40,21 +40,42 @@ very little CPU.
 - **Apple apps (optional):** iOS 17+, iPadOS 17+, tvOS 17+, or an Apple Silicon
   Mac (running the iPad app).
 
-## Windows, Mac and Linux
+## Windows and Mac
 
 1. Open [couchelephant.app](https://couchelephant.app).
-2. Download the installer for your system.
+2. Download the installer for your system (signed Windows installer or signed,
+   notarized macOS disk image for Apple Silicon and Intel).
 3. Run it. On a Mac, open the disk image and drag CouchElephant to
    Applications.
 
-On Linux, this one line picks the right package for you:
+CouchElephant starts by itself. Its icon is in the tray (Windows) or the menu
+bar (Mac). Choose **Open** from that icon to open the web page.
+
+## Linux
+
+Both `x86_64` (`amd64`) and `arm64` (`aarch64`, including Raspberry Pi 4/5)
+are supported. This one command picks the right package for your distribution
+and starts the `couchelephant` systemd service:
 
 ```bash
 curl -fsSL https://couchelephant.app/install.sh | sudo sh
 ```
 
-CouchElephant starts by itself. Its icon is in the tray (Windows) or the menu
-bar (Mac). Choose **Open** from that icon to open the web page.
+| Distribution family | Package used | Manual install (from GitHub Releases) |
+| --- | --- | --- |
+| **Debian, Ubuntu, Raspberry Pi OS, Linux Mint, Pop!_OS** | `.deb` (`apt-get`) | `sudo apt install ./couchelephant_*_amd64.deb` (or `arm64`) |
+| **Fedora, RHEL, Rocky, AlmaLinux, CentOS, openSUSE** | `.rpm` (`dnf` / `zypper` / `yum`) | `sudo dnf install ./couchelephant-*.x86_64.rpm` (or `zypper install`) |
+| **Arch, Manjaro, and other systemd Linux** | `.tar.gz` into `/opt/couchelephant` | Set `COUCHELEPHANT_FORMAT=tar` with `install.sh`, or unpack the release tarball |
+
+To check or restart the service:
+
+```bash
+systemctl status couchelephant
+sudo systemctl restart couchelephant
+```
+
+To use Intel or AMD hardware encoding on native Linux, make sure the
+`couchelephant` service user belongs to the `video` and `render` groups.
 
 ## Docker
 
@@ -111,7 +132,9 @@ and the QR code show it. See [[Can't find the server?|Cant-find-the-server]].
    `/mnt/user/appdata/couchelephant`.
 4. To let the apps list it by name, set **Network Type** to **Host**.
 5. Add a path for `/recordings` to turn the recorder on.
-6. Only if CouchElephant DVR moves recordings into Plex: add the variables
+6. Optional: add Device `/dev/dri` if your Unraid box has an Intel or AMD GPU
+   for hardware video encoding.
+7. Only if CouchElephant moves recordings into Plex: add the variables
    `PUID` and `PGID`. Set them to the user and group Plex runs as. On Unraid
    this is usually `99` and `100`.
 
