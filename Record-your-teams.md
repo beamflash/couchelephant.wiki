@@ -146,6 +146,60 @@ still lists and plays finished and in-progress Plex recordings through a
 temporary read-only copy, then switches viewers to Plex's saved file. See
 [[Plex recordings in CouchElephant|Plex-recordings-in-CouchElephant]].
 
+## Recording files and ad skipping
+
+While a recording is running, CouchElephant writes the broadcast stream to a
+working folder inside `/recordings` alongside the viewing copy and scrub preview
+thumbnails. Once the recording finishes, nobody is watching it, and the final ad
+scan finishes, CouchElephant moves the `.ts` file into place:
+
+- **Without Plex (or without Plex handover):** Filed inside `library/` in your
+  recordings folder (or the library folder chosen during setup). Other media
+  players can read these folders directly.
+- **With Plex handover:** Copied into your chosen Plex library folder as a
+  `.part` file, renamed when complete, scanned into Plex, and removed from
+  CouchElephant's working folder only after Plex lists it.
+
+Folder and file names follow standard media player layouts:
+
+- **TV series** (guide provides season and episode):
+  `Show/Season 01/Show - S01E02 - Episode Title.ts` (omits the episode title
+  when it matches the show name; matches existing `Show (Year)` or `Season 1`
+  folders when handing over to Plex).
+- **Sports, news, and undated shows** (no season or episode number):
+  `Show/Season YYYY/Show - YYYY-MM-DD - Title.ts` (for example,
+  `NFL Football/Season 2026/NFL Football - 2026-11-15 - Chiefs at Bills.ts`).
+- **Movies:** `Title (Year)/Title (Year).ts` (or `Title/Title.ts` if no year is
+  in the guide).
+- **Same-name airings:** Appends ` (2)`, ` (3)`, and so on if a file with that
+  name already exists in the CouchElephant library.
+
+### How ad skipping works
+
+CouchElephant bundles `comskip` to mark commercial breaks non-destructively.
+Nothing is ever cut out of the `.ts` file, and nothing jumps ahead on its own:
+the web player and Apple apps show a **Skip ad** button during each detected
+break.
+
+- **While airing or recording live:** Under **Settings, Recording, Behavior**,
+  **Skip ads in shows still airing** is on by default. `comskip` follows the
+  growing broadcast and waits until a break has settled at least 60 seconds
+  behind the live edge before offering **Skip ad**, so it does not skip into
+  the show. For sports, breaks detected in the first second of the broadcast
+  are hidden so team intros are not treated as ads.
+- **After a recording finishes:** Under **Settings, Recording, Who records**,
+  **Skip ads in finished recordings** is on by default. CouchElephant runs a
+  final whole-file `comskip` scan at lowest CPU priority (one finished
+  recording at a time) before filing into `library/` (or reuses the live scan
+  if it already reached the end).
+
+Why some breaks take a minute or miss an ad: final scans run one at a time at
+low priority, so back-to-back recordings wait briefly in queue after finishing.
+`comskip` looks for black frames, aspect-ratio changes, and station logo drops;
+broadcasts or IPTV streams that keep a channel logo on screen during
+commercials or cut with no black frames may miss a break or need manual
+skipping.
+
 ## Record a channel by time
 
 For a channel with no guide, press **Record by time** on its row in

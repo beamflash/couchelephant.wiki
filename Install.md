@@ -145,10 +145,39 @@ docker run -d --name couchelephant --restart unless-stopped \
   `ghcr.io` address if you can. Docker Hub limits how many times you can pull.
 - To stay on one version, use a number as the tag, for example `:1.5.53`.
   The tag `:1` follows fixes inside version 1.
-- The repository also has a `docker-compose.yml` file.
 
 Everything CouchElephant keeps is in the one `/data` folder. That is the only
 folder to back up.
+
+### Docker Compose
+
+Save this as `docker-compose.yml` and start it with `docker compose up -d`:
+
+```yaml
+services:
+  couchelephant:
+    image: ghcr.io/beamflash/couchelephant:latest
+    container_name: couchelephant
+    restart: unless-stopped
+    network_mode: host
+    # Bridge network instead: remove network_mode, uncomment ports, and set
+    # COUCHELEPHANT_ADDRESS to your host's LAN IP.
+    # ports:
+    #   - "8710:8710"
+    volumes:
+      - ./data:/data
+      # Mounting /recordings turns CouchElephant DVR on.
+      - ./recordings:/recordings
+    # Intel or AMD hardware encoding (remove if your host has no /dev/dri).
+    devices:
+      - /dev/dri:/dev/dri
+    environment:
+      - TZ=UTC
+      # - COUCHELEPHANT_ADDRESS=192.168.1.20
+      # Optional: match Plex's user and group when moving recordings into Plex.
+      # - PUID=99
+      # - PGID=100
+```
 
 ### Match the user Plex runs as (PUID and PGID)
 
@@ -184,6 +213,52 @@ and the QR code show it. See [[Can't find the server?|Cant-find-the-server]].
    this is usually `99` and `100`.
 
 You do not need to change anything else. Everything else is set in the app.
+
+## Hardware transcoding and NAS / VM notes
+
+CouchElephant prepares the viewing copy of antenna broadcasts with `ffmpeg`
+using VAAPI (`h264_vaapi` and `deinterlace_vaapi` on `/dev/dri/renderD128`).
+The Docker image bundles `intel-media-va-driver` (`amd64`) and `mesa-va-drivers`
+for Intel Quick Sync and AMD graphics chips. Under **Settings, Recording,
+Behavior**, leave **Picture quality of the copy you watch** on **Automatic** (or
+choose **Hardware (graphics chip)**); if `/dev/dri/renderD128` is missing or
+blocked, CouchElephant automatically falls back to software encoding.
+
+- **Linux and Docker:** Pass `--device /dev/dri` (or `/dev/dri:/dev/dri` in
+  Compose). On a native Linux install, the `couchelephant` user must belong to
+  both the `video` and `render` groups (the Linux installer adds both). In
+  Docker with `PUID` and `PGID`, the container entrypoint keeps the
+  supplementary group ID of every device under `/dev/dri` so hardware encoding
+  still works as a non-root user.
+- **Synology DSM (Container Manager):** Create shared folders for `/data` and
+  `/recordings`. Because the Container Manager wizard hides device pass-through
+  on some models, deploy using a **Project** (`docker-compose.yml`) with
+  `network_mode: host` and `devices: ["/dev/dri:/dev/dri"]` (on Intel Synology
+  models that expose `/dev/dri`). Set `PUID` and `PGID` if CouchElephant moves
+  recordings into a Plex shared folder.
+- **TrueNAS Scale:** Deploy as a Custom App or Docker Compose stack with **Host
+  Network** enabled so HDHomeRun and Bonjour discovery work. Mount local
+  datasets for `/data` and `/recordings` and enable GPU pass-through
+  (`/dev/dri`). If your dataset uses restrictive ACLs that block `chown`, leave
+  `PUID` and `PGID` unset or match them to the dataset owner.
+- **Proxmox LXC:** Bind-mount `/dev/dri` into the container (for example in
+  `/etc/pve/lxc/<CTID>.conf`, allow `c 226:* rwm` and mount `/dev/dri` with
+  `create=dir`). In an unprivileged LXC, make sure the container's `video` and
+  `render` group IDs match the host owner of `/dev/dri/renderD128` so
+  CouchElephant (native or Docker inside the LXC) has permission to open the
+  device. Use a bridged NIC on your home LAN rather than NAT so HDHomeRun and
+  Bonjour discovery work.
+
+## Ports and firewall
+
+| Port | Protocol | Direction | What uses it |
+| --- | --- | --- | --- |
+| `8710` | TCP | Inbound | Web UI, API, HLS/MPEG-TS video streaming, and optional HTTPS when **Use away from home** is on (`COUCHELEPHANT_PORT` overrides it). |
+| `443` | TCP | Inbound (optional) | Only needed if you use **A real certificate** (Let's Encrypt TLS-ALPN-01): forward router port `443` to CouchElephant port `8710`. No port `80` is needed. |
+| `5353` | UDP | Multicast LAN | Bonjour (mDNS) discovery (`_couchelephant._tcp.local.`) so the iPhone, iPad, and Apple TV apps list the server automatically. |
+| `65001` | UDP | Outbound broadcast / LAN | HDHomeRun tuner discovery on your local network. |
+| `80`, `5004` | TCP | Outbound LAN | Reading `/discover.json`, `/lineup.json`, and `/status.json` (`80`, or your emulator's port) and streaming channels (`5004`) from HDHomeRun boxes. |
+| `443` | TCP | Outbound WAN | XMLTV/Schedules Direct/Plex guide syncs, sports overtime scoreboard checks, Let's Encrypt, alert webhooks, and optional issue reports. |
 
 ## First run
 

@@ -16,6 +16,7 @@
 - [[The guide|The-guide]]
 - [[The apps|The-apps]]
 - [[Multiview]]
+- [[Reverse proxy and remote access|Reverse-proxy-and-remote-access]]
 - [[Notices and alerts|Notices-and-alerts]]
 - [[Backups and sync|Backups-and-sync]]
 - [[Send a report|Send-a-report]]

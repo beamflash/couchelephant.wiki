@@ -90,6 +90,48 @@ works as usual.
 - Your recordings. They are files in the CouchElephant library folder, or in
   your Plex library in a Plex house. Back up that folder yourself.
 
+## Move CouchElephant to a new computer
+
+Moving the data folder intact keeps your passes, scheduled recordings, settings,
+guide sources, accounts, channel logos, and server TLS key (`tls/`). Because the
+install ID and TLS key move with it, **paired Apple TV, iPhone, and iPad apps
+keep working without re-pairing** (unless the app connected to a typed IP
+address that changed).
+
+Where the data folder lives:
+
+- **Docker and Unraid:** the `/data` volume (for example
+  `/opt/couchelephant/data` or `/mnt/user/appdata/couchelephant`).
+- **Linux package:** `/var/lib/couchelephant` (or
+  `~/.local/share/couchelephant` if run manually from a tarball).
+- **macOS:** `~/Library/Application Support/CouchElephant`.
+- **Windows:** `C:\ProgramData\CouchElephant`.
+
+Steps to migrate:
+
+1. **Stop the old server** completely so SQLite (`couchelephant.db` and
+   `auth.db`) flushes cleanly and nothing writes mid-copy.
+2. **Copy the data folder** to the new computer, including `couchelephant.db`,
+   `auth.db`, `logos/`, and `tls/`.
+3. **Copy your recordings folder** (`/recordings`, or the CouchElephant
+   `library/` folder) if you keep finished recordings locally in CouchElephant.
+4. **Install and start CouchElephant** on the new computer pointed at the
+   copied data and recordings folders. Keep the old server stopped so two
+   servers do not record the same passes.
+5. **Check paths and sources** in the web UI:
+   - If the computer's OS or folder paths changed (for example Windows to
+     Linux/Docker), verify your library folder and any Plex library folders under
+     **Settings, Recording, Who records**.
+   - Open **Settings, Guide, Sources** to confirm your HDHomeRun tuners and M3U
+     playlists are reachable.
+   - If you use **Use away from home**, update your router port forwards
+     (`8710` and `443`) or reverse proxy to point to the new computer.
+
+If you set up a fresh server from an **Export** zip instead of copying the data
+folder, re-add your guide sources and playlists (if you did not restore a full
+snapshot with the database), and forget the server in each Apple app and pair
+again at home so the app learns the new server key.
+
 ## The guide sync
 
 Each guide source refreshes on its own schedule. An XMLTV guide refreshes

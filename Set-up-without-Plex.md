@@ -55,8 +55,10 @@ time: press **Record by time**, give a title, a start and an end, and press
 ## Where recordings go
 
 A finished recording is filed in `library/` inside the recordings folder. The
-folders and names follow the usual TV layout, so other media players can read
-it. You choose this folder on the last setup step.
+folders and names follow the usual TV and movie layout, so other media players
+can read it. You choose this folder on the last setup step. See
+[[Recording files and ad skipping|Record-your-teams#recording-files-and-ad-skipping]]
+for exact file naming rules and how commercial detection works.
 
 Keep rules on each pass decide what stays: keep everything, keep the last
 some number, or delete each one some days after it is watched. The default

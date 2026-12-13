@@ -99,7 +99,8 @@ away from home:
    port 443 to the CouchElephant port.
 
 If you reach your home by VPN, leave **Use away from home** off. A VPN looks
-like your home network.
+like your home network. For VPN, Caddy, Nginx, and Cloudflare Tunnel setups, see
+[[Reverse proxy and remote access|Reverse-proxy-and-remote-access]].
 
 With the switch on, a visitor from the internet can reach only the sign-in page
 and paired apps. Settings, setup and pairing stay at home only. Pair each

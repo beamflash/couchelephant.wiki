@@ -73,6 +73,9 @@ See [[Can't find the server?|Cant-find-the-server]] for the full list.
 
 ## Remote access does not work
 
+See [[Reverse proxy and remote access|Reverse-proxy-and-remote-access]] for VPN,
+Caddy, Nginx, and Cloudflare Tunnel setups.
+
 - Is **Use away from home** on? See [[The apps]].
 - Did you forward the port on your router? Forward the CouchElephant port
   (8710). If you use a real certificate, forward port 443 to it as well.
@@ -120,11 +123,10 @@ recording of ..."). Remove a tile, or wait for the recording to end. A
 second tile of a channel already on screen, or of a channel being
 recorded, needs no extra tuner. See [[Multiview]].
 
-## Still stuck
-
-[[Send a report|Send-a-report]]. It gives the maker what is needed to find the
-problem.
-
 ## Still stuck?
 
-Email [support@beamflash.com](mailto:support@beamflash.com). Say what you tried and, if you can, send a report first so we have the logs.
+[[Send a report|Send-a-report]] first so we have the logs. It gives the maker
+what is needed to find the problem.
+
+If you still need help, email [support@beamflash.com](mailto:support@beamflash.com)
+and say what you tried.
