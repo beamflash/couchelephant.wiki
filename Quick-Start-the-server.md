@@ -61,7 +61,7 @@ record, so a game is recorded live and not from a repeat.
 
 5. Preview mode is on at first. CouchElephant shows which airing it would pick,
    but changes nothing in Plex. When the choices look right, turn it off in
-   **Settings, Recording, Behavior**.
+   **Settings, Recording, Plex**.
 
 See [[Connect to Plex|Connect-to-Plex]] for more.
 
@@ -75,7 +75,7 @@ For Docker, also mount your Plex media folder as `/library`, and set `PUID`
 and `PGID` to the user Plex runs as. See [[Install]].
 
 1. Do steps 1 to 3 of [Setup 1](#setup-1-plex-records).
-2. Open **Settings, Recording, Who records**. Set **Record new shows with**
+2. Open **Settings, Recording, Recording**. Set **Default DVR**
    to **CouchElephant**.
 3. Under **Moving a finished recording into Plex**, press **Use these
    folders**. Or pick the folder and the Plex library for TV and for movies
@@ -132,7 +132,7 @@ You can keep this setup and still have finished recordings land in a Plex
 library. CouchElephant stays your guide and your recorder. Plex only gets the
 recordings.
 
-1. Open **Settings, Recording, Who records**. Tick **Also send
+1. Open **Settings, Recording, Recording**. At the bottom, tick **Also send
    recordings to Plex**. It is off until you do.
 2. Press **Sign in with Plex** and pick your server. Or type your Plex
    server's address and token and press **Connect**. The server needs a TV or
@@ -154,7 +154,7 @@ CouchElephant library again. Recordings already in Plex stay there.
 
 The bottom of the setup page shows the address to type in the apps, for
 example `192.168.1.20:8710`. You find it again, with the QR code, in
-**Settings, Devices and remote access**.
+**Settings, Devices and remote access, Devices**.
 
 ![The QR code and the address in Settings](images/qs-server-10-qr.png)
 

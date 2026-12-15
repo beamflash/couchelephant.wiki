@@ -10,7 +10,7 @@ CouchElephant.
 1. Set up the emulator first, so it shows channels. Its own help pages tell
    you how.
 2. In CouchElephant, open the setup page (the **Tuners** step) or **Settings,
-   Recording, Who records**, and look at the tuner list.
+   Channel sources**, and look at the tuner list.
 3. If the emulator is not listed, type its address, for example
    `http://your-computer:34400`. Use the port its own page shows.
 4. CouchElephant reads the channel list and adds the channels.
@@ -30,7 +30,7 @@ recording says the tuners are in use, and nothing is broken.
 An emulator's channels still need a guide in CouchElephant. Add an XMLTV guide
 and CouchElephant links the channels to it by number and name. See
 [[XMLTV guides|XMLTV-guides]]. If a channel stays unlinked, pick its guide
-channel by hand in **Settings, Channels, Numbers and guide**.
+channel by hand in **Settings, Guide, Channels**.
 
 ## Or skip the emulator
 

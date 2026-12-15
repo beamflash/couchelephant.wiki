@@ -23,7 +23,7 @@ guide. Set up the server first:
     ![The phone shows a code](images/qs-iphone-02-code.png)
 
 5. On a computer, open CouchElephant in a browser. Go to **Settings,
-    Devices and remote access**. Type the code and press **Let it in**.
+    Devices and remote access, Devices**. Type the code and press **Approve**.
 
     ![The code typed on the web page](images/qs-apps-approve-01-code.png)
 
@@ -38,13 +38,13 @@ On an iPad the steps are the same.
 ## Scan the QR code instead
 
 Open CouchElephant in a browser on a computer. Go to **Settings, Devices
-and remote access**. Point the iPhone or iPad camera at the QR code and tap the
+and remote access, Devices**. Point the iPhone or iPad camera at the QR code and tap the
 link. The app opens and connects.
 
 ## The list is empty
 
 After a few seconds the app asks you to type the address. Type the address
-from the server's setup page, or from **Settings, Devices and remote access**,
+from the server's setup page, or from **Settings, Devices and remote access, Devices**,
 for example `192.168.1.20:8710`. Then tap **Connect**. You can also scan the
 QR code on that page.
 

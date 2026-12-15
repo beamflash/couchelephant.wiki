@@ -24,13 +24,13 @@ can the service that stores it.
 
 **On the web:**
 
-1. Open **Settings, About**.
-2. Press **Report an issue**.
+1. Open **Settings, Help and about**.
+2. Press **Report an issue** in the links.
 3. The first time, read the notice. It says what goes out.
 4. Type what happened. The message and email are optional.
 5. Press **Send**.
 
-If a sync fails, or a test message to a destination fails, a **Report this
+If a sync fails, or a test message to a notification fails, a **Report this
 problem** button shows next to the error.
 
 **On iPhone, iPad and Apple TV:**

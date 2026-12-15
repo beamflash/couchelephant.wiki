@@ -31,7 +31,7 @@ later remove every tuner or guide. After that, change things in **Settings**.
    address**. In Docker, use `--network host` so it can find them. You can
    also press **Add a playlist (M3U)** here and give its link or file path. A
    playlist of more than 500 channels starts with every channel off. Pick the
-   groups later in **Settings, Guide, Sources**. Its channels are numbered from
+   groups later in **Settings, Channel sources, IPTV playlists**. Its channels are numbered from
    1000.
 2. **Guide.** Add an XMLTV file or link, or sign in to Schedules Direct and pick
    your lineups.
@@ -47,7 +47,7 @@ CouchElephant links each tuner channel to a guide channel by itself:
 2. Else a matching channel number.
 3. Else a matching name or call sign.
 
-Change any link in **Settings, Channels, Numbers and guide**. A channel with no guide shows a
+Change any link in **Settings, Guide, Channels**. A channel with no guide shows a
 **No guide** row in the guide. You can still watch it live and record it by
 time: press **Record by time**, give a title, a start and an end, and press
 **Record**. One recording by time can run up to 12 hours, and can start up to
@@ -82,7 +82,7 @@ not stopped, and finished recordings stay.
 
 To keep CouchElephant as your guide and recorder and only put finished
 recordings in a Plex library, tick **Also send recordings to Plex** in
-**Settings, Recording, Who records**. See
+**Settings, Recording, Recording** (at the bottom of the tab). See
 [[Quick Start: the server|Quick-Start-the-server#also-send-recordings-to-a-plex-server]].
 
 ## Adding Plex later (mixed houses)
@@ -96,5 +96,5 @@ it, in the same guide.
 - If you link a Plex channel to another guide, CouchElephant takes it over and
   books its future recordings itself.
 - With no Plex, you can choose which of an antenna and a playlist goes first
-  when both carry a channel, in **Settings, Channels, Numbers and guide**. That
+  when both carry a channel, in **Settings, Guide, Channels**. That
   choice is hidden once Plex is added.

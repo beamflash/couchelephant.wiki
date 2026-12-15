@@ -9,17 +9,16 @@ away from home, pick one of the setups below.
 If anyone outside your home network can reach CouchElephant through a port
 forward or a reverse proxy, lock it down first:
 
-1. Open **Settings, Devices and remote access**.
-2. Set **Sign-in** to **Local accounts, kept here** (or **Cloudflare Access**)
+1. Open **Settings, Devices and remote access, Remote access**.
+2. Set **Sign-in** to **On, with accounts on this server** (or **Cloudflare Access**)
    and create an administrator account with a strong password.
-3. Turn on **Use away from home**. With this on, outside visitors can reach
+3. Turn on **Allow access from outside your home network**. With this on, outside visitors can reach
    only the sign-in page, already paired apps, and video links that carry their
    own stream pass. Settings, setup, backups, and device pairing stay home only
-   (except pairing over HTTPS to a domain that holds a real certificate under **A
-   real certificate**).
+   (except pairing over HTTPS to a domain that holds a real certificate under **Your own domain**).
 4. Pair your iPhone, iPad, and Apple TV apps on your home network first.
 5. Add your reverse proxy or tunnel address to **Trusted proxies** under
-   **Settings, Devices and remote access** (for example `127.0.0.1` if the proxy
+   **Settings, Devices and remote access, Remote access** (turn on **Show advanced settings** to see it) (for example `127.0.0.1` if the proxy
    runs on the same computer).
 
 Without **Trusted proxies** set, CouchElephant either treats every request from
@@ -36,7 +35,7 @@ proxy.
    phone or laptop.
 2. Connect to your VPN and open `http://your-computer:8710` (or your server's
    private VPN address on port `8710`).
-3. Leave **Use away from home** off. Traffic over a home VPN arrives from a
+3. Leave **Allow access from outside your home network** off. Traffic over a home VPN arrives from a
    private address and looks like your home network.
 
 If you use the Apple TV or iPhone app over a VPN, type the server's VPN
@@ -76,7 +75,7 @@ tv.example.com {
 
 If Caddy runs in a Docker container on the same host, replace `127.0.0.1:8710`
 with your host LAN IP or container name, and add Caddy's IP address to
-**Trusted proxies** in **Settings, Devices and remote access**.
+**Trusted proxies** in **Settings, Devices and remote access, Remote access** (with **Show advanced settings** on).
 
 ## Nginx
 
@@ -99,7 +98,7 @@ location / {
 ```
 
 Add `127.0.0.1` (or your Nginx host IP) to **Trusted proxies** in **Settings,
-Devices and remote access**, and verify that **Use away from home** reports no
+Devices and remote access, Remote access** (with **Show advanced settings** on), and verify that **Allow access from outside your home network** reports no
 proxy warnings.
 
 ## Cloudflare Tunnel
@@ -111,17 +110,17 @@ your router:
    `http://127.0.0.1:8710` (or `http://192.168.1.20:8710` if `cloudflared` runs
    in its own container or on another host).
 2. Add the `cloudflared` host or container IP (such as `127.0.0.1`) to
-   **Trusted proxies** in **Settings, Devices and remote access**. CouchElephant
+   **Trusted proxies** in **Settings, Devices and remote access, Remote access** (with **Show advanced settings** on). CouchElephant
    reads `CF-Visitor` and `X-Forwarded-Proto` so stream and artwork URLs stay
    `https://`.
-3. Turn on **Use away from home** and require sign-in.
+3. Turn on **Allow access from outside your home network** and require sign-in.
 
 ### Optional: Cloudflare Access sign-in
 
 If you put a Cloudflare Access policy in front of your hostname, CouchElephant
 can trust Cloudflare's login directly:
 
-1. Under **Settings, Devices and remote access**, set **Sign-in** to **Cloudflare
+1. Under **Settings, Devices and remote access, Remote access**, set **Sign-in** to **Cloudflare
    Access**.
 2. Enter your **Cloudflare team domain** (for example
    `yourteam.cloudflareaccess.com`) and your Access application's **Cloudflare
@@ -141,7 +140,7 @@ can trust Cloudflare's login directly:
 
 ## Built-in HTTPS without a reverse proxy
 
-You do not need a separate proxy to use HTTPS. With **Use away from home** on,
+You do not need a separate proxy to use HTTPS. With **Allow access from outside your home network** on,
 CouchElephant speaks both HTTP and HTTPS on port `8710` and can request its own
 Let's Encrypt certificate (TLS-ALPN-01) when router port `443` forwards to port
 `8710`. See [[Watching away from home|The-apps#watching-away-from-home]].

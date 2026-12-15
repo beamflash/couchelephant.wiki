@@ -224,9 +224,9 @@ You do not need to change anything else. Everything else is set in the app.
 CouchElephant prepares the viewing copy of antenna broadcasts with `ffmpeg`
 using VAAPI (`h264_vaapi` and `deinterlace_vaapi` on `/dev/dri/renderD128`).
 The Docker image bundles `intel-media-va-driver` (`amd64`) and `mesa-va-drivers`
-for Intel Quick Sync and AMD graphics chips. Under **Settings, Recording,
-Behavior**, leave **Picture quality of the copy you watch** on **Automatic** (or
-choose **Hardware (graphics chip)**); if `/dev/dri/renderD128` is missing or
+for Intel Quick Sync and AMD graphics chips. Under **Settings, Live TV**
+(with **Show advanced settings** on), leave **Video conversion** on **Automatic** (or
+choose **Use the graphics chip**); if `/dev/dri/renderD128` is missing or
 blocked, CouchElephant automatically falls back to software encoding.
 
 - **Linux and Docker:** Pass `--device /dev/dri` (or `/dev/dri:/dev/dri` in
@@ -258,8 +258,8 @@ blocked, CouchElephant automatically falls back to software encoding.
 
 | Port | Protocol | Direction | What uses it |
 | --- | --- | --- | --- |
-| `8710` | TCP | Inbound | Web UI, API, HLS/MPEG-TS video streaming, and optional HTTPS when **Use away from home** is on (`COUCHELEPHANT_PORT` overrides it). |
-| `443` | TCP | Inbound (optional) | Only needed if you use **A real certificate** (Let's Encrypt TLS-ALPN-01): forward router port `443` to CouchElephant port `8710`. No port `80` is needed. |
+| `8710` | TCP | Inbound | Web UI, API, HLS/MPEG-TS video streaming, and optional HTTPS when **Allow access from outside your home network** is on (`COUCHELEPHANT_PORT` overrides it). |
+| `443` | TCP | Inbound (optional) | Only needed if you use **Your own domain** (Let's Encrypt TLS-ALPN-01): forward router port `443` to CouchElephant port `8710`. No port `80` is needed. |
 | `5353` | UDP | Multicast LAN | Bonjour (mDNS) discovery (`_couchelephant._tcp.local.`) so the iPhone, iPad, and Apple TV apps list the server automatically. |
 | `65001` | UDP | Outbound broadcast / LAN | HDHomeRun tuner discovery on your local network. |
 | `80`, `5004` | TCP | Outbound LAN | Reading `/discover.json`, `/lineup.json`, and `/status.json` (`80`, or your emulator's port) and streaming channels (`5004`) from HDHomeRun boxes. |
@@ -280,17 +280,17 @@ the guide and the playlists.
 
 The bottom of the setup page shows the address to type in the optional apps.
 In a Plex house, setup also ends with a QR code. You find both again in
-**Settings, Devices and remote access**. Scan the QR code with an iPhone or iPad
+**Settings, Devices and remote access, Devices**. Scan the QR code with an iPhone or iPad
 camera to connect the app.
 
 Two things can wait:
 
 - **Sign-in.** A new install does not ask anyone to sign in. That is fine on
   your home network. Before you open CouchElephant to the internet, turn on
-  accounts in **Settings, Devices and remote access**.
+  accounts in **Settings, Devices and remote access, Remote access**.
 - **Preview mode (Plex houses).** Preview mode is on at first. Rules show which airing they
   would pick, but nothing goes to your DVR. Watch the choices for a while. Then
-  turn Preview mode off in **Settings, Recording, Behavior**.
+  turn Preview mode off in **Settings, Recording, Plex**.
 
 ## Environment settings
 
@@ -329,7 +329,7 @@ command:
 | `/library` | Plex houses only. The folder your Plex library reads. A finished recording moves into it. |
 | `--device /dev/dri` | Lets an Intel or AMD graphics chip make the copy you watch. Without it, the processor does the work. |
 
-Then open **Settings, Recording, Who records**. It says if the recorder
+Then open **Settings, Recording, Recording**. It says if the recorder
 can run, and it shows the tuners it found.
 
 ## Update

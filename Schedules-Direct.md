@@ -2,7 +2,7 @@
 
 Schedules Direct is a paid guide service for US and Canadian TV, and for many
 other countries. CouchElephant supports it directly in first-run setup and in
-**Settings, Guide, Sources** (it is turned off in the public demo).
+**Settings, Channel sources, Guide data** (it is turned off in the public demo).
 
 ## What to know
 
@@ -19,12 +19,12 @@ other countries. CouchElephant supports it directly in first-run setup and in
 - It reads 14 days of guide listings and keeps program pictures on your server.
 - It reads the guide at most once an hour.
 - If Schedules Direct refuses your login, CouchElephant stops asking and shows
-  a notice. Sign in again in **Settings, Guide, Sources** to clear it.
+  a notice. Sign in again in **Settings, Channel sources, Guide data** to clear it.
 - There is one Schedules Direct source for the whole house.
 
 ## Set it up
 
-1. Open **Settings, Guide, Sources** (or the **Guide** step during first-run
+1. Open **Settings, Channel sources, Guide data** (or the **Guide** step during first-run
    setup) and press **Use Schedules Direct**.
 2. Enter your Schedules Direct username and password and sign in.
 3. Enter your three-letter country code (for example `USA` or `CAN`) and postal

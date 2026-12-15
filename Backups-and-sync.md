@@ -10,10 +10,10 @@ What you decided cannot be rebuilt:
   Plex settings in a Plex house.
 - The recordings you booked, and which pass booked each one.
 - Channel artwork that you added.
-- Settings, accounts, and alert destinations.
+- Settings, accounts, and notifications.
 
 The export and the database copy do not hold your guide sources, playlists or
-channel links. A snapshot does, when **Include the database files as well as
+channel links. A scheduled backup does, when **Include the database files as well as
 the export** is on (it is on at first). After a move with only an export, add
 your guides and playlists again.
 
@@ -23,10 +23,10 @@ from a different mistake.
 | Tool | It protects you when... |
 | --- | --- |
 | **Export and import** | You move to another computer, or want a copy by hand. |
-| **Snapshots** | You change something and regret it. |
-| **Database** (backing store) | You lose the computer. |
+| **Scheduled backups** | You change something and regret it. |
+| **Database copy** | You lose the computer. |
 
-A live copy is not a way to undo a mistake. It copies the mistake too. Snapshots
+A live copy is not a way to undo a mistake. It copies the mistake too. Scheduled backups
 are for that.
 
 ## Export and import
@@ -34,11 +34,11 @@ are for that.
 Press **Download export**. Your browser downloads one zip file. Inside, the data is plain
 JSON that you can read.
 
-- **Secrets are left out** unless you ask. The Plex token, the Cloudflare AUD,
-  database passwords, and the keys of your alert destinations are credentials.
-  An export may end up in an email. Tick the box to include them when you move to
+- **Passwords and keys are left out** unless you ask. The Plex token, the Cloudflare AUD,
+  database passwords, and the keys of your notifications are credentials.
+  An export may end up in an email. Tick **Include passwords and keys** to include them when you move to
   a new computer.
-- A destination without its secret still travels with its name and events. Paste
+- A notification without its password or key still travels with its name and events. Paste
   the secret back in after you import.
 
 To import, choose the file. CouchElephant says what is in it before it writes
@@ -46,9 +46,9 @@ anything. You have two choices:
 
 - **Merge** (the default) writes everything in the file. It leaves everything
   else alone.
-- **Replace** also removes what the file does not contain.
+- **Replace everything (do not merge)** also removes what the file does not contain.
 
-## Snapshots
+## Scheduled backups
 
 Press **Add a backup job**. A job says what to keep, where to put it, how often,
 and how many to keep. Each run writes one zip file. It can hold the database
@@ -80,7 +80,7 @@ the same thing, the later edit wins.
 
 ### Restore from the copy
 
-Use **Restore from the store** on a new, empty computer. This copies the data
+Use **Restore from the copy** on a new, empty computer. This copies the data
 back. It never deletes the copy you restore from. After that, normal syncing
 works as usual.
 
@@ -121,20 +121,20 @@ Steps to migrate:
 5. **Check paths and sources** in the web UI:
    - If the computer's OS or folder paths changed (for example Windows to
      Linux/Docker), verify your library folder and any Plex library folders under
-     **Settings, Recording, Who records**.
-   - Open **Settings, Guide, Sources** to confirm your HDHomeRun tuners and M3U
+     **Settings, Recording, Storage** and **Settings, Recording, Plex**.
+   - Open **Settings, Channel sources, Tuners** to confirm your HDHomeRun tuners and M3U
      playlists are reachable.
-   - If you use **Use away from home**, update your router port forwards
+   - If you use **Allow access from outside your home network**, update your router port forwards
      (`8710` and `443`) or reverse proxy to point to the new computer.
 
 If you set up a fresh server from an **Export** zip instead of copying the data
 folder, re-add your guide sources and playlists (if you did not restore a full
-snapshot with the database), and forget the server in each Apple app and pair
+scheduled backup with the database), and forget the server in each Apple app and pair
 again at home so the app learns the new server key.
 
 ## The guide sync
 
 Each guide source refreshes on its own schedule. An XMLTV guide refreshes
 every 12 hours by default, and a playlist every 24. In a Plex house, the Plex guide refreshes every 60
-minutes by default; change the time in **Settings, Plex, Guide** (**Sync interval**, from 5 to 1440 minutes). The sync icon in the
+minutes by default; change the time in **Settings, Guide** (**Update the guide every**, from 5 to 1440 minutes). The sync icon in the
 header runs one now. Its tooltip shows the last result.

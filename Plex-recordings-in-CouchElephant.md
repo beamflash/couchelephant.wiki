@@ -4,8 +4,8 @@ This page is only for houses where Plex's DVR makes the recordings (**Mode 1**).
 CouchElephant is a free, open source DVR server that works without Plex. See
 [[Install]] and [[Connect to Plex|Connect-to-Plex]].
 
-When **Who makes a new recording** is set to **Plex** under **Settings,
-Recording, Who records** (and CouchElephant has a recordings folder),
+When **Default DVR** is set to **Plex DVR** under **Settings,
+Recording, Recording** (and CouchElephant has a recordings folder),
 CouchElephant lists and plays Plex DVR recordings in the same **Home** and
 **Recordings** lists as everything else, on the web and in the iPhone, iPad and
 Apple TV apps.
@@ -83,8 +83,8 @@ Plex, and **never streams video from Plex**. Instead, while Plex is recording:
 
 ## Settings
 
-These settings appear under **Settings, Recording, Plex recordings** only in
-Mode 1 (when **Who makes a new recording** is **Plex**):
+These settings appear under **Settings, Recording, Plex, Plex DVR recordings** only in
+Mode 1 (when **Default DVR** is **Plex DVR**):
 
 | Setting | Default | What it does |
 | --- | --- | --- |

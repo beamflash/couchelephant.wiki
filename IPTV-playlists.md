@@ -9,8 +9,7 @@ time.
 
 ## Add a playlist
 
-1. Open **Settings, Guide, Sources**, and find **Playlists**. (In a Plex
-   house, it is **Settings, Plex, Sources**.)
+1. Open **Settings, Channel sources, IPTV playlists**.
 2. Under **Add a playlist (M3U)**, give a name, and its link or its file path.
 3. Set **Streams at once** and **Refresh hours**. Press **Add**.
 
@@ -29,7 +28,7 @@ The first two are on the add form. Press **Edit** on a playlist for the rest.
 | **User agent** | The name CouchElephant gives the provider. It sends `CouchElephant` unless you set one. Some providers want a player's name. |
 | **Headers** | Extra request headers, one per line, as `Name: value`. They go to the provider's host only. |
 | **First number** | Where this playlist's channel numbers start. |
-| **Ignore playlist numbers, start at** | Drop the numbers the playlist gives its channels and number them from the one you choose, in the playlist's own order. |
+| **Number channels myself, starting at** | Drop the numbers the playlist gives its channels and number them from the one you choose, in the playlist's own order. |
 | **Take a number from the channel name** | Use a number at the front of a channel's name, such as `5 News`, as its channel number. |
 | **Turn off** | Turn the whole playlist off without losing it. **Turn on** brings it back. **Refresh now** reads it again at once. |
 
@@ -42,7 +41,7 @@ or `rtp`.
 A playlist with more than 500 channels starts with all of them off. Nobody
 wants 20,000 channels in the guide.
 
-Open **Settings, Guide, Sources**, and press **Groups and channels** on the
+Open **Settings, Channel sources, IPTV playlists**, and press **Groups and channels** on the
 playlist. Turn on the groups you want. A group is the playlist's own
 `group-title`. You can also turn one channel on or off, and search a group. Channels with no group are listed under a blank group.
 
@@ -53,9 +52,9 @@ channel holds.
 
 - The first playlist numbers from **1000**, the second from **2000**, and so
   on. Set **First number** to choose another start.
-- A number you set yourself in **Settings, Channels, Numbers and guide** wins first.
+- A number you set yourself in **Settings, Guide, Channels** wins first.
 - Then the playlist's own number (`tvg-chno` or `channel-number`).
-  With **Ignore playlist numbers, start at** on, those numbers are dropped and the channels count up from the number you gave.
+  With **Number channels myself, starting at** on, those numbers are dropped and the channels count up from the number you gave.
 - Then, if **Take a number from the channel name** is on, the number in the name.
 - If two channels want the same number, the first keeps it and the other moves
   to the next free number. It is marked as a clash so you can see it.
@@ -65,7 +64,7 @@ channel holds.
 ## Antenna and playlist together
 
 If an antenna box and a playlist carry the same channel, choose which comes
-first in **Settings, Channels, Numbers and guide**: use the antenna first, use the playlist first, or no
+first in **Settings, Guide, Channels**: use the antenna first, use the playlist first, or no
 preference. This choice shows only when Plex is not connected.
 
 ## Removing a playlist

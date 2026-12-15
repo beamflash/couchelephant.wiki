@@ -24,7 +24,7 @@ playlist channels. You can still watch it, and you can record it by time:
 3. Press **Record**.
 
 One recording by time can run up to 12 hours and start up to 30 days ahead. To
-give a channel a guide, link it in **Settings, Channels, Numbers and guide**. See
+give a channel a guide, link it in **Settings, Guide, Channels**. See
 [[XMLTV guides|XMLTV-guides]].
 
 ## The program bar on live TV

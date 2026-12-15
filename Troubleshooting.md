@@ -12,7 +12,7 @@ should pick the live game.
    [[Record your teams|Record-your-teams]].
 2. If Plex has its own rule for the same team, remove it. Then Plex does not
    book the repeat too.
-3. Check that **Preview mode** is off in **Settings, Recording, Behavior**. In Preview
+3. Check that **Preview mode** is off in **Settings, Recording, Plex**. In Preview
    mode, CouchElephant shows its choice and writes nothing to Plex.
 
 ## A recording is missing
@@ -32,8 +32,7 @@ should pick the live game.
 ## A tuner is busy
 
 In a Plex house, CouchElephant never takes a tuner that Plex is using. A
-playlist has its own stream limit, set when you add or edit the playlist, in **Settings, Guide,
-Sources**. If every tuner is busy
+playlist has its own stream limit, set when you add or edit the playlist, in **Settings, Channel sources, IPTV playlists**. If every tuner is busy
 when a recording is due, CouchElephant DVR keeps trying until the broadcast
 ends. You get a short recording, not none.
 
@@ -68,8 +67,8 @@ See [[Can't find the server?|Cant-find-the-server]] for the full list.
   type the address in the app. See [[Install]].
 - Did you allow the app to find devices on your local network? Check the iPhone
   or iPad settings for the app.
-- Is **Let the apps find this server on the home network** on? It is in
-  **Settings, Devices and remote access**.
+- Is **Let apps find this server on your network** on? It is in
+  **Settings, Devices and remote access, Devices**.
 - Is the address in the app still right? A paired app finds a moved server by
   itself. If it does not, forget the server in the app and pair again.
 
@@ -78,11 +77,11 @@ See [[Can't find the server?|Cant-find-the-server]] for the full list.
 See [[Reverse proxy and remote access|Reverse-proxy-and-remote-access]] for VPN,
 Caddy, Nginx, and Cloudflare Tunnel setups.
 
-- Is **Use away from home** on? See [[The apps]].
+- Is **Allow access from outside your home network** on? See [[The apps]].
 - Did you forward the port on your router? Forward the CouchElephant port
-  (8710). If you use a real certificate, forward port 443 to it as well.
+  (8710). If you use your own domain, forward port 443 to it as well.
 - Is the computer's address fixed in your router?
-- Do you reach your home by VPN? Then leave **Use away from home** off.
+- Do you reach your home by VPN? Then leave **Allow access from outside your home network** off.
 - The app says "This is not the server you paired with"? The server's key
   changed (for example you restored onto a new computer). Forget the server in the
   app. Pair again at home.
@@ -90,7 +89,7 @@ Caddy, Nginx, and Cloudflare Tunnel setups.
 ## CouchElephant cannot reach Plex (Plex houses)
 
 - The address must work from inside the container. `127.0.0.1` does not.
-- Press **Test connection** in **Settings, Plex, Server**. See
+- Press **Test connection** in **Settings, Channel sources, Plex server**. See
   [[Connect to Plex|Connect-to-Plex]].
 - Right after Plex starts, it can answer "Maintenance" for more than a minute.
   This is normal. CouchElephant waits.

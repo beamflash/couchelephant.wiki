@@ -19,8 +19,8 @@ Notices that name Plex show only in a Plex house.
 | **Plex is not refreshing its TV guide** | The Plex task "Refresh EPG Guides" is off. The guide will never grow. | In Plex, open **Settings, Scheduled Tasks** and turn it back on. |
 | **Plex's TV guide has not refreshed** | Plex missed its own refresh time. Nothing new reaches the guide, so it gets shorter each day. | In Plex, open **Live TV & DVR** and refresh the guide. If it goes stale again, the fault is in Plex's scheduler. |
 | **The guide is running out** | Plex's guide reaches only a few days ahead. Anything further cannot be found or recorded. | A healthy guide reaches about two weeks. Refresh it in Plex. |
-| **The (source name) guide is running out** | A guide source (XMLTV or Schedules Direct) reaches less than 12 hours ahead, or has run out. Its channels will show no schedule. It is also sent to your alert destinations. | Press **Refresh now** on the source in **Settings, Sources**, and check its address or login. |
-| **Plex could not be reached** | The sync could not talk to Plex. | Check that Plex is on. Check the address and token in **Settings, Plex, Server**. |
+| **The (source name) guide is running out** | A guide source (XMLTV or Schedules Direct) reaches less than 12 hours ahead, or has run out. Its channels will show no schedule. It is also sent to your notifications. | Press **Refresh now** on the source in **Settings, Channel sources, Guide data**, and check its address or login. |
+| **Plex could not be reached** | The sync could not talk to Plex. | Check that Plex is on. Check the address and token in **Settings, Channel sources, Plex server**. |
 | **A team you follow has no games in the guide** | Nothing in the guide matches a team pass. This is normal out of season. | Check the team is spelled as Plex spells it. Check the guide reaches far enough ahead. |
 | **A scheduled recording does not match its pass** | Plex holds a recording that differs from what the pass asks for. It is too close to the game to change safely. | Cancel the recording and book it again from the **Recordings** page, if the difference matters. |
 | **A recording could not be put right** | CouchElephant tried to book a recording again and Plex refused. | Check the recording on the **Recordings** page. The next sync tries again. |
@@ -37,7 +37,7 @@ More notices:
 | **Channels moved off the Plex guide** (a tip, Plex houses only) | You linked a Plex channel to another guide. Its upcoming recordings moved from Plex to CouchElephant. The notice counts them. | Nothing. CouchElephant records that channel from now on. |
 | **Can't read a Plex folder** | CouchElephant cannot read a Plex TV or Movies folder on disk. | Mount the folder read-only where CouchElephant can read it or run the permission hint shown in the notice. |
 | **Can't see a Plex recording file yet** | Plex started a recording, but CouchElephant has not found the growing `.grab` file within 2 minutes. | Nothing. Clears automatically when the file appears. |
-| **Not enough room to copy a Plex recording** | Free space on the recordings volume is too low for a temporary copy; Plex's own recording is unaffected. | Free space on the recordings volume or lower **Most copies at once** under **Settings, Recording, Plex recordings**. |
+| **Not enough room to copy a Plex recording** | Free space on the recordings volume is too low for a temporary copy; Plex's own recording is unaffected. | Free space on the recordings volume or lower **Most copies at once** under **Settings, Recording, Plex, Plex DVR recordings**. |
 | **Part of a Plex recording could not be copied** | The `.grab` file shrank or stopped early; the partial copy plays up to the copied time. | Wait for Plex's final file or check disk/mount stability. |
 | **Can't find Plex's final recording file** | 2 hours after the recording ended, CouchElephant still could not locate Plex's saved file. | CouchElephant keeps playing its copy. Check the Plex library mount and logs if it persists. |
 | **Playing a Plex recording from its copy** | Plex altered or cut commercials from the final file and the sound match was not confident. | CouchElephant keeps playing its copy and offers **Plex's cut version** in the menu. |
@@ -55,18 +55,27 @@ notice about a fault.
 A notice on a page nobody has open is a notice nobody reads. Alerts send
 messages out. They are off for a new install.
 
-Open **Settings, Alerts**. Add as many destinations as you like. Give
-each one a name. Choose which events each one carries. For example, send faults
-to one channel and finished recordings to another.
+Open **Settings, Notifications** and press **Add a notification**. Give each
+one a name. Pick its **Type**. The form then shows only the fields for that
+type. Under **Problems**, choose which faults it carries. Under **Activity**,
+choose which everyday events it carries. For example, send faults to one
+channel and finished recordings to another.
 
-| Where | What you need |
+| Type | What you need |
 | --- | --- |
-| **Discord** | A webhook URL. In your Discord channel: Channel settings, Integrations, Webhooks, New Webhook, Copy URL. You need no bot. |
+| **Discord (webhook)** | A webhook URL. In your Discord channel: Channel settings, Integrations, Webhooks, New Webhook, Copy URL. You need no bot. |
+| **Discord (bot)** | A Discord bot token and the channel ID to post in. Turn on Developer Mode in Discord. Right-click the channel. Choose Copy Channel ID. |
 | **Telegram** | A bot token from `@BotFather`. Paste it and save. Send your bot one message. Then press **Find chat**. CouchElephant finds the chat for you. |
 | **Notifiarr** | Your **global** Notifiarr API key, and a Discord channel ID. Turn on Developer Mode in Discord. Right-click the channel. Choose Copy Channel ID. |
-| **Webhook (JSON)** | The full address, and a bearer token if you want one. Use it for your own script, Home Assistant or n8n. |
+| **Webhook (JSON)** | The full address, and a bearer token if you want one. Use it for your own script, Home Assistant or n8n. See below. |
 
-Press **Send a test** on each destination. The answer says what happened.
+Press **Send a test** on each notification. The answer says what happened.
+
+### Webhook (JSON)
+
+Pick **Webhook (JSON)** to send each message to your own script, Home
+Assistant or n8n. Enter the full address. Add a bearer token if your script
+wants one. CouchElephant then sends it as an `Authorization: Bearer` header.
 
 A webhook gets one POST for each message, like this:
 
@@ -74,8 +83,16 @@ A webhook gets one POST for each message, like this:
 {"source": "couchelephant", "severity": "bad", "title": "Plex has not refreshed its guide", "body": "Plex last refreshed 5 days ago.", "event": "epg_stale", "sent_at": "2026-11-20T15:04:05Z"}
 ```
 
-`severity` is `ok`, `warn` or `bad`. Your script picks the channel from the
-severity. Any 2xx answer means "delivered", unless the reply is JSON with
+| Field | Meaning |
+| --- | --- |
+| `source` | Always `couchelephant`. |
+| `severity` | `ok`, `warn` or `bad`. Your script can pick the channel from it. |
+| `title` | The short headline. |
+| `body` | The longer message. |
+| `event` | The name of the event, for example `epg_stale`. |
+| `sent_at` | When it was sent, in UTC. |
+
+Any 2xx answer means "delivered", unless the reply is JSON with
 `"ok": false`. That counts as failed.
 
 ### Which events you can send
@@ -91,9 +108,9 @@ severity. Any 2xx answer means "delivered", unless the reply is JSON with
 ### How often you are told
 
 - A fault is announced when it opens. It is mentioned again at the interval you
-  choose while it stays open. It is announced once more when it clears.
+  choose under **Repeat a problem alert** while it stays open. It is announced once more when it clears.
 - A one-time event (for example a pass booked a recording) is sent once.
-- A new destination does not get a list of old problems.
+- A new notification does not get a list of old problems.
 - A suggestion is never sent.
 
 ### Keep it private
@@ -110,4 +127,4 @@ forward a port.
 
 The iPhone, iPad and Apple TV apps do not receive push messages from
 CouchElephant today. To get messages on your phone, add a Discord, Telegram or
-Notifiarr destination, and install that app on your phone.
+Notifiarr notification, and install that app on your phone.

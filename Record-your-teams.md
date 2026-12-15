@@ -78,7 +78,7 @@ the show titles and descriptions after each sync.
 
 - Set your language in **Settings, Guide, Guide** (in a Plex house, **Settings,
   Plex, Guide**). Setup also asks for it.
-- Open **Settings, Channels, Languages** to see what CouchElephant found for
+- Open **Settings, Guide, Channels** to see what CouchElephant found for
   each channel. If it is wrong, choose the language yourself. Your choice
   always wins, and it is kept in an export.
 
@@ -141,7 +141,7 @@ folder, with the usual TV and movie folder names. Other media players can read
 it. In a Plex house, a recording can move into the Plex library instead. See
 [[Install]].
 
-When **Who makes a new recording** is set to **Plex** (Mode 1), CouchElephant
+When **Default DVR** is set to **Plex DVR** (Mode 1), CouchElephant
 still lists and plays finished and in-progress Plex recordings through a
 temporary read-only copy, then switches viewers to Plex's saved file. See
 [[Plex recordings in CouchElephant|Plex-recordings-in-CouchElephant]].
@@ -181,14 +181,14 @@ Nothing is ever cut out of the `.ts` file, and nothing jumps ahead on its own:
 the web player and Apple apps show a **Skip ad** button during each detected
 break.
 
-- **While airing or recording live:** Under **Settings, Recording, Behavior**,
-  **Skip ads in shows still airing** is on by default. `comskip` follows the
+- **While airing or recording live:** Under **Settings, Recording, Commercials**,
+  **Skip ad button**, **In live TV and recordings still in progress** is on by default. `comskip` follows the
   growing broadcast and waits until a break has settled at least 60 seconds
   behind the live edge before offering **Skip ad**, so it does not skip into
   the show. For sports, breaks detected in the first second of the broadcast
   are hidden so team intros are not treated as ads.
-- **After a recording finishes:** Under **Settings, Recording, Who records**,
-  **Skip ads in finished recordings** is on by default. CouchElephant runs a
+- **After a recording finishes:** Under **Settings, Recording, Commercials**,
+  **Skip ad button**, **In finished recordings** is on by default. CouchElephant runs a
   final whole-file `comskip` scan at lowest CPU priority (one finished
   recording at a time) before filing into `library/` (or reuses the live scan
   if it already reached the end).

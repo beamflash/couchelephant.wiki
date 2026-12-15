@@ -13,14 +13,14 @@ You need no bot. You need a webhook.
 
 1. In Discord, open your channel's settings. Go to **Integrations**,
     **Webhooks**, **New Webhook**. Press **Copy Webhook URL**.
-2. In CouchElephant, open **Settings, Alerts**.
-3. Under **Add a destination**, type a name. Pick **Discord**. Paste the
-    webhook URL. Every fault is ticked for you. Tick the activity you also
+2. In CouchElephant, open **Settings, Notifications**.
+3. Press **Add a notification**, type a name. Set **Type** to **Discord (webhook)**. Paste the
+    webhook URL. Every problem is ticked for you. Under **Activity**, tick what you also
     want, then press **Save**.
 
     ![A Discord webhook pasted in](images/qs-alerts-01-discord.png)
 
-4. Your destination shows in the list. Press **Send a test**. A message arrives
+4. Your notification shows in the list. Press **Send a test**. A message arrives
     in your channel, and the page says it was sent.
 
     ![The test was sent to Discord](images/qs-alerts-02-discord-test.png)
@@ -31,14 +31,14 @@ You need a bot token. Nothing runs or listens.
 
 1. In Telegram, message `@BotFather`. Send `/newbot` and follow the steps. Copy
     the token it gives you.
-2. In CouchElephant, open **Settings, Alerts**.
-3. Under **Add a destination**, type a name. Pick **Telegram**. Paste the
+2. In CouchElephant, open **Settings, Notifications**.
+3. Press **Add a notification**, type a name. Set **Type** to **Telegram**. Paste the
     token. Press **Save**.
 
     ![A Telegram token pasted in](images/qs-alerts-03-telegram.png)
 
 4. In Telegram, send your new bot one message, for example "hello".
-5. In CouchElephant, open **Edit** under your destination and press **Find
+5. In CouchElephant, open **Edit** under your notification and press **Find
     chat**. The page says which chat it found.
 
     ![The chat was found](images/qs-alerts-04-telegram-found.png)

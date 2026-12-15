@@ -13,7 +13,7 @@ address instead.
 ## Type the address
 
 1. Open CouchElephant in a browser. The setup page shows the address at the
-    bottom. After setup, it is in **Settings, Devices and remote access**, under
+    bottom. After setup, it is in **Settings, Devices and remote access, Devices**, under
     the QR code.
 
     ![The address under the QR code](images/qs-server-10-qr.png)
@@ -58,7 +58,6 @@ Turn on **CouchElephant**. Then open the app again.
 
 ## The server does not announce itself
 
-In CouchElephant, open **Settings, Devices and remote access**. Check that **Let
-the apps find this server on the home network** is on.
+In CouchElephant, open **Settings, Devices and remote access, Devices**. Check that **Let apps find this server on your network** is on.
 
 See also [[Troubleshooting]].

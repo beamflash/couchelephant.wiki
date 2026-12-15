@@ -135,8 +135,8 @@ at 4 until real devices have been measured with more.
 
 ## The server's limit
 
-A small server may not make many live copies at once. **Settings, Recording,
-Who records, Most live channels at once (0 for no limit)** sets the
+A small server may not make many live copies at once. **Settings, Live TV,
+Maximum live streams at once (0 for no limit)** sets the
 most. Settings then says, for example, "This server can feed 4 live channels
 at once.", and a tile past it is refused with
 "This server is already making 4 live channels. Remove a tile first."

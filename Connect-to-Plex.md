@@ -5,7 +5,7 @@ Plex. See [[Set up without Plex|Set-up-without-Plex]].
 
 ## Sign in with Plex
 
-1. Open CouchElephant. On the setup page (or in **Settings, Plex, Server**), press
+1. Open CouchElephant. On the setup page (or in **Settings, Channel sources, Plex server**), press
    **Sign in with Plex**.
 2. A four-character code shows on the page.
 3. Open [plex.tv/link](https://plex.tv/link). Sign in to Plex if it asks. Type
@@ -33,7 +33,7 @@ If plex.tv cannot be reached, press **Enter it yourself**.
   `Preferences.xml`. CouchElephant keeps it in its own database and never
   writes it to a log.
 
-On the setup page the button is **Test and save**. In **Settings, Plex, Server** it is
+On the setup page the button is **Test and save**. In **Settings, Channel sources, Plex server** it is
 **Test connection**. Either one tells you which part failed:
 
 | It says | What to do |
@@ -53,19 +53,19 @@ server has more than one DVR, CouchElephant uses the first one Plex lists.
 
 ## Time zone
 
-Open **Settings, Plex, Guide**. Pick the time zone where the server is. Every
+Open **Settings, Guide**. Pick the time zone where the server is. **Use this browser's time zone** fills in yours. Every
 time in the app uses it. Changing it never moves a recording.
 
 ## Sync
 
 CouchElephant refreshes from Plex every 60 minutes. You can change this in
-**Settings, Plex, Guide**. Press the sync icon in the header to refresh now.
+**Settings, Guide**. Press the sync icon in the header to refresh now.
 
 ## Recording folders
 
 This part matters only if CouchElephant DVR is on (see [[Install]]).
 
-Under **Settings, Recording, Who records**, CouchElephant suggests your
+Under **Settings, Recording, Plex**, CouchElephant suggests your
 TV and Movies folders from your Plex libraries. It checks that it can write to
 each one. Nothing is saved until you press **Use these folders**.
 
@@ -84,8 +84,8 @@ apps need write access to the show and season folders:
   cannot delete the recording later (returning `HTTP 400`).
 
 To prevent both problems, run CouchElephant as the same user as Plex. Set
-`PUID` and `PGID` to match the user Plex runs as. **Settings, Recording, Who
-records** says which user made your library's folders. In Plex, also keep
+`PUID` and `PGID` to match the user Plex runs as. **Settings, Recording, Plex**
+says which user made your library's folders. In Plex, also keep
 **Allow media deletion** on under **Settings, Library** if you want to delete
 recordings from CouchElephant.
 
@@ -111,8 +111,8 @@ mixed-OS share setup, see
 
 ## Read-only access for Plex recordings
 
-If Plex makes your recordings (Mode 1, **Who makes a new recording** set to
-**Plex**), CouchElephant can still list and play them in its web pages and apps,
+If Plex makes your recordings (Mode 1, **Default DVR** set to
+**Plex DVR**), CouchElephant can still list and play them in its web pages and apps,
 even while Plex is still recording. Mount your Plex TV and Movies library
 folders where CouchElephant can read them (read-only is enough). CouchElephant
 never writes, renames, moves, deletes or locks files inside a Plex folder. See

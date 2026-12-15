@@ -59,24 +59,28 @@ your home network, such as `192.168.1.20` or `192.168.1.20:8710`. The QR code
 changes at once. Leave the box empty to go back to the address CouchElephant
 finds.
 
-## People
+## Users
 
-Open **Settings, Devices and remote access, People**. The list shows every
+Open **Settings, Devices and remote access, Users**. The list shows every
 account on this server.
 
-To add a person, fill in **Add a person**:
+To add a user, fill in **Add a user**:
 
 - **Username** and **Password** (at least 8 characters).
-- **Can do:**
-  - **Watch and record (cannot change Settings).** The person can watch,
-    record and make rules. They can look at Settings but not change them.
-  - **Everything, Settings too (administrator).** Full control.
+- **Access:**
+  - **Standard (watch and record).** The user can watch, record and make
+    rules. They can look at Settings but not change them.
+  - **Administrator (can change Settings).** Full control.
 
-Press **Add**. The person shows in the list at once.
+Press **Create account**. The user shows in the list at once.
 
-The accounts are used when sign-in is on (**Remote access, Sign-in, Local
-accounts**) and when people connect from away from home. See
+To change a user, press **Edit** on their row. You can set a new password and
+change their access.
+
+The accounts are used when sign-in is on (**Remote access, Sign-in, On, with
+accounts on this server**) and when people connect from outside your home
+network. See
 [[Reverse proxy and remote access|Reverse-proxy-and-remote-access]].
 
-To remove a person, press **Remove** on their row. You cannot remove your own
+To remove a user, press **Remove** on their row. You cannot remove your own
 account.
