@@ -10,6 +10,11 @@ version is at the top. The full history is also in the
 
 ## Recent highlights
 
+- **1.5.87**: **Settings, Recording, Storage** shows where recordings are
+  saved and how much room is left, and picks another folder on any install
+  type. **People** can add a person. **Address the apps use** fixes a wrong QR
+  code. **Televisions and sign-in** is now **Devices and remote access**. See
+  [[Storage, devices and people|Storage-and-people]].
 - **1.5.64**: Live TV shows **one bar that spans the program on now**, from its
   start to its end, with the playhead where you are and the part your server has
   recorded filled in (web, Apple TV, iPad, iPhone). When the program ends the

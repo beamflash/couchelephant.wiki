@@ -154,7 +154,7 @@ CouchElephant library again. Recordings already in Plex stay there.
 
 The bottom of the setup page shows the address to type in the apps, for
 example `192.168.1.20:8710`. You find it again, with the QR code, in
-**Settings, Televisions and sign-in**.
+**Settings, Devices and remote access**.
 
 ![The QR code and the address in Settings](images/qs-server-10-qr.png)
 

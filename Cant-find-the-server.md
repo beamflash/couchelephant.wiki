@@ -13,7 +13,7 @@ address instead.
 ## Type the address
 
 1. Open CouchElephant in a browser. The setup page shows the address at the
-    bottom. After setup, it is in **Settings, Televisions and sign-in**, under
+    bottom. After setup, it is in **Settings, Devices and remote access**, under
     the QR code.
 
     ![The address under the QR code](images/qs-server-10-qr.png)
@@ -33,9 +33,10 @@ your home network. You have two choices:
 - Use host networking: `--network host` in `docker run`, or
   `network_mode: host` in `docker-compose.yml`. On Unraid, set **Network Type**
   to **Host**. This is the default in the repository's `docker-compose.yml`.
-- Stay on the bridge and type the address in the app. Set
-  `COUCHELEPHANT_ADDRESS` to the computer's address, for example
-  `-e COUCHELEPHANT_ADDRESS=192.168.1.20`. The setup page and the QR code then
+- Stay on the bridge and type the address in the app. In **Settings, Devices
+  and remote access, Devices**, type the computer's address in **Address the
+  apps use**, for example `192.168.1.20`. (Or start the container with
+  `-e COUCHELEPHANT_ADDRESS=192.168.1.20`.) The setup page and the QR code then
   show the right address.
 
 ## VLANs and separate networks
@@ -57,7 +58,7 @@ Turn on **CouchElephant**. Then open the app again.
 
 ## The server does not announce itself
 
-In CouchElephant, open **Settings, Televisions and sign-in**. Check that **Let
+In CouchElephant, open **Settings, Devices and remote access**. Check that **Let
 the apps find this server on the home network** is on.
 
 See also [[Troubleshooting]].

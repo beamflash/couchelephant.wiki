@@ -18,7 +18,7 @@ Step by step, with pictures: [[Quick Start: Apple TV|Quick-Start-Apple-TV]] and
 If the list stays empty after a few seconds, or you did not allow the app to
 find devices on your network, type the address instead, for example
 `192.168.1.20:8710`. You can also scan the QR code in **Settings,
-Televisions and sign-in** with an iPhone or iPad camera.
+Devices and remote access** with an iPhone or iPad camera.
 
 If you turned off **Let the apps find this server on the home network** in the
 same place, the apps cannot list the server.
@@ -29,7 +29,7 @@ itself.
 ### Pairing when sign-in is on
 
 If you turned on accounts, the app shows a six-letter code. Type that code in
-**Settings, Televisions and sign-in** in the web app. That lets the device in.
+**Settings, Devices and remote access** in the web app. That lets the device in.
 A phone is listed there too. Each device has its own settings.
 
 ## The four tabs
@@ -66,7 +66,7 @@ On Apple TV and iPad, **multiview** plays up to 9 live channels at once
 
 Long-press anything to open a menu for it. **Delete** shows in that menu only
 if **Allow delete** is on for that device in **Settings,
-Televisions and sign-in**. **Allow settings** in the same place lets a television change
+Devices and remote access**. **Allow settings** in the same place lets a television change
 Settings.
 
 ## Top Shelf (Apple TV)
@@ -89,8 +89,8 @@ too when **Show Plex recordings in the list** is on.
 By default, CouchElephant answers only on your home network. To use the apps
 away from home:
 
-1. Turn on accounts in **Settings, Televisions and sign-in**.
-2. Turn on **Use away from home** under **Settings, Televisions and sign-in, Sign-in**. It will
+1. Turn on accounts in **Settings, Devices and remote access**.
+2. Turn on **Use away from home** under **Settings, Devices and remote access, Sign-in**. It will
    not turn on while any way in has no password.
 3. On your router, forward the CouchElephant port (8710) to the computer. Give
    the computer a fixed address on your router.

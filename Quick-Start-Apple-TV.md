@@ -20,7 +20,7 @@ up the server first: [[Quick Start: the server|Quick-Start-the-server]].
     ![The television shows a code](images/qs-tv-02-code.png)
 
 4. On a computer or phone, open CouchElephant in a browser. Go to
-    **Settings, Televisions and sign-in**. Type the code and press **Let it
+    **Settings, Devices and remote access**. Type the code and press **Let it
     in**.
 
     ![The code typed on the web page](images/qs-apps-approve-01-code.png)
@@ -32,7 +32,7 @@ up the server first: [[Quick Start: the server|Quick-Start-the-server]].
 ## The list is empty
 
 After a few seconds the app asks you to type the address. Type the address
-from the server's setup page, or from **Settings, Televisions and sign-in**,
+from the server's setup page, or from **Settings, Devices and remote access**,
 for example `192.168.1.20:8710`. Then press **Connect**.
 
 ![Nothing found, with help to type the address](images/qs-tv-04-nothing-found.png)

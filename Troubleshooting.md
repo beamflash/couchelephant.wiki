@@ -69,7 +69,7 @@ See [[Can't find the server?|Cant-find-the-server]] for the full list.
 - Did you allow the app to find devices on your local network? Check the iPhone
   or iPad settings for the app.
 - Is **Let the apps find this server on the home network** on? It is in
-  **Settings, Televisions and sign-in**.
+  **Settings, Devices and remote access**.
 - Is the address in the app still right? A paired app finds a moved server by
   itself. If it does not, forget the server in the app and pair again.
 

@@ -14,7 +14,8 @@ your guide, records, and keeps its own library of recordings.
 - **A guide.** An XMLTV file or link (see [[XMLTV guides|XMLTV-guides]]), or
   your own [[Schedules Direct|Schedules-Direct]] account.
 - **A recordings folder.** In Docker, mount `/recordings`. The recorder is off
-  unless this folder exists. See [[Install]].
+  unless this folder exists. See [[Install]]. You can pick another folder later
+  in **Settings, Recording, Storage**.
 
 ## First run
 
@@ -56,7 +57,8 @@ time: press **Record by time**, give a title, a start and an end, and press
 
 A finished recording is filed in `library/` inside the recordings folder. The
 folders and names follow the usual TV and movie layout, so other media players
-can read it. You choose this folder on the last setup step. See
+can read it. You choose this folder on the last setup step, and you can change
+it later in **Settings, Recording, Storage**. See
 [[Recording files and ad skipping|Record-your-teams#recording-files-and-ad-skipping]]
 for exact file naming rules and how commercial detection works.
 

@@ -56,8 +56,9 @@ Key Windows details:
   HDHomeRun tuners can find it (TCP port `8710` plus local discovery).
 - **Where files live:** Settings and the database live in
   `C:\ProgramData\CouchElephant` (back up this folder). Recordings live in
-  `C:\ProgramData\CouchElephant\recordings` unless you set
-  `COUCHELEPHANT_RECORDINGS`.
+  `C:\ProgramData\CouchElephant\recordings` at first. Pick another folder,
+  such as one on drive D:, in **Settings, Recording, Storage**. See
+  [[Storage, devices and people|Storage-and-people]].
 - **Plex or NAS library folders:** Use full local paths (such as `D:\TV`) or
   UNC network paths (such as `\\NAS\media\tv`). Avoid relying on mapped drive
   letters if you run unattended. See
@@ -86,7 +87,7 @@ Key macOS details:
 - **Where files live:** Settings and the database live in
   `~/Library/Application Support/CouchElephant` (back up this folder).
   Recordings live in `~/Library/Application Support/CouchElephant/recordings`
-  unless you set `COUCHELEPHANT_RECORDINGS`.
+  at first. Pick another folder in **Settings, Recording, Storage**.
 - **Plex or NAS library folders:** Use full paths (such as `/Volumes/Media/TV`).
   Add mounted SMB/NFS shares to **System Settings, General, Login Items** so
   they reconnect after a restart. See
@@ -198,8 +199,8 @@ Use `--network host`, as above. The repository's `docker-compose.yml` does too.
 
 On Docker's default bridge network (`-p 8710:8710`), the container cannot
 announce itself on your home network, and the apps cannot list it. Then set
-`COUCHELEPHANT_ADDRESS` to the address of the computer on your home network,
-for example `192.168.1.20`, and type that address in the app. The setup page
+the address the apps use in **Settings, Devices and remote access, Devices**
+(or set `COUCHELEPHANT_ADDRESS`), for example `192.168.1.20`. The setup page
 and the QR code show it. See [[Can't find the server?|Cant-find-the-server]].
 
 ## Unraid
@@ -279,14 +280,14 @@ the guide and the playlists.
 
 The bottom of the setup page shows the address to type in the optional apps.
 In a Plex house, setup also ends with a QR code. You find both again in
-**Settings, Televisions and sign-in**. Scan the QR code with an iPhone or iPad
+**Settings, Devices and remote access**. Scan the QR code with an iPhone or iPad
 camera to connect the app.
 
 Two things can wait:
 
 - **Sign-in.** A new install does not ask anyone to sign in. That is fine on
   your home network. Before you open CouchElephant to the internet, turn on
-  accounts in **Settings, Televisions and sign-in**.
+  accounts in **Settings, Devices and remote access**.
 - **Preview mode (Plex houses).** Preview mode is on at first. Rules show which airing they
   would pick, but nothing goes to your DVR. Watch the choices for a while. Then
   turn Preview mode off in **Settings, Recording, Behavior**.
@@ -294,6 +295,8 @@ Two things can wait:
 ## Environment settings
 
 Most settings are in the app. These few are set when you start CouchElephant.
+The address and the recordings folder can also be set in Settings, and
+Settings wins.
 
 | Setting | What it does |
 | --- | --- |

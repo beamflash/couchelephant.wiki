@@ -9,7 +9,7 @@ away from home, pick one of the setups below.
 If anyone outside your home network can reach CouchElephant through a port
 forward or a reverse proxy, lock it down first:
 
-1. Open **Settings, Televisions and sign-in**.
+1. Open **Settings, Devices and remote access**.
 2. Set **Sign-in** to **Local accounts, kept here** (or **Cloudflare Access**)
    and create an administrator account with a strong password.
 3. Turn on **Use away from home**. With this on, outside visitors can reach
@@ -19,7 +19,7 @@ forward or a reverse proxy, lock it down first:
    real certificate**).
 4. Pair your iPhone, iPad, and Apple TV apps on your home network first.
 5. Add your reverse proxy or tunnel address to **Trusted proxies** under
-   **Settings, Televisions and sign-in** (for example `127.0.0.1` if the proxy
+   **Settings, Devices and remote access** (for example `127.0.0.1` if the proxy
    runs on the same computer).
 
 Without **Trusted proxies** set, CouchElephant either treats every request from
@@ -76,7 +76,7 @@ tv.example.com {
 
 If Caddy runs in a Docker container on the same host, replace `127.0.0.1:8710`
 with your host LAN IP or container name, and add Caddy's IP address to
-**Trusted proxies** in **Settings, Televisions and sign-in**.
+**Trusted proxies** in **Settings, Devices and remote access**.
 
 ## Nginx
 
@@ -99,7 +99,7 @@ location / {
 ```
 
 Add `127.0.0.1` (or your Nginx host IP) to **Trusted proxies** in **Settings,
-Televisions and sign-in**, and verify that **Use away from home** reports no
+Devices and remote access**, and verify that **Use away from home** reports no
 proxy warnings.
 
 ## Cloudflare Tunnel
@@ -111,7 +111,7 @@ your router:
    `http://127.0.0.1:8710` (or `http://192.168.1.20:8710` if `cloudflared` runs
    in its own container or on another host).
 2. Add the `cloudflared` host or container IP (such as `127.0.0.1`) to
-   **Trusted proxies** in **Settings, Televisions and sign-in**. CouchElephant
+   **Trusted proxies** in **Settings, Devices and remote access**. CouchElephant
    reads `CF-Visitor` and `X-Forwarded-Proto` so stream and artwork URLs stay
    `https://`.
 3. Turn on **Use away from home** and require sign-in.
@@ -121,7 +121,7 @@ your router:
 If you put a Cloudflare Access policy in front of your hostname, CouchElephant
 can trust Cloudflare's login directly:
 
-1. Under **Settings, Televisions and sign-in**, set **Sign-in** to **Cloudflare
+1. Under **Settings, Devices and remote access**, set **Sign-in** to **Cloudflare
    Access**.
 2. Enter your **Cloudflare team domain** (for example
    `yourteam.cloudflareaccess.com`) and your Access application's **Cloudflare
