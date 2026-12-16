@@ -10,6 +10,13 @@ version is at the top. The full history is also in the
 
 ## Recent highlights
 
+- **1.5.90**: AI ad detection now checks **live TV**, every 6 minutes. Skip
+  ad shows only for a whole break, and **Skip ads automatically** is a new
+  switch. A summary line says whether the AI checks are OK. The web player
+  gets icon buttons, Back 5 and Forward 10, controls on the picture, bars
+  that hide, and a **Small player**. See
+  [[AI services and ad detection (beta)|AI-services]] and
+  [[The guide|The-guide]].
 - **1.5.89**: **OpenRouter** joins AI Services, and the AGY CLI installs and
   signs in like Claude and Codex. AI commercial checks through Claude and
   Codex work again, and OpenAI's newer models work through the API. See

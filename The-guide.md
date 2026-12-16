@@ -34,9 +34,23 @@ now, from its start to its end. The playhead shows where you are inside it, and
 only the part your server has recorded is filled, so you can scrub back as far
 as the fill goes. When the program ends the bar moves on to the next one and
 keeps playing. It works the same on the web, Apple TV, iPad and iPhone. On the
-web, Left and Right step 10 seconds, Home goes to the first recorded second, End
-to live, Space or K plays and pauses, M mutes, F is full screen and C turns
-captions on. Recordings keep the usual player controls.
+web, Left goes back 5 seconds and Right forward 10, Home goes to the first
+recorded second, End to live, Space or K plays and pauses, M mutes, F is full
+screen and C turns captions on. Recordings keep the usual player controls.
+
+## The web player
+
+- **Buttons:** Back 5 seconds, Play/Pause, Forward 10 seconds, Mute, volume,
+  Captions, Audio and Full screen sit in the bottom row as icons. Hold the
+  pointer on one to see its name and key.
+- **On the picture:** move the pointer over the picture and large Back 5,
+  Play/Pause and Forward 10 buttons show in the middle.
+- **Out of the way:** after 3 seconds with no movement, the bars and buttons
+  fade out and the picture fills the window. Move the pointer or press a key
+  to bring them back. They stay while the show is paused or a menu is open.
+- **Small player:** press **Small player** in the top bar. The show keeps
+  playing in a small window in the corner while you use the guide, recordings
+  or Settings. Press expand to go back to full size, or close to stop.
 
 ## Search
 
