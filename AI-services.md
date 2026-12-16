@@ -79,7 +79,9 @@ you already have.
 In live TV and recordings, a **Skip ad** button shows during a break.
 CouchElephant offers a break only when it is whole: every ad in it is found,
 the show is back, and the end is known. Until then nothing shows, so a skip
-never lands in the next ad.
+never lands in the next ad. With AI checks on for live TV, a break is offered
+once the AI has checked it, which is a few minutes after it airs. If an AI
+check fails, the standard detector's breaks are offered instead.
 
 To skip every break with no button, turn on **Skip ads automatically** in
 **Settings, Recording, Commercials**. It is off by default. In the web player

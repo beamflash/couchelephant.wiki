@@ -10,6 +10,10 @@ version is at the top. The full history is also in the
 
 ## Recent highlights
 
+- **1.5.91**: With AI checks on, Skip ad waits until the AI has confirmed the
+  whole break, and a failed check no longer hides the standard breaks. The
+  guide shows every channel's number, and its legend reads "Will record" and
+  "Live".
 - **1.5.90**: AI ad detection now checks **live TV**, every 6 minutes. Skip
   ad shows only for a whole break, and **Skip ads automatically** is a new
   switch. A summary line says whether the AI checks are OK. The web player
