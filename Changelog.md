@@ -10,6 +10,14 @@ version is at the top. The full history is also in the
 
 ## Recent highlights
 
+- **1.5.89**: **OpenRouter** joins AI Services, and the AGY CLI installs and
+  signs in like Claude and Codex. AI commercial checks through Claude and
+  Codex work again, and OpenAI's newer models work through the API. See
+  [[AI services and ad detection (beta)|AI-services]]. A fifth live channel in
+  multiview no longer gets a tuner that is busy.
+- **1.5.88**: Settings use the names other DVR apps use. **Recording** has
+  Recording, Commercials, Storage and Plex tabs, search goes straight to the
+  option, and **Users** replaces People.
 - **1.5.87**: **Settings, Recording, Storage** shows where recordings are
   saved and how much room is left, and picks another folder on any install
   type. **People** can add a person. **Address the apps use** fixes a wrong QR

@@ -19,6 +19,7 @@
 - [[The apps|The-apps]]
 - [[Multiview]]
 - [[Reverse proxy and remote access|Reverse-proxy-and-remote-access]]
+- [[AI services and ad detection (beta)|AI-services]]
 - [[Notices and alerts|Notices-and-alerts]]
 - [[Backups and sync|Backups-and-sync]]
 - [[Send a report|Send-a-report]]
