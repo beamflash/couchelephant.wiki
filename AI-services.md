@@ -63,15 +63,43 @@ detection**.
 
 - **AI service** and **Model**: the service that checks each recording after
   it finishes. **Auto: Fast / lower cost** picks a small, cheap model for you.
-- **Also check shows while they record**: checks live TV and recordings while
-  they are still airing. It uses the AI service all through the show, so it
-  costs more. It is off by default.
+- **Also check live TV and shows while they record**: checks live TV every 6
+  minutes of video and recordings in progress every 12, so breaks are found
+  while you watch. It uses the AI service all through the show, so it costs
+  more. It is off by default.
 - **Check recordings again that failed, once the AI service works**: retries
   recordings the service could not check, for example while it was signed
   out.
 
 The first time you turn it on, CouchElephant offers to check the recordings
 you already have.
+
+## Skip ad and automatic skipping
+
+In live TV and recordings, a **Skip ad** button shows during a break.
+CouchElephant offers a break only when it is whole: every ad in it is found,
+the show is back, and the end is known. Until then nothing shows, so a skip
+never lands in the next ad.
+
+To skip every break with no button, turn on **Skip ads automatically** in
+**Settings, Recording, Commercials**. It is off by default. In the web player
+a short message says when a break was skipped.
+
+## Is it working?
+
+When AI ad detection is on, a line at the top of its settings sums up the
+last 24 hours: how many checks ran, how many failed, how many breaks were
+found, and how the AI's breaks differ from the standard detector's (the same,
+moved, added or removed). It ends in a verdict:
+
+| Verdict | What it means |
+| --- | --- |
+| **OK** | Checks run and finish, and the AI corrects some breaks. |
+| **Check settings** | The AI almost never changes anything (it costs tokens for no gain), or it throws away almost everything (it may be wrong). Try another model. |
+| **Failing** | Most checks did not finish. A notice says why. |
+
+The server log (Settings, Help and about, Server log, or `docker logs`) has
+one line for each check and the same summary every 6 hours.
 
 ## When something goes wrong
 
