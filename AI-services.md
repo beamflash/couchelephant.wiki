@@ -70,6 +70,10 @@ detection**.
 - **Check recordings again that failed, once the AI service works**: retries
   recordings the service could not check, for example while it was signed
   out.
+- **Finished recordings checked at once** (1 to 4, default 1): how many older
+  recordings the AI checks side by side. Live TV is always checked right
+  away in a lane of its own, so a long backlog never delays Skip ad on what
+  you are watching.
 
 The first time you turn it on, CouchElephant offers to check the recordings
 you already have.

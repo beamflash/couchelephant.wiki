@@ -10,6 +10,8 @@ version is at the top. The full history is also in the
 
 ## Recent highlights
 
+- **1.5.92**: Live TV has its own lane for AI checks, so a backlog never
+  delays Skip ad; older recordings are checked 1 to 4 at a time.
 - **1.5.91**: With AI checks on, Skip ad waits until the AI has confirmed the
   whole break, and a failed check no longer hides the standard breaks. The
   guide shows every channel's number, and its legend reads "Will record" and
