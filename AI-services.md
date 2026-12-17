@@ -1,9 +1,10 @@
 # AI services and AI ad detection (beta)
 
 CouchElephant finds commercials in recordings by itself. An AI service can
-check its work: it looks at pictures from the recording and moves the start
-and end of each break to the right place. This is optional. Without an AI
-service, commercials are still found the standard way.
+check its work: it looks at pictures from the recording and says which ones
+are ads, and CouchElephant works out where each break starts and ends. This
+is optional. Without an AI service, commercials are still found the standard
+way.
 
 Both settings are power-user settings. Turn on **Show advanced settings** at
 the top of Settings to see them.
@@ -63,10 +64,13 @@ detection**.
 
 - **AI service** and **Model**: the service that checks each recording after
   it finishes. **Auto: Fast / lower cost** picks a small, cheap model for you.
-- **Also check live TV and shows while they record**: checks live TV every 6
-  minutes of video and recordings in progress every 12, so breaks are found
-  while you watch. It uses the AI service all through the show, so it costs
-  more. It is off by default.
+  In tests on real recordings, a fast model (Claude Haiku) found the same
+  breaks as a bigger one (Claude Sonnet) for the same tokens, so the fast
+  model is the right choice for most people.
+- **Also check live TV and shows while they record**: checks live TV, and a
+  recording you are watching while it records, every 4 minutes. Recordings
+  nobody is watching are checked every 12 minutes. It uses the AI service
+  all through the show, so it costs more. It is off by default.
 - **Check recordings again that failed, once the AI service works**: retries
   recordings the service could not check, for example while it was signed
   out.
@@ -84,7 +88,8 @@ In live TV and recordings, a **Skip ad** button shows during a break.
 CouchElephant offers a break only when it is whole: every ad in it is found,
 the show is back, and the end is known. Until then nothing shows, so a skip
 never lands in the next ad. With AI checks on for live TV, a break is offered
-once the AI has checked it, which is a few minutes after it airs. If an AI
+once the AI has checked it, usually 2 to 5 minutes after it ends. A check
+that ends in the middle of a break looks again 2.5 minutes later. If an AI
 check fails, the standard detector's breaks are offered instead.
 
 To skip every break with no button, turn on **Skip ads automatically** in
@@ -106,6 +111,21 @@ moved, added or removed). It ends in a verdict:
 
 The server log (Settings, Help and about, Server log, or `docker logs`) has
 one line for each check and the same summary every 6 hours.
+
+## Long recordings
+
+A check reads a recording in pieces of 12 to 16 minutes, so a 4-hour game
+or an 8-hour block takes more steps than a 20-minute show, not a different
+path. A 4-hour game takes about 10 minutes with a fast model. One bad step
+does not fail the check:
+
+- A spot that cannot be read (a damaged part of the file) is skipped. The
+  standard detector's breaks still cover it.
+- An AI reply that is not the JSON asked for is asked again once.
+- A busy database is waited out.
+
+A check fails only when more than half of its steps fail, or when the
+service is signed out, out of quota or paused.
 
 ## When something goes wrong
 

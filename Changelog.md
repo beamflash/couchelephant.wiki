@@ -10,6 +10,10 @@ version is at the top. The full history is also in the
 
 ## Recent highlights
 
+- **1.5.93**: AI ad detection is more accurate and uses 30 to 40% fewer
+  tokens: the AI says which pictures are ads and CouchElephant finds the
+  edges. Skip ad comes 2 to 5 minutes after a live break, not up to 10. AI
+  checks finish on recordings of any length.
 - **1.5.92**: Live TV has its own lane for AI checks, so a backlog never
   delays Skip ad; older recordings are checked 1 to 4 at a time.
 - **1.5.91**: With AI checks on, Skip ad waits until the AI has confirmed the
