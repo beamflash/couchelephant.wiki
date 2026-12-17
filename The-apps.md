@@ -52,10 +52,19 @@ A phone is listed there too. Each device has its own settings.
   details and every way to record it. While you watch live TV, press down on the
   Apple TV remote (or swipe up or down, or press Guide, on a phone) to open a
   compact guide over the picture with its own Filters, Favorites, and Jump bar.
-- **Recordings.** Under **Set to record**: Scheduled (an agenda and a
-  calendar), Sports pass, and Season pass. Open a pass to change who records
-  it, its padding and the networks it may use, or to pause or remove it. Below
-  that is everything recorded, with All, Sports, TV and Movies.
+- **Recordings.** Everything recorded, with a search box at the top that
+  looks only through your recordings (title, episode name, channel). Pick
+  **Program** to group episodes under their show, or **Air time** for newest
+  first. **All**, **Sports**, **TV** and **Movies** narrow the list, and
+  **Unwatched** hides what was watched to the end. With thousands of
+  recordings the list shows 100 at a time, with **Show more**.
+- **Schedules.** What is set to record: Scheduled (an agenda and a calendar),
+  Sports pass, and Season pass. Open a pass to change who records it, its
+  padding and the networks it may use, or to pause or remove it.
+
+  The web pages have Recordings and Schedules from server 1.5.94. The iPhone,
+  iPad and Apple TV apps get them in their next update; until then they show
+  both on one Recordings tab, under **Set to record** and below it.
 - **Settings.** This device's settings (including **Subtitles on other tiles**
   on Apple TV and iPad: **Always**, **Never**, or **Only when I have subtitles
   on**), and **Report an issue**.

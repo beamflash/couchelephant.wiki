@@ -10,6 +10,10 @@ version is at the top. The full history is also in the
 
 ## Recent highlights
 
+- **1.5.94**: A new Schedules tab holds everything set to record. Recordings
+  has a search box, Program and Air time views, and an Unwatched switch, and
+  stays quick with thousands of recordings. Home rows stop at 10 with See all.
+  An optional storage bar and a Biggest recordings list in Settings.
 - **1.5.93**: AI ad detection is more accurate and uses 30 to 40% fewer
   tokens: the AI says which pictures are ads and CouchElephant finds the
   edges. Skip ad comes 2 to 5 minutes after a live break, not up to 10. AI

@@ -9,7 +9,7 @@ A CouchElephant **sports pass** always takes the live broadcast.
 
 ## Make a sports pass
 
-1. Open the **Recordings** page.
+1. Open the **Schedules** page (on older apps, the **Recordings** page).
 2. Press **+**.
 3. Under **What to follow**, choose **Smart Pass**.
 4. Choose **Sports team**. The note says: every game it plays, from the live
@@ -21,7 +21,7 @@ The pass now books every game the team plays. You do not need to look at the
 guide. Open a pass to see what it will record next and why it chose that
 broadcast.
 
-Your passes are listed on the **Recordings** page, under **Sports pass**.
+Your passes are listed on the **Schedules** page, under **Sports pass**.
 
 ### Which teams you can follow
 

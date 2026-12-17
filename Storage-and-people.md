@@ -32,6 +32,19 @@ The standard folders:
 On Windows, the standard folder is on drive C:. If drive C: is small, pick a
 folder on a bigger drive, such as `D:\Recordings`.
 
+### Storage bar
+
+Turn on **Show how full storage is** on the same tab, and a small bar in the
+web page header shows how full the recordings disk is, with the percent. It
+turns amber when less than 50 GB is free. Everyone who uses the web pages sees
+it. The iPhone and iPad apps show it next to the logo from their next update.
+
+### Biggest recordings
+
+The **Biggest recordings** list shows the 20 largest recordings kept on
+CouchElephant's own disk (not ones already handed over to Plex), biggest first,
+with their size. **Delete** removes one after asking once.
+
 ### Docker and Unraid
 
 CouchElephant can only save to disks that you mount into the container. A
