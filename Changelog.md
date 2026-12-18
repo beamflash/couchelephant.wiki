@@ -10,6 +10,9 @@ version is at the top. The full history is also in the
 
 ## Recent highlights
 
+- **1.5.95**: On the web, See all on Home shows every recording newest
+  first, clearing any filter or Unwatched choice, the same as the apps. When
+  Unwatched hides everything, the list says so.
 - **1.5.94**: A new Schedules tab holds everything set to record. Recordings
   has a search box, Program and Air time views, and an Unwatched switch, and
   stays quick with thousands of recordings. Home rows stop at 10 with See all.
