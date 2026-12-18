@@ -10,6 +10,10 @@ version is at the top. The full history is also in the
 
 ## Recent highlights
 
+- **1.5.96**: Recordings use the Guide's filters. The All, Sports, TV and
+  Movies row is replaced by the Guide's Filters button (Source, genres and
+  channel groups) and Favorites, on the web and in the apps. Unwatched and
+  Program or Air time stay as their own controls.
 - **1.5.95**: On the web, See all on Home shows every recording newest
   first, clearing any filter or Unwatched choice, the same as the apps. When
   Unwatched hides everything, the list says so.
