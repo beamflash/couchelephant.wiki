@@ -10,6 +10,10 @@ version is at the top. The full history is also in the
 
 ## Recent highlights
 
+- **1.5.98**: Live TV and recordings never give up when an IPTV channel stops
+  sending. The player says so over a black picture and plays again by itself
+  as soon as the channel is back. The server waits longer for a slow IPTV
+  provider instead of hanging up.
 - **1.5.97**: The web Guide starts at the current time, like the apps.
 - **1.5.96**: Recordings use the Guide's filters. The All, Sports, TV and
   Movies row is replaced by the Guide's Filters button (Source, genres and
