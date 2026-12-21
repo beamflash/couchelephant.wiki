@@ -10,6 +10,8 @@ version is at the top. The full history is also in the
 
 ## Recent highlights
 
+- **1.5.101**: A watchable copy that keeps stopping at the same place waits
+  longer between tries instead of restarting in a loop.
 - **1.5.100**: A recording never stops for good while its channel can come
   back: the watchable copy and the capture start again by themselves. IPTV
   live channels get two minutes to start. Schedules Direct keeps a guide link
