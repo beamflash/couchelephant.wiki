@@ -10,6 +10,10 @@ version is at the top. The full history is also in the
 
 ## Recent highlights
 
+- **1.5.100**: A recording never stops for good while its channel can come
+  back: the watchable copy and the capture start again by themselves. IPTV
+  live channels get two minutes to start. Schedules Direct keeps a guide link
+  you set when its station drops out.
 - **1.5.99**: Caption size (five steps) and Clear captions in the player's
   captions menu. Each recording says which detector found its ad breaks, and
   why an AI check failed. The player says why and stops when the server ends
