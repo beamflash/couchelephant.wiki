@@ -10,6 +10,10 @@ version is at the top. The full history is also in the
 
 ## Recent highlights
 
+- **1.5.99**: Caption size (five steps) and Clear captions in the player's
+  captions menu. Each recording says which detector found its ad breaks, and
+  why an AI check failed. The player says why and stops when the server ends
+  a session. Live TV fixes for two devices on one channel.
 - **1.5.98**: Live TV and recordings never give up when an IPTV channel stops
   sending. The player says so over a black picture and plays again by itself
   as soon as the channel is back. The server waits longer for a slow IPTV
