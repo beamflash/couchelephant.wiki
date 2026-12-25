@@ -7,7 +7,8 @@ The iPhone and iPad app plays your recordings and live TV, and shows the
 guide. Set up the server first:
 [[Quick Start: the server|Quick-Start-the-server]].
 
-1. Install the CouchElephant app. See [[The apps]].
+1. Install [CouchElephant from the App Store](https://apps.apple.com/app/id6835290009).
+    See [[The apps]].
 
 2. Open the app. When it asks to find devices on your local network, tap
     **Allow**.
@@ -16,7 +17,7 @@ guide. Set up the server first:
 
     ![The server is listed by name](images/qs-iphone-01-found.png)
 
-4. If sign-in is off, Home opens now. You are done.
+4. If sign-in is off, go to step 6.
 
     If sign-in is on, the app shows a six-letter code.
 
@@ -27,7 +28,7 @@ guide. Set up the server first:
 
     ![The code typed on the web page](images/qs-apps-approve-01-code.png)
 
-6. Home opens.
+6. The first time, tap **Start your 30-day free trial**. Home opens.
 
     ![Home on the iPhone](images/qs-iphone-03-home.png)
 

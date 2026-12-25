@@ -9,13 +9,13 @@ A CouchElephant **sports pass** always takes the live broadcast.
 
 ## Make a sports pass
 
-1. Open the **Schedules** page (on older apps, the **Recordings** page).
+1. Open the **Schedules** page.
 2. Press **+**.
 3. Under **What to follow**, choose **Smart Pass**.
 4. Choose **Sports team**. The note says: every game it plays, from the live
    broadcast.
 5. Search for your team and pick it.
-6. Check the options. Press the button to create the pass.
+6. Check the options. Press **Create schedule**.
 
 The pass now books every game the team plays. You do not need to look at the
 guide. Open a pass to see what it will record next and why it chose that
@@ -48,9 +48,10 @@ a stand-in. It switches to the named listing when the guide has it.
 ## Padding
 
 A game can run long. A sports pass starts with 1 minute of padding before and
-30 minutes after. You can change both in the options. CouchElephant DVR can
-also keep recording while the scoreboard says the game is still on (see
-[[Install]]).
+30 minutes after. You can change both in the options. CouchElephant DVR also
+keeps recording while the scoreboard says the game is still on, up to 180
+minutes extra. To change this, open **Settings, Recording, Recording, Games
+that run long**.
 
 ## Channels per game
 
@@ -76,8 +77,7 @@ because a Plex rule cannot hold it.
 A guide does not say what language a channel uses. CouchElephant reads it from
 the show titles and descriptions after each sync.
 
-- Set your language in **Settings, Guide, Guide** (in a Plex house, **Settings,
-  Plex, Guide**). Setup also asks for it.
+- Set your language in **Settings, Guide, Guide**. Setup also asks for it.
 - Open **Settings, Guide, Channels** to see what CouchElephant found for
   each channel. If it is wrong, choose the language yourself. Your choice
   always wins, and it is kept in an export.
@@ -98,7 +98,7 @@ In the record panel, open **Filter networks** and **Filter channels**.
   `41.1 KQGGDT (NBC)`. The name in brackets is the network.
 
 In a Plex house, a rule with a limit like this stays with CouchElephant. The
-bar at the top of the record panel tells you who will own the rule: amber
+bar at the top of the record panel tells you who will own the rule: teal
 means CouchElephant, blue-gray means Plex.
 
 ## Other kinds of pass
@@ -177,9 +177,10 @@ Folder and file names follow standard media player layouts:
 ### How ad skipping works
 
 CouchElephant bundles `comskip` to mark commercial breaks non-destructively.
-Nothing is ever cut out of the `.ts` file, and nothing jumps ahead on its own:
-the web player and Apple apps show a **Skip ad** button during each detected
-break.
+Nothing is ever cut out of the `.ts` file. The web player and Apple apps show a
+**Skip ad** button during each detected break. Nothing is skipped until you
+press it, unless you turn on **Skip ads automatically** under **Settings,
+Recording, Commercials**.
 
 - **While airing or recording live:** Under **Settings, Recording, Commercials**,
   **Skip ad button**, **In live TV and recordings still in progress** is on by default. `comskip` follows the

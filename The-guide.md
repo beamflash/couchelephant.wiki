@@ -7,9 +7,8 @@ loads more as you scroll to the edge.
 
 | Color | Meaning |
 | --- | --- |
-| Amber | CouchElephant booked this recording. |
-| Blue-gray | Plex booked this recording (Plex houses only). |
-| Faded amber | A live broadcast. |
+| Teal | Will record. In a Plex house, the program's details say when Plex records it. |
+| Faded teal | A live broadcast. |
 
 Open a program to see every airing of it. It shows which airing is live and
 why a recording was chosen.
@@ -36,7 +35,7 @@ as the fill goes. When the program ends the bar moves on to the next one and
 keeps playing. It works the same on the web, Apple TV, iPad and iPhone. On the
 web, Left goes back 5 seconds and Right forward 10, Home goes to the first
 recorded second, End to live, Space or K plays and pauses, M mutes, F is full
-screen and C turns captions on. Recordings keep the usual player controls.
+screen and C turns captions on. Recordings use the same kind of bar.
 
 ## The web player
 
@@ -110,6 +109,6 @@ Your favorites show whenever **Favorites** is turned on in the filter bar.
 
 - The **sync button** in the header shows a badge when something needs you. The
   color shows how serious it is. See [[Notices and alerts|Notices-and-alerts]].
-- Small icons on a recording show what booked it: a trophy for a sports pass, a
+- On the web, small icons on a recording show what booked it: a trophy for a sports pass, a
   list for a smart filter, a screen for a program, and a circle for a single
   broadcast.

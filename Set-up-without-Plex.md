@@ -51,7 +51,7 @@ Change any link in **Settings, Guide, Channels**. A channel with no guide shows 
 **No guide** row in the guide. You can still watch it live and record it by
 time: press **Record by time**, give a title, a start and an end, and press
 **Record**. One recording by time can run up to 12 hours, and can start up to
-30 days ahead. Preview mode must be off.
+30 days ahead.
 
 ## Where recordings go
 

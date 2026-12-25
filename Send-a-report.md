@@ -35,7 +35,7 @@ problem** button shows next to the error.
 
 **On iPhone, iPad and Apple TV:**
 
-- Open **Settings, Report an issue**.
+- Open **Settings, Help and about, Report an issue**.
 - Or press **Report this problem** on an error alert. This shows when the
   problem is with the app or the server.
 
@@ -48,9 +48,9 @@ open the app. The app sends at most 10 reports a day.
 ## The crash offer
 
 After a crash, the app offers to send a report the next time you open it. It
-asks you once. To stop the offer, turn off the **Crash report** switch under
-"This device" (on Apple TV, next to **Report an issue**). A crash while a video
-plays in the background is not offered.
+asks you once. To stop the offer, open **Settings, This device** in the app and
+turn off **Offer to send a report after a crash**. A crash while a video plays
+in the background is not offered.
 
 ## Still stuck?
 

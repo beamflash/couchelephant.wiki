@@ -94,8 +94,9 @@ Leaving asks **Stop all 3 channels?** with **Stop** and **Keep watching**.
 Stop gives every tuner back within a few seconds. Leaving the app (the Home
 button, or another app) for more than 5 seconds stops multiview too.
 
-The tile with the focus ring follows your normal captions choice. In
-**Settings**, **Subtitles on other tiles** chooses what the other tiles show:
+The tile with the focus ring follows your normal captions choice. In the app,
+**Settings, Multiview, Captions on the smaller tiles** chooses what the other
+tiles show:
 **Always** (the default), **Never**, or **Only when I have subtitles on**.
 
 ## Tuners, and what each tile costs
@@ -136,7 +137,7 @@ at 4 until real devices have been measured with more.
 ## The server's limit
 
 A small server may not make many live copies at once. **Settings, Live TV,
-Maximum live streams at once (0 for no limit)** sets the
-most. Settings then says, for example, "This server can feed 4 live channels
+Maximum live streams at once** sets the most (0 means no limit). Settings then
+says, for example, "This server can feed 4 live channels
 at once.", and a tile past it is refused with
 "This server is already making 4 live channels. Remove a tile first."

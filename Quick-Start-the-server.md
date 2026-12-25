@@ -43,6 +43,11 @@ Then open `http://your-computer:8710` in a browser. The setup page opens.
 Plex keeps making every recording. CouchElephant tells Plex which airing to
 record, so a game is recorded live and not from a repeat.
 
+If CouchElephant has a recordings folder (the installers and the Docker command
+above give it one), it records new shows itself. To keep Plex recording, open
+**Settings, Recording, Recording** after setup and set **Default DVR** to
+**Plex DVR**.
+
 1. On the setup page, press **I use Plex**. Pick the time zone of your Plex
    server and your TV language.
 2. Press **Sign in with Plex**. Or press **Enter it yourself**, type your Plex
@@ -75,10 +80,10 @@ For Docker, also mount your Plex media folder as `/library`, and set `PUID`
 and `PGID` to the user Plex runs as. See [[Install]].
 
 1. Do steps 1 to 3 of [Setup 1](#setup-1-plex-records).
-2. Open **Settings, Recording, Recording**. Set **Default DVR**
-   to **CouchElephant**.
-3. Under **Moving a finished recording into Plex**, press **Use these
-   folders**. Or pick the folder and the Plex library for TV and for movies
+2. Open **Settings, Recording, Recording**. Check that **Default DVR** is
+   **CouchElephant**.
+3. Open the **Plex** tab. Under **Send finished recordings to Plex**, press
+   **Use these folders**. Or pick the folder and the Plex library for TV and for movies
    yourself. Press **Save**.
 
     ![The Plex folders and libraries for recordings](images/qs-plexdvr-01-folders.png)
@@ -147,7 +152,8 @@ that folder and asks Plex to scan it. Recordings already in the CouchElephant
 library move too. For Docker, mount your Plex media folder as `/library` (see
 [[Install]]).
 
-To stop, untick **Also send recordings to Plex**. New recordings stay in the
+To stop, open **Settings, Recording, Plex** and untick
+**Also send recordings to Plex**. New recordings stay in the
 CouchElephant library again. Recordings already in Plex stay there.
 
 ## Connect the apps

@@ -37,7 +37,7 @@ folder on a bigger drive, such as `D:\Recordings`.
 Turn on **Show how full storage is** on the same tab, and a small bar in the
 web page header shows how full the recordings disk is, with the percent. It
 turns amber when less than 50 GB is free. Everyone who uses the web pages sees
-it. The iPhone and iPad apps show it next to the logo from their next update.
+it. The iPhone and iPad apps show it next to the logo.
 
 ### Biggest recordings
 

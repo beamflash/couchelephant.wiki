@@ -11,7 +11,7 @@ CouchElephant fixes the airing Plex picks.
 ## Get help
 
 - **Email:** [support@beamflash.com](mailto:support@beamflash.com). A person reads every message.
-- **Send a report:** use **Report a problem** in the apps or the server's web pages. See [[Send a report|Send-a-report]].
+- **Send a report:** use **Report an issue** in the apps or on the server's web pages. See [[Send a report|Send-a-report]].
 
 ## What you need
 
@@ -35,7 +35,10 @@ CouchElephant ships no channel lists and no stream links. You bring your own.
 - Sends alerts to Discord, Telegram, Notifiarr or your own script.
 
 The server is free and complete. Every feature works from its own web pages
-with no app. The apps are optional viewers.
+with no app. The apps are optional viewers. The
+[iPhone, iPad and Apple TV apps](https://apps.apple.com/app/id6835290009) are free to download
+and free to use for 30 days. After that, one in-app purchase unlocks them for
+good. There is no subscription.
 
 The server is MIT licensed.
 

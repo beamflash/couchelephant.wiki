@@ -6,14 +6,15 @@
 The Apple TV app plays your recordings and live TV, and shows the guide. Set
 up the server first: [[Quick Start: the server|Quick-Start-the-server]].
 
-1. Install the CouchElephant app on the Apple TV. See [[The apps]].
+1. Install [CouchElephant from the App Store](https://apps.apple.com/app/id6835290009) on the Apple TV.
+    See [[The apps]].
 
 2. Open the app. It lists every CouchElephant on your home network. Pick
     yours and press the center of the remote.
 
     ![The server is listed by name](images/qs-tv-01-found.png)
 
-3. If sign-in is off, Home opens now. You are done.
+3. If sign-in is off, go to step 5.
 
     If sign-in is on, the television shows a six-letter code.
 
@@ -24,7 +25,8 @@ up the server first: [[Quick Start: the server|Quick-Start-the-server]].
 
     ![The code typed on the web page](images/qs-apps-approve-01-code.png)
 
-5. Home opens on the television.
+5. The first time, press **Start your 30-day free trial**. Home opens on the
+    television.
 
     ![Home on the Apple TV](images/qs-tv-03-home.png)
 

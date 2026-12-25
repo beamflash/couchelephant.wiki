@@ -37,8 +37,8 @@ very little CPU.
   priority beside the recording and deleted with it.
 - **Ad detection (`comskip`) and audio mapping:** Uses 1 to 2 processor cores
   briefly after a recording finishes.
-- **Apple apps (optional):** iOS 17+, iPadOS 17+, tvOS 17+, or an Apple Silicon
-  Mac (running the iPad app).
+- **[Apple apps](https://apps.apple.com/app/id6835290009) (optional):** iOS 17+, iPadOS 17+,
+  tvOS 17+, or an Apple Silicon Mac (running the iPad app).
 
 ## Windows
 
@@ -146,7 +146,7 @@ docker run -d --name couchelephant --restart unless-stopped \
 - The image works on `amd64` and `arm64` (a Raspberry Pi is fine).
 - The same image is on Docker Hub as `datbird/couchelephant`. Use the
   `ghcr.io` address if you can. Docker Hub limits how many times you can pull.
-- To stay on one version, use a number as the tag, for example `:1.5.53`.
+- To stay on one version, use a number as the tag, for example `:1.5.101`.
   The tag `:1` follows fixes inside version 1.
 
 Everything CouchElephant keeps is in the one `/data` folder. That is the only
@@ -329,8 +329,8 @@ command:
 | `/library` | Plex houses only. The folder your Plex library reads. A finished recording moves into it. |
 | `--device /dev/dri` | Lets an Intel or AMD graphics chip make the copy you watch. Without it, the processor does the work. |
 
-Then open **Settings, Recording, Recording**. It says if the recorder
-can run, and it shows the tuners it found.
+Then open **Settings, Recording, Recording**. If the recorder cannot run, it
+says why. The tuners it found are in **Settings, Channel sources, Tuners**.
 
 ## Update
 

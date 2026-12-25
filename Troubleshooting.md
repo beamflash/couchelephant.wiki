@@ -109,12 +109,14 @@ check the **Can't read a Plex folder** notice. See
 Some playlist sources send video in bursts, with gaps of several seconds. Give
 the player more video before it starts:
 
-1. In **Settings**, raise the playlist's **Live buffer** (for example 20 s).
-2. In **Settings**, turn off **Start playback before the buffer is full**, or
-   raise **Longest wait before starting anyway** (default 10 s).
+1. In **Settings, Channel sources, IPTV playlists**, press **Edit** on the
+   playlist and raise **Live buffer** (for example **Extra large (20s)**).
+2. In **Settings, Live TV**, turn off **Start playing before the buffer is
+   full**, or raise **Wait at most** (10 seconds at first).
 
 With the first setting off, live TV waits for the whole buffer and the spinner
-stays up until then. A channel that sends nothing for a minute shows an error.
+stays up until then. A playlist channel that does not start within two minutes
+shows an error.
 
 ## Multiview says no free tuner
 

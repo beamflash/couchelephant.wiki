@@ -17,7 +17,7 @@ channel links. A scheduled backup does, when **Include the database files as wel
 the export** is on (it is on at first). After a move with only an export, add
 your guides and playlists again.
 
-Open **Settings, Backup & restore**. It has three tools. Each one protects you
+Open **Settings, Backup**. It has three tools. Each one protects you
 from a different mistake.
 
 | Tool | It protects you when... |
