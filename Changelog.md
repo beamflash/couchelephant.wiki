@@ -10,6 +10,8 @@ version is at the top. The full history is also in the
 
 ## Recent highlights
 
+- **1.5.102**: Messages and the apps use the Settings names you see on the web
+  page.
 - **1.5.101**: A watchable copy that keeps stopping at the same place waits
   longer between tries instead of restarting in a loop.
 - **1.5.100**: A recording never stops for good while its channel can come
